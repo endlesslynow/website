@@ -182,5 +182,58 @@ var CROSSING_ENGLISH = {
    "\"Roads with no endings lead towards lands of death and birth.\"",
    "Afterwards I sat below the statues of Kleobis and Biton, two marble brothers from the city of Argos, and read the answer again and again. Euthydikos said the Pythia never speaks plainly, and that men usually understand their prophecies when it's too late."
   ]
+ },
+ "22": {
+  "title": "Day 22 · 8 December, 500 BCE · Delphi",
+  "paragraphs": [
+   "This morning I walked up through the sanctuary of Apollo one last time. Below the temple was a tall column. On top of it was a marble sphinx. The sphinx had a woman's face, a lion's body and two curved wings. Euthydikos told me the people of the island of Naxos set it up about sixty years ago.",
+   "On the way back down I stopped at the Castalian spring, a stone fountain by the road. Priests and visitors wash there before they go up to Apollo. I'd already had my answer from Apollo, but I washed my face and hands anyway. The water was freezing. Then a small round cake came up from the bottom of the water and floated beside my hand, and then another one. I scooped them up and ate them, in case they might be a gift from the gods.",
+   "Next to me a man filled a water skin, and I recognised him. It was Pyrrhias, the goatherd who sold me my goat yesterday. Pyrrhias was from the town of Erineos in Doris, a small region over the mountains to the north. He brought goats down to Delphi to sell to people who came to sacrifice. He said he'd sold them all, so tomorrow he would walk home to Erineos, and he invited me along."
+  ]
+ },
+ "23": {
+  "title": "Day 23 · 9 December, 500 BCE · Delphi to Amphissa",
+  "paragraphs": [
+   "Pyrrhias and I left Delphi at sunrise and went down the mountain. The whole valley was full of olive trees below Delphi. Families were out in the groves for the olive harvest. The men beat the branches with long sticks, and the women and children picked the olives up off the ground and put them in baskets.",
+   "Once we reached the bottom of the valley, we walked along the edge of the plain of Krisa, a wide, flat plain with the sea at its far end. Then we reached the town of Amphissa. Amphissa was populated by Locrians, a people who carry weapons in the street.",
+   "Pyrrhias said that he always stays with an olive grower here. When we met him, I noticed his hands were stained from olives. It was nice to walk with Pyrrhias today. Not only did I get free lodging, but I had a companion for the first time since Athens."
+  ]
+ },
+ "24": {
+  "title": "Day 24 · 10 December, 500 BCE · Amphissa to a herdsman's house in the valley",
+  "paragraphs": [
+   "From Amphissa we walked north up a long valley for about 17 km. Mount Parnassus was on our right and another big mountain was on our left. The higher we climbed, the colder it got.",
+   "On the way Pyrrhias told me that Doris was where the Dorians came from. The Dorians are the people of Sparta. Long ago, he said, the ancestors of the Spartans left Doris and went south to the Peloponnese. I'd never thought about where the Spartans came from.",
+   "At nightfall we reached the house of a herdsman Pyrrhias knew. The herdsman had brought his sheep and goats down from the mountains for the winter, so his yard was full of them. Pyrrhias said tomorrow would be the hardest day."
+  ]
+ },
+ "25": {
+  "title": "Day 25 · 11 December, 500 BCE · Over the high ground to Erineos",
+  "paragraphs": [
+   "Pyrrhias said today would be the hardest day and he was right! We left before sunrise and climbed between the mountains. The wind and snow never stopped. Then the donkey stopped on the steepest part and wouldn't move. Pyrrhias had to pull her rope from the front while I pushed her from behind to get her to move.",
+   "From the top we could see down into Doris. I'd expected the Spartans' old home to be a big country, but it was just one narrow valley. It had only three small towns, Erineos, Boion and Kytinion.",
+   "At dusk, we reached Pyrrhias's home in Erineos. His father sat me down by the fire, and his mother brought me hot porridge. I was exhausted and glad to be under a roof."
+  ]
+ },
+ "26": {
+  "title": "Day 26 · 12 December, 500 BCE · Erineos",
+  "paragraphs": [
+   "Today I rested in Erineos with Pyrrhias's family. It was windy all day. Pyrrhias's mother sat by the door and spun wool, while Pyrrhias and his father fixed the goat pen. Below the house were a few small fields, already ploughed and sown.",
+   "In the evening Pyrrhias's father sang me a few lines of an old Spartan song. In the song the Spartans say that their forefathers \"left windy Erineos\" and came to \"the broad island of Pelops\". Sitting by their fire, I thought about where I came from and where I was now."
+  ]
+ },
+ "27": {
+  "title": "Day 27 · 13 December, 500 BCE · Erineos to Lilaia",
+  "paragraphs": [
+   "This morning I said goodbye to Pyrrhias and his family. Pyrrhias's father told me about a friend of his named Timasion, in the town of Lilaia. From Erineos I walked east for about 12 km along the foot of Mount Parnassus.",
+   "I was alone again after four days with Pyrrhias. Normally I wouldn't have minded, but I felt vulnerable in this strange cold land. Still, I reached Lilaia in the afternoon, safe and sound. Once at Lilaia it didn't take long to find Timasion, who was happy to meet a friend of Pyrrhias."
+  ]
+ },
+ "28": {
+  "title": "Day 28 · 14 December, 500 BCE · Lilaia",
+  "paragraphs": [
+   "At midday Timasion showed me to the springs of the Cephissus, which were at the foot of Mount Parnassus. Cold, clear water came up out of the ground between the rocks. While we stood there, the water started to roar. Timasion said it roared like that around midday on most days, and that people here say it sounds like a bull.",
+   "Timasion also told me that on certain days the people of Lilaia throw cakes into the spring, and the cakes come up again in the Castalian spring at Delphi, on the other side of the mountain. I told him that when I washed my face there a week ago, two cakes came up out of the water beside my hand. Timasion said the people of Lilaia last threw cakes into the spring about ten days ago."
+  ]
  }
 };
