@@ -235,5 +235,54 @@ var CROSSING_ENGLISH = {
    "At midday Timasion showed me to the springs of the Cephissus, which were at the foot of Mount Parnassus. Cold, clear water came up out of the ground between the rocks. While we stood there, the water started to roar. Timasion said it roared like that around midday on most days, and that people here say it sounds like a bull.",
    "Timasion also told me that on certain days the people of Lilaia throw cakes into the spring, and the cakes come up again in the Castalian spring at Delphi, on the other side of the mountain. I told him that when I washed my face there a week ago, two cakes came up out of the water beside my hand. Timasion said the people of Lilaia last threw cakes into the spring about ten days ago."
   ]
+ },
+ "29": {
+  "title": "Day 29 · 15 December, 500 BCE · Lilaia to Kytinion",
+  "paragraphs": [
+   "This morning I said goodbye to my host Timasion and left the town of Lilaia. I walked north up the valley for about 15 km to the town of Kytinion, one of the three small towns of the region of Doris. The day was cold and dry, and the walking was easy. On the way I passed a farmer still scattering seed in his field. With the solstice only a few days away, he was awfully late. I thought of Hesiod's warning that a man who ploughs at the solstice will reap sitting down, with a thin crop in his hand. I hoped he'd have better luck.",
+   "In Kytinion a friend of Timasion took me in. At supper he told me that the Phocians and the Thessalians had hated each other for as long as anyone could remember."
+  ]
+ },
+ "30": {
+  "title": "Day 30 · 16 December, 500 BCE · Kytinion to a farmhouse on the high ground",
+  "paragraphs": [
+   "Today was short and miserable. I left the town of Kytinion hoping to cross the mountains north toward the sea, but as I climbed below Mount Oeta the sleet and wind never stopped. My cloak was soaked through in no time, and the donkey hated the sleet and stopped every few steps.",
+   "After only about 10 km I gave up and knocked at a lonely farmhouse. Luckily the farmer took me in out of the storm and asked for news from Athens. Tonight I'm sleeping next to the animals. It smells terrible, but at least it's the warmest spot in the house."
+  ]
+ },
+ "31": {
+  "title": "Day 31 · 17 December, 500 BCE · Down to Trachis",
+  "paragraphs": [
+   "Overnight the sky cleared, and I left the farmhouse and started down from the hills toward the sea. Partway down I saw the sea again for the first time since I walked through the plain of Krisa. Below me was the Malian Gulf, with a wide flat strip of land between the mountains and the water, and behind me was Mount Oeta, white with snow. The 18 km walk down took me all day.",
+   "At dusk I reached the town of Trachis, built on the flat land between the mountains and the sea. Trachis belonged to the Malians, the people who lived around this gulf. The people who took me in were relatives of last night's farmer. Their son, a herdsman named Dexippos, told me that high up on Mount Oeta was the place where the great hero Herakles died on a burning pyre and became a god. I asked him to take me up tomorrow, and he agreed."
+  ]
+ },
+ "32": {
+  "title": "Day 32 · 18 December, 500 BCE · Trachis and Mount Oeta",
+  "paragraphs": [
+   "Before dawn Dexippos and I left the donkey at the house and set out up Mount Oeta to see the place where the hero Herakles died on his funeral pyre and became a god. As we walked across the flat land toward the mountain, Dexippos pointed out the river Dyras. People here said the Dyras tried to help Herakles against the fire that burned him. Soon we climbed into the forest.",
+   "The snow became deeper as we walked higher. First, it came to my knees, and then my thighs. Around midday we could finally see the upper slope where the pyre was, but Dexippos stopped and said we had to turn back before nightfall caught up to us. I was bitterly disappointed to come so close and miss it. On the way down he told me there was nothing up there anyway besides ashes and little bronze figures of Herakles that people had left as offerings."
+  ]
+ },
+ "33": {
+  "title": "Day 33 · 19 December, 500 BCE · Trachis to Anthela",
+  "paragraphs": [
+   "Rain started this morning before I left Trachis. I said goodbye to Dexippos and his family and walked east for about 8 km along the foot of the mountain toward the village of Anthela. On the way I crossed a river called the Asopos, which poured out of a deep ravine. Interestingly, even though this river had the same name as the one near the town of Plataea, it was a different river.",
+   "In the afternoon I reached the village of Anthela and the sanctuary of Demeter Amphiktyonis. A family in the village took me in, and the father walked me over to see the seats of the Amphiktyones. This was the council that hired the Alcmaeonids of Athens to build Apollo's new temple at Delphi. He said the council met here every autumn. Today the sanctuary was empty in the rain, except for an old woman leaving an offering."
+  ]
+ },
+ "34": {
+  "title": "Day 34 · 20 December, 500 BCE · Anthela",
+  "paragraphs": [
+   "By morning the river Asopos had flooded. Near Anthela the road was only wide enough for one wagon between the mountain and the sea, so nobody could get through - including me.",
+   "Several other travellers were stranded in the village with me. Among them was Polyxenos, a horseman from Thessaly, the flat land to the north where men fought on horseback. When Polyxenos learned I was from Athens, he boasted about king Kineas. About ten years ago, when Athens was still ruled by tyrants, the Thessalian king Kineas rode south with a thousand horsemen to defend them. I couldn't let that pass, so I reminded him that the Spartans beat them and killed more than forty of their men. We argued for a while, and then we got happily drunk."
+  ]
+ },
+ "35": {
+  "title": "Day 35 · 21 December, 500 BCE · Anthela to Alpenos",
+  "paragraphs": [
+   "Today is the shortest day of the year. By morning the flood had gone down, so I set off east from Anthela along the shore. Soon, I saw steam rising from the ground. These were the hot springs people here called the Pots. Right next to them stood an altar of Herakles and the ruins of an old wall that the Phocians had built long ago to keep the Thessalians out. I sat in the hot water, and for the first time in days, I was warm all the way through.",
+   "In the afternoon I reached the village of Alpenos, the first village of the Locrians on this side of the mountains. A fisherman took me in, and tonight, the longest night of the year, he took me out in his boat on the calm gulf. I was cold and soaked but happy to help him with the net. When we launched the boat, the sea was low on the beach, and when we came back the water had risen high up the shore. The fisherman said the tide in this gulf rose and fell like that every day. That definitely doesn't happen in Athens."
+  ]
  }
 };
