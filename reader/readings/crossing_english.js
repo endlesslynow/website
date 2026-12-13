@@ -284,5 +284,60 @@ var CROSSING_ENGLISH = {
    "Today is the shortest day of the year. By morning the flood had gone down, so I set off east from Anthela along the shore. Soon, I saw steam rising from the ground. These were the hot springs people here called the Pots. Right next to them stood an altar of Herakles and the ruins of an old wall that the Phocians had built long ago to keep the Thessalians out. I sat in the hot water, and for the first time in days, I was warm all the way through.",
    "In the afternoon I reached the village of Alpenos, the first village of the Locrians on this side of the mountains. A fisherman took me in, and tonight, the longest night of the year, he took me out in his boat on the calm gulf. I was cold and soaked but happy to help him with the net. When we launched the boat, the sea was low on the beach, and when we came back the water had risen high up the shore. The fisherman said the tide in this gulf rose and fell like that every day. That definitely doesn't happen in Athens."
   ]
+ },
+ "36": {
+  "title": "Day 36 · 22 December, 500 BCE · Alpenos to Trachis",
+  "paragraphs": [
+   "After saying goodbye to the fisherman at Alpenos, I turned back west. I'd meant to head north to Thessaly all along, which meant going back through Trachis. The day was grey and cold, though the walking was easy enough. I passed the steaming hot springs called the Pots again, and then the village of Anthela, where I'd waited out the flood. The water had gone down, leaving mud up to my ankles on the narrow stretch where only one wagon could fit. After about 17 km I got back to the town of Trachis at dusk.",
+   "Dexippos's family were glad to see me again and sat me down by the fire. Over supper his father told me about a strange law in Halos, a town of the Achaeans in the mountains north of the Malian plain. There is one family there whose oldest man is not allowed inside the town hall. If he ever goes inside the town hall, the people of Halos kill him as a sacrifice to Zeus. Nobody at the table knew why that rule existed."
+  ]
+ },
+ "37": {
+  "title": "Day 37 · 23 December, 500 BCE · Trachis to Antikyra",
+  "paragraphs": [
+   "Rain fell in the hills all night, so the morning was wet and cold when I left Trachis and headed north across the plain toward the river Spercheios. First I had to wade the Black River, and then the Dyras, the stream Dexippos had pointed out to me a few days ago that tried to put out Herakles' fire. Both were high, and by the second crossing my legs went numb.",
+   "About 9 km from Trachis I reached the Spercheios. The river was brown, fast, and much too deep to cross, so I stopped at the town of Antikyra, the first town by the gulf near the river.",
+   "A family in Antikyra let me sleep by their fire. Another traveller was stuck there for the same reason. He was an Achaean on his way home over the mountains. When I asked him about the law in Halos, he said it wasn't as crazy as it sounded. The Achaeans call the town hall the People's House, and they keep guards at the door. As long as the oldest man in that family stays out of the building, nobody kills him. If the river drops by morning, I'll cross.",
+   "Here's what I have so far of the Halos story: In the town of Halos, the oldest man of one family is not allowed inside the town hall, which they call the People's House. Guards watch the door. If he goes inside the People's House, the town sacrifices him to Zeus. As long as he stays out of the People's House, he's safe."
+  ]
+ },
+ "38": {
+  "title": "Day 38 · 24 December, 500 BCE · Across the Spercheios to Lamia",
+  "paragraphs": [
+   "By morning the Spercheios river had gone down a little, though it was still too deep for one man with a loaded donkey. Luckily a herdsman came down to the bank with his goats and knew a wide, shallow place to cross. The water came up to my waist and was cold enough to take my breath away.",
+   "From the river I walked about 7 km across the plain to the town of Lamia, built on a hill with an old stone wall on top. A family in Lamia took me in and let me dry my clothes by their fire. When I asked them about that family in Halos, the grandmother told me how the whole thing started. A long time ago, their ancestor Athamas tried to kill his own son Phrixos, and Phrixos escaped on a ram with a golden fleece. Later, an oracle told the town to sacrifice Athamas to Zeus. Right before they could kill him, Phrixos's son showed up and saved him. That made Zeus angry at the whole family, and the punishment stuck to their descendants.",
+   "Here's what I have so far of the Halos story: A long time ago, a man named Athamas tried to kill his son Phrixos, who escaped on a golden ram. Later, an oracle told the town of Halos to sacrifice Athamas to Zeus, but Phrixos's son saved him. That made Zeus angry at the family. Ever since, the oldest man in that family is not allowed inside the town hall, the People's House. Guards watch the door, and if he goes inside the People's House, the town sacrifices him to Zeus."
+  ]
+ },
+ "39": {
+  "title": "Day 39 · 25 December, 500 BCE · Lamia into the hills of Othrys",
+  "paragraphs": [
+   "Leaving the town of Lamia early, I walked north up into the hills of Mount Othrys, the mountains between the Malian plain and the region of Thessaly. The air got colder every hour, and by afternoon there was frost in the shade and a dusting of snow on the high ground. My legs ached from the long climb, though I was glad to be up in the hills again with the plain behind me.",
+   "Near dark, after about 21 km, I spotted smoke from a shepherd's hut and asked for shelter. The shepherd was an Achaean, and he gave me hot milk and a spot by his fire. He knew about the family in Halos too. A lot of men from that family have left the country because they're afraid of being killed, he said. If one of them ever comes back and gets caught, the town forces him into the People's House so they can sacrifice him.",
+   "Here's what I have so far of the Halos story: Long ago, Athamas tried to kill his son Phrixos, and later Phrixos's son saved Athamas from being sacrificed to Zeus. That made Zeus angry at the family. Now the oldest man in that family is not allowed in the town hall of Halos, called the People's House, or the town sacrifices him to Zeus. Guards watch the door. A lot of men from the family have left the country out of fear, and if they come back and get caught, the town forces them into the People's House so they can sacrifice them."
+  ]
+ },
+ "40": {
+  "title": "Day 40 · 26 December, 500 BCE · Over the hills to Thaumakoi",
+  "paragraphs": [
+   "At sunrise the shepherd pointed out the path, and I climbed over the top of the hills toward the town of Thaumakoi. The sky was clear and the air was freezing. In the afternoon I reached Thaumakoi, an Achaean town built on a high rock. To the north below me lay the plain of Thessaly. The plain was so wide and flat it looked like a sea, and I couldn't see where the flat land ended. I stood on the rock for a long time looking out over the plain. The town's name means \"wonders\", which makes sense once you see that view.",
+   "Later in Thaumakoi, a horseman rode up the road and called my name. Polyxenos, the Thessalian horseman I'd argued and drunk with back at the village of Anthela, was on his way home. He was surprised to run into an Athenian up in these hills, and when I told him I was heading into Thessaly, he insisted I come stay with his family."
+  ]
+ },
+ "41": {
+  "title": "Day 41 · 27 December, 500 BCE · Down to the plain south of Pharsalos",
+  "paragraphs": [
+   "My friend Polyxenos and I left the town of Thaumakoi in the morning and went down onto the plain of Thessaly, him on his horse and me on foot with the donkey. The day was cold and dry. The ground stayed flat all day, and we passed huge herds of horses and cattle. After about 22 km we came to his family's house, south of the town of Pharsalos. The house was big, with a yard full of horses, easily the grandest place I've stayed since Athens. Not far from the house stood a round stone tomb under a mound of earth, built recently for a rich family of Pharsalos.",
+   "That evening his family put on a big dinner. A singer performed a song praising a great Thessalian family. Everyone at the table agreed that Thessalian horsemen were the best in Greece. Later I asked about the family in Halos. Polyxenos's father didn't think much of it, since the Achaeans were subjects of the Thessalians, though he knew one more detail. When the people of Halos lead a man out of the People's House to sacrifice him, they cover him from head to toe in wool bands and walk him out in a procession. It was a great dinner.",
+   "Here's what I have so far of the Halos story: Long ago, Athamas tried to kill his son Phrixos, and later Phrixos's son saved Athamas from being sacrificed to Zeus. Zeus got angry at the family, so now the oldest man in the family is not allowed in the town hall of Halos, called the People's House. Guards watch the door. Many men from the family have left the country out of fear, because if they come back and get caught, the town forces them into the People's House. Once a man from that family is inside the People's House, they cover him in wool bands, walk him out in a procession, and sacrifice him to Zeus."
+  ]
+ },
+ "42": {
+  "title": "Day 42 · 28 December, 500 BCE · Near Pharsalos",
+  "paragraphs": [
+   "Today I rested at Polyxenos's house. In the morning Polyxenos showed me around their farms, where men drove cattle out to graze and hauled in firewood. The people who worked the land weren't slaves bought at a market. Thessalians called them penestai. Polyxenos told me the penestai's forefathers had made a bargain long ago. The penestai couldn't be sold out of the country or killed, and in return they farmed the land and gave his family a share of every harvest.",
+   "For supper I ate with some of those families in one of their houses. We had simple barley bread, and they asked me plenty of questions about Athens. An old man at the table said that some penestai were actually richer than their masters. When I told them about the family in Halos, the sacrifice didn't seem to interest them much. What bothered them was the idea of a man who couldn't go where he wanted in his own town, with guards always watching for him. The town of Halos is only two days' walk east of here, so I've decided to go there and see for myself whether any of this really happens.",
+   "Here's what I have so far of the Halos story: Long ago, Athamas tried to kill his son Phrixos, and later Phrixos's son saved Athamas from being sacrificed to Zeus. Zeus got angry at the family, so now the oldest man in that family is not allowed in the town hall of Halos, called the People's House. Guards watch the door. Many men from the family have left the country out of fear, because if they come back and get caught, the town forces them into the People's House. Once a man from that family is inside the People's House, they cover him in wool bands, walk him out in a procession, and sacrifice him to Zeus."
+  ]
  }
 };
