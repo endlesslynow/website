@@ -148,6 +148,46 @@ function markToday(){
   $('today').textContent=next<0?'Final check':+days[next].date===+now?'Today':'Next session';
   return next<0?days.length-1:next;
 }
+const activityNames={
+  Khan:'Khan Academy',retry:'Retry earlier questions',score:'Score the test',
+  break:'Break after section 2','score and flag':'Score and flag questions',
+  'per LR section (two sections)':'Review both LR sections',
+  'per RC section (two sections)':'Review both RC sections',
+  'per scored section (three sections)':'Review all 3 scored sections',
+  'LR 1':'Review LR 1','LR 2':'Review LR 2',science:'Science passage',
+  views:'Compare views',flaws:'Identify flaws',check:'Check answers',
+  'baseline review':'Review the baseline test',samples:'Sample questions',
+  'timed':'Timed section',analyze:'Analyze mistakes',evidence:'Find evidence',
+  'compare and prioritize':'Compare scores and choose skills'
+};
+
+// Each entry pairs a time block with the zero-based links it covers.
+// Keep the original link positions for saved checkmarks.
+function activitySequence(day,links,activities){
+  const blocks=activities.map((_,i)=>[i,[]]);
+  const all=links.map((_,i)=>i);
+  if(!blocks.length)return [];
+  if([25,36,46].includes(day))return [[0,all],[1,[]],[2,[]]];
+  if(day===29)return [[1,[0]],[0,[1,2,3,4]],[2,[5,6]],[3,[7]],[4,[]]];
+  const assignments={
+    1:[0,1],27:[0,0,0,0,1,2],30:[0,0,1,2,3,3,3],
+    34:[0,0,0,1,1,2],35:[0,2,3,4],37:[0,0],38:[0,0],
+    39:[0,1,2],40:[0,1,2],47:[0,1,1,1,1,1,1],
+    48:[0,1,2],49:[0,1,2],50:[2,0,1]
+  };
+  if(activities[0].name==='Khan' && !assignments[day]){
+    const runs=[];
+    links.forEach((link,n)=>{
+      const index=link.hostname==='www.khanacademy.org'?0:1;
+      if(runs.at(-1)?.[0]!==index)runs.push([index,[]]);
+      runs.at(-1)[1].push(n);
+    });
+    return [...runs,...blocks.slice(2)];
+  }
+  all.forEach(n=>blocks[assignments[day]?.[n] ?? 0][1].push(n));
+  return blocks;
+}
+
 function makeLesson(day,i){
   const lesson=document.createElement('details');
   lesson.innerHTML=`
@@ -159,21 +199,7 @@ function makeLesson(day,i){
       <div class="tasks"></div>
       <div class="instructions">${day.review}</div>
     </div>`;
-  if(day.minutes.length){
-    const budget=document.createElement('ul');
-    budget.className='budget';
-    budget.setAttribute('aria-label','Time plan');
-    const blocks=[...day.minutes];
-    if(!blocks.includes('10 break'))blocks.push('10 break');
-    for(const block of blocks){
-      const item=document.createElement('li');
-      const split=block.indexOf(' ');
-      item.innerHTML='<b>'+block.slice(0,split)+' min</b> '+block.slice(split+1);
-      budget.append(item);
-    }
-    lesson.querySelector('.body').prepend(budget);
-  }
-  const tasks=lesson.querySelector('.tasks');
+  const container=lesson.querySelector('.tasks');
   const links=day.links.map(html=>{
     const temp=document.createElement('div');
     temp.innerHTML=html;
@@ -182,41 +208,79 @@ function makeLesson(day,i){
     if(info)link.dataset.length=info.slice(1,-1);
     return link;
   });
-  // Show repeated lesson names once, above their related links.
-  let group='';
-  links.forEach((link,n)=>{
-    const task=document.createElement('div');
-    task.className='task';
-    task.innerHTML='<label><input type="checkbox"></label>';
-    const prefix=link.textContent.split(' – ')[0]+' – ';
-    if(prefix!==group){
-      group=links[n+1]?.textContent.startsWith(prefix)?prefix:'';
-      if(group){
-        const heading=document.createElement('h3');
-        heading.textContent=group.slice(0,-3);
-        tasks.append(heading);
-      }
-    }
-    if(group){
-      link.setAttribute('aria-label',link.textContent);
-      link.textContent=link.textContent.slice(group.length);
-    }
-    if(i===0 && n===1)link.textContent='Open the April 2022 test';
-    if(link.dataset.length){
-      const length=document.createElement('small');
-      length.textContent=link.dataset.length;
-      link.append(length);
-    }
-    task.append(link);
-    const box=task.querySelector('input');
-    const position=i+'-'+n;
-    const oldKey=Object.hasOwn(moved,position)?moved[position]:position;
-    const key='balanced.'+position;
-    box.checked=(read(key) || (oldKey && read(oldKey)))==='yes';
-    box.setAttribute('aria-label','Complete '+(link.getAttribute('aria-label')||link.firstChild.textContent));
-    box.onchange=()=>save(key,box.checked?'yes':'no');
-    tasks.append(task);
+  const activities=day.minutes.map(block=>{
+    const [minutes,...words]=block.split(' ');
+    return {minutes,name:words.join(' ')};
   });
+  const sequence=activitySequence(i+1,links,activities);
+  const seen=new Set();
+  let group='',tasks;
+  for(const [index,positions] of sequence){
+    const {name,minutes}=activities[index];
+    const heading=document.createElement('h3');
+    heading.className='activity';
+    const label=activityNames[name] || name[0].toUpperCase()+name.slice(1);
+    heading.textContent=label;
+    const time=document.createElement('span');
+    time.textContent=seen.has(index)?'Continued':minutes+' min'+
+      (name.startsWith('per ')?' each':sequence.filter(([j])=>j===index).length>1?' total':'');
+    seen.add(index);
+    heading.append(time);
+    container.append(heading);
+    tasks=document.createElement('div');
+    if(positions.length)container.append(tasks);
+    group='';
+    positions.forEach((n,j)=>{
+      const link=links[n];
+      const task=document.createElement('div');
+      task.className='task';
+      task.innerHTML='<label><input type="checkbox"></label>';
+      const prefix=link.textContent.split(' – ')[0]+' – ';
+      if(prefix!==group){
+        group=links[positions[j+1]]?.textContent.startsWith(prefix)?prefix:'';
+        if(group){
+          const heading=document.createElement('h3');
+          heading.textContent=group.slice(0,-3);
+          tasks.append(heading);
+        }
+      }
+      if(group){
+        link.setAttribute('aria-label',link.textContent);
+        link.textContent=link.textContent.slice(group.length);
+      }
+      if(i===0 && n===1)link.textContent='Open the April 2022 test';
+      if(link.pathname.endsWith('-sample-questions')){
+        const text=link.textContent;
+        const numbers=text.match(/Q[0-9–]+(?: and Q[0-9–]+)?/)[0];
+        const section=text.includes(' RC ')?'RC':'LR';
+        const detail=document.createElement('small');
+        detail.textContent='LSAC '+section+' sample'+(text.includes('with explanations')?' with explanations':'');
+        const action=text.includes('recheck')?'Recheck ':text.includes('first attempt')?'First attempt · ':'';
+        link.textContent=action+(numbers.length>3 && /[– ]/.test(numbers)?'Questions ':'Question ')+numbers.replaceAll('Q','');
+        link.append(detail);
+      }
+      if(link.dataset.length){
+        const length=document.createElement('small');
+        length.textContent=link.dataset.length;
+        link.append(length);
+      }
+      task.append(link);
+      const box=task.querySelector('input');
+      const position=i+'-'+n;
+      const oldKey=Object.hasOwn(moved,position)?moved[position]:position;
+      const key='balanced.'+position;
+      box.checked=(read(key) || (oldKey && read(oldKey)))==='yes';
+      box.setAttribute('aria-label','Complete '+(link.getAttribute('aria-label')||link.firstChild.textContent));
+      box.onchange=()=>save(key,box.checked?'yes':'no');
+      tasks.append(task);
+    });
+  }
+  if(activities.length && !activities.some(a=>a.name==='break')){
+    const note=document.createElement('p');
+    note.className='break';
+    note.textContent='Take a 10-minute break when you need it.';
+    container.append(note);
+  }
   lessons.push(lesson);
   $('schedule').append(lesson);
 }

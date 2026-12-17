@@ -599,7 +599,7 @@ const weeks = [
         "Thu Jan 28",
         "Wool and LR review",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=12\">April 2025 LR 2 · review Q13–25</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=15\">April 2025 LR 2 · review Q13–25</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--social-science-passage\">Wool – Overview</a> (8m 05s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point--social-science-passage\">Wool – Main point</a> (2m 40s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--social-science-passage-1\">Wool – Recognition 1</a> (2m 26s)",
