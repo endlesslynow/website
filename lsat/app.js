@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const dialog = document.querySelector('dialog');
 const days = weeks.flatMap(([topic, rows]) => rows.map(([label,title,links,review,minutes]) => ({
-  label,title,links,review,minutes,date:new Date(2026, 11 + ['Dec','Jan','Feb','Mar'].indexOf(label.slice(4,7)), Number(label.slice(8)))
+  label,title,links,review,minutes,date:new Date(2026, 11 + ['Dec','Jan','Feb','Mar','Apr'].indexOf(label.slice(4,7)), Number(label.slice(8)))
 })));
 function read(key) {
   try { return localStorage.getItem('lsat.'+key) || ''; } catch { return ''; }
@@ -188,6 +188,31 @@ function activitySequence(day,links,activities){
   return blocks;
 }
 
+const quizBoxes={};
+function sheetBlock(sheet){
+  const block=document.createElement('div');
+  block.innerHTML=`<h3 class="activity">Study sheet and quiz<span>15 min</span></h3>`;
+  [['read','#sheet-','Read the study sheet'],['quiz','#quiz-','Take the quiz']].forEach(([kind,href,text])=>{
+    const task=document.createElement('div');
+    task.className='task';
+    task.innerHTML='<label><input type="checkbox"></label><a></a>';
+    const link=task.querySelector('a');
+    link.href=href+sheet.n;
+    link.textContent=text;
+    const detail=document.createElement('small');
+    detail.textContent=sheet.title+(kind==='quiz'&&read('quiz.'+sheet.n+'.score')?' · last score '+read('quiz.'+sheet.n+'.score'):'');
+    link.append(detail);
+    const box=task.querySelector('input');
+    const key='sheet.'+sheet.n+'.'+kind;
+    box.checked=read(key)==='yes';
+    box.setAttribute('aria-label','Complete '+text+', '+sheet.title);
+    box.onchange=()=>save(key,box.checked?'yes':'no');
+    if(kind==='quiz')quizBoxes[sheet.n]={box,detail};
+    block.append(task);
+  });
+  return block;
+}
+
 function makeLesson(day,i){
   const lesson=document.createElement('details');
   lesson.innerHTML=`
@@ -274,6 +299,10 @@ function makeLesson(day,i){
       box.onchange=()=>save(key,box.checked?'yes':'no');
       tasks.append(task);
     });
+    positions.forEach(n=>{
+      const sheet=studySheets.find(l=>l.video===links[n].href);
+      if(sheet)container.append(sheetBlock(sheet));
+    });
   }
   if(activities.length && !activities.some(a=>a.name==='break')){
     const note=document.createElement('p');
@@ -286,7 +315,7 @@ function makeLesson(day,i){
 }
 weeks.forEach(([topic,rows],w)=>{
   const heading=document.createElement('h2');
-  heading.textContent=w===10?'March 2027':`Week ${w+1} · ${topic}`;
+  heading.textContent=w===10?'April 2027':`Part ${w+1} · ${topic}`;
   $('schedule').append(heading);
   rows.forEach(()=>makeLesson(days[lessons.length],lessons.length));
 });
@@ -309,13 +338,19 @@ function refreshAtMidnight(){
 }
 refreshAtMidnight();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)markToday();});
-refs.resources=['Resources',Object.entries(refs).map(([id,[title]])=>`<a href="#${id}">${title}</a>`).join('')];
+refs.resources=['Resources',Object.entries(refs).map(([id,[title]])=>`<a href="#${id}">${title}</a>`).join('')+
+  '<h3>Study sheets</h3>'+studySheets.map(l=>`<a href="#sheet-${l.n}">${l.n}. ${l.title}</a>`).join('')];
+studySheets.forEach(l=>{
+  refs['sheet-'+l.n]=['Study sheet '+l.n+' · '+l.title,`<p class="sheet-top"><a target="_blank" rel="noopener" href="${l.video}">Watch the video lesson</a> · <a href="#quiz-${l.n}">Take the quiz</a></p><div class="notes">${l.notes}</div>`];
+  refs['quiz-'+l.n]=['Quiz '+l.n+' · '+l.title,''];
+});
 function openReference(){
   const id=location.hash.slice(1);
   if(!Object.hasOwn(refs,id)){dialog.close();return;}
   const [title,html]=refs[id];
   $('heading').textContent=title;
   $('content').innerHTML=html;
+  if(id.startsWith('quiz-'))buildQuiz(Number(id.slice(5)));
   if(!dialog.open)dialog.showModal();
   $('content').scrollTop=0;
 }
@@ -327,3 +362,51 @@ window.onhashchange=openReference;
 openReference();
 
 
+
+function buildQuiz(n){
+  const questions=quizzes[n];
+  const box=$('content');
+  let answered=0,right=0;
+  questions.forEach(([question,why,...answers],q)=>{
+    const block=document.createElement('div');
+    block.className='question';
+    block.innerHTML='<p class="ask"></p><div class="choices"></div><p class="why" hidden></p>';
+    block.querySelector('.ask').textContent=(q+1)+'. '+question;
+    // Put the right answer (index 0) in a fixed but varied spot for each question.
+    const spot=((Math.imul(n*131+q*17+7,2654435761)>>>0)>>>8)%answers.length;
+    const order=answers.slice(1).map((_,i)=>i+1);
+    order.splice(spot,0,0);
+    order.forEach(i=>{
+      const button=document.createElement('button');
+      button.textContent=answers[i];
+      button.onclick=()=>{
+        block.querySelectorAll('button').forEach(b=>b.disabled=true);
+        block.querySelectorAll('button')[order.indexOf(0)].classList.add('right');
+        if(i!==0)button.classList.add('wrong');
+        const note=block.querySelector('.why');
+        note.textContent=(i===0?'Right. ':'Not quite. ')+why;
+        note.hidden=false;
+        answered++;
+        if(i===0)right++;
+        if(answered===questions.length)finish();
+      };
+      block.querySelector('.choices').append(button);
+    });
+    box.append(block);
+  });
+  const result=document.createElement('p');
+  result.className='result';
+  box.append(result);
+  function finish(){
+    const score=right+' of '+questions.length;
+    result.innerHTML='You got '+score+' right. ';
+    const again=document.createElement('a');
+    again.href='#sheet-'+n;
+    again.textContent=right<questions.length?'Read the study sheet again':'Back to the study sheet';
+    result.append(again);
+    save('quiz.'+n+'.score',score);
+    save('sheet.'+n+'.quiz','yes');
+    const shown=quizBoxes[n];
+    if(shown){shown.box.checked=true;shown.detail.textContent=studySheets[n-1].title+' · last score '+score;}
+  }
+}

@@ -36,7 +36,7 @@ const weeks = [
         ]
       ],
       [
-        "Wed Dec 23",
+        "Thu Dec 24",
         "Finding conclusions",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-conclusion--quick-guide\">Identify the conclusion – Quick guide</a> (303 words)",
@@ -53,11 +53,11 @@ const weeks = [
         [
           "50 Khan",
           "85 practice",
-          "35 retry"
+          "20 retry"
         ]
       ],
       [
-        "Thu Dec 24",
+        "Fri Dec 25",
         "Conditional logic",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--article--conditional-reasoning-logical-equivalence\">Conditional reasoning and logical equivalence</a> (1,500 words)",
@@ -75,7 +75,7 @@ const weeks = [
         ]
       ],
       [
-        "Fri Dec 25",
+        "Mon Dec 28",
         "Reading basics",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--getting-started\">Getting started with Reading Comprehension</a> (1,272 words)",
@@ -96,7 +96,7 @@ const weeks = [
     "Inferences and disputes",
     [
       [
-        "Mon Dec 28",
+        "Wed Dec 30",
         "Entailment",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-entailments-implications--quick-guide\">Identify an entailment – Quick guide</a> (458 words)",
@@ -114,11 +114,11 @@ const weeks = [
         [
           "55 Khan",
           "55 practice",
-          "60 retry"
+          "45 retry"
         ]
       ],
       [
-        "Tue Dec 29",
+        "Fri Jan 1",
         "Strongly supported inferences",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--strongly-supported-inference--quick-guide\">Strongly supported inferences – Quick guide</a> (442 words)",
@@ -137,11 +137,11 @@ const weeks = [
         [
           "45 Khan",
           "75 practice",
-          "50 retry"
+          "35 retry"
         ]
       ],
       [
-        "Wed Dec 30",
+        "Mon Jan 4",
         "Disputes",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--disputes--quick-guide\">Disputes – Quick guide</a> (283 words)",
@@ -157,11 +157,11 @@ const weeks = [
         [
           "40 Khan",
           "65 practice",
-          "65 retry"
+          "50 retry"
         ]
       ],
       [
-        "Thu Dec 31",
+        "Tue Jan 5",
         "Main point and recognition",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--main-point--quick-guide\">Main point</a> (967 words)",
@@ -179,7 +179,7 @@ const weeks = [
         ]
       ],
       [
-        "Fri Jan 1",
+        "Thu Jan 7",
         "Meaning, purpose and technique",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--clarifying-meaning--quick-guide\">Clarifying meaning</a> (641 words)",
@@ -202,7 +202,7 @@ const weeks = [
     "Argument structure and principles",
     [
       [
-        "Mon Jan 4",
+        "Fri Jan 8",
         "Technique and role",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--identify-the-technique--lesson\">Identify the technique – Video lesson</a> (6m 45s)",
@@ -221,11 +221,11 @@ const weeks = [
         [
           "65 Khan",
           "50 practice",
-          "55 retry"
+          "25 retry"
         ]
       ],
       [
-        "Tue Jan 5",
+        "Mon Jan 11",
         "Parallel reasoning",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-structure--quick-guide\">Match the structure – Quick guide</a> (456 words)",
@@ -242,11 +242,11 @@ const weeks = [
         [
           "55 Khan",
           "80 practice",
-          "35 retry"
+          "20 retry"
         ]
       ],
       [
-        "Wed Jan 6",
+        "Wed Jan 13",
         "Identifying principles",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-principle--quick-guide\">Identify the principle – Quick guide</a> (285 words)",
@@ -265,11 +265,11 @@ const weeks = [
         [
           "55 Khan",
           "70 practice",
-          "45 retry"
+          "30 retry"
         ]
       ],
       [
-        "Thu Jan 7",
+        "Fri Jan 15",
         "Applying principles",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-principles--quick-guide\">Match principles – Quick guide</a> (202 words)",
@@ -287,11 +287,11 @@ const weeks = [
         [
           "40 Khan",
           "65 practice",
-          "65 retry"
+          "50 retry"
         ]
       ],
       [
-        "Fri Jan 8",
+        "Mon Jan 18",
         "Passage structure and stance",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--organizing-information--quick-guide\">Organizing information</a> (576 words)",
@@ -315,7 +315,7 @@ const weeks = [
     "Flaws and assumptions",
     [
       [
-        "Mon Jan 11",
+        "Tue Jan 19",
         "Recognizing flaws",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-flaw--quick-guide\">Identify a flaw – Quick guide</a> (417 words)",
@@ -334,11 +334,11 @@ const weeks = [
         [
           "55 Khan",
           "60 practice",
-          "55 retry"
+          "40 retry"
         ]
       ],
       [
-        "Tue Jan 12",
+        "Thu Jan 21",
         "Matching flaws",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-flaws--quick-guide\">Match flaws – Quick guide</a> (358 words)",
@@ -356,11 +356,11 @@ const weeks = [
         [
           "60 Khan",
           "55 practice",
-          "55 retry"
+          "40 retry"
         ]
       ],
       [
-        "Wed Jan 13",
+        "Fri Jan 22",
         "Necessary assumptions",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--necessary-assumptions--learn-more\">Necessary assumptions – Learn more</a> (2,635 words)",
@@ -378,11 +378,11 @@ const weeks = [
         [
           "55 Khan",
           "90 practice",
-          "25 retry"
+          "10 retry"
         ]
       ],
       [
-        "Thu Jan 14",
+        "Mon Jan 25",
         "Sufficient assumptions",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--sufficient-assumptions--quick-guide\">Sufficient assumptions – Quick guide</a> (430 words)",
@@ -400,11 +400,11 @@ const weeks = [
         [
           "55 Khan",
           "65 practice",
-          "50 retry"
+          "35 retry"
         ]
       ],
       [
-        "Fri Jan 15",
+        "Wed Jan 27",
         "Analogies and evidence",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--new-contexts--quick-guide\">Applying to new contexts</a> (550 words)",
@@ -430,7 +430,7 @@ const weeks = [
     "Evaluating arguments",
     [
       [
-        "Mon Jan 18",
+        "Fri Jan 29",
         "Strengthen and weaken",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--strengthen--lesson\">Strengthen – Video lesson</a> (7m 05s)",
@@ -449,11 +449,11 @@ const weeks = [
         [
           "50 Khan",
           "85 practice",
-          "35 retry"
+          "20 retry"
         ]
       ],
       [
-        "Tue Jan 19",
+        "Mon Feb 1",
         "Useful evidence",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--helpful-to-know--quick-guide\">Helpful to know – Quick guide</a> (271 words)",
@@ -474,7 +474,7 @@ const weeks = [
         ]
       ],
       [
-        "Wed Jan 20",
+        "Tue Feb 2",
         "Explaining a conflict",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--explain-or-resolve--quick-guide\">Explain or resolve – Quick guide</a> (294 words)",
@@ -498,7 +498,7 @@ const weeks = [
         ]
       ],
       [
-        "Thu Jan 21",
+        "Thu Feb 4",
         "Purpose and mixed review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--primary-purpose--quick-guide\">Primary purpose</a> (364 words)",
@@ -522,7 +522,7 @@ const weeks = [
         ]
       ],
       [
-        "Fri Jan 22",
+        "Fri Feb 5",
         "Midpoint test",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">April 2025 test</a>",
@@ -541,7 +541,7 @@ const weeks = [
     "Single passages",
     [
       [
-        "Mon Jan 25",
+        "Mon Feb 8",
         "Midpoint review and Copyright",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">Review · April 2025 LR section 1</a>",
@@ -559,7 +559,7 @@ const weeks = [
         ]
       ],
       [
-        "Tue Jan 26",
+        "Wed Feb 10",
         "Science and LR review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--science-passage\">The Sun – Overview</a> (7m 23s)",
@@ -578,7 +578,7 @@ const weeks = [
         ]
       ],
       [
-        "Wed Jan 27",
+        "Fri Feb 12",
         "Inferences and RC review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-views--science-passage\">The Sun – Inferences about views</a> (4m 34s)",
@@ -596,7 +596,7 @@ const weeks = [
         ]
       ],
       [
-        "Thu Jan 28",
+        "Mon Feb 15",
         "Wool and LR review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=15\">April 2025 LR 2 · review Q13–25</a>",
@@ -618,7 +618,7 @@ const weeks = [
         ]
       ],
       [
-        "Fri Jan 29",
+        "Tue Feb 16",
         "Attitudes and mixed review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-info--social-science-passage\">Wool – Inferences about information</a> (3m 37s)",
@@ -644,7 +644,7 @@ const weeks = [
     "Paired passages and writing",
     [
       [
-        "Mon Feb 1",
+        "Thu Feb 18",
         "Comparing viewpoints",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--law-passage-sowell\">Cosmic Justice – Overview</a> (11m 43s)",
@@ -661,7 +661,7 @@ const weeks = [
         ]
       ],
       [
-        "Tue Feb 2",
+        "Fri Feb 19",
         "Paired passage practice",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q8–14 · first attempt</a>",
@@ -680,7 +680,7 @@ const weeks = [
         ]
       ],
       [
-        "Wed Feb 3",
+        "Mon Feb 22",
         "Music and microfinance",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--humanities-passage\">Music – Overview</a> (9m 04s)",
@@ -698,7 +698,7 @@ const weeks = [
         ]
       ],
       [
-        "Thu Feb 4",
+        "Wed Feb 24",
         "Analogies and timed LR",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/principles-analogies--humanities-passage\">Music – Principles and analogies</a> (2m 48s)",
@@ -718,7 +718,7 @@ const weeks = [
         ]
       ],
       [
-        "Fri Feb 5",
+        "Fri Feb 26",
         "Timed RC and writing",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=20\">April 2025 RC · timed repeat</a>",
@@ -741,7 +741,7 @@ const weeks = [
     "Practice test and review",
     [
       [
-        "Mon Feb 8",
+        "Mon Mar 1",
         "Timed stamina practice",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">January 2023 LR</a>",
@@ -757,7 +757,7 @@ const weeks = [
         ]
       ],
       [
-        "Tue Feb 9",
+        "Tue Mar 2",
         "Logical Reasoning review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">January 2023 LR</a>",
@@ -770,7 +770,7 @@ const weeks = [
         ]
       ],
       [
-        "Wed Feb 10",
+        "Thu Mar 4",
         "Reading Comprehension review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">January 2023 RC</a>",
@@ -783,7 +783,7 @@ const weeks = [
         ]
       ],
       [
-        "Thu Feb 11",
+        "Fri Mar 5",
         "First problem area",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy lessons</a>",
@@ -799,7 +799,7 @@ const weeks = [
         ]
       ],
       [
-        "Fri Feb 12",
+        "Mon Mar 8",
         "Second problem area",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy lessons</a>",
@@ -820,7 +820,7 @@ const weeks = [
     "Timed sections and writing",
     [
       [
-        "Mon Feb 15",
+        "Wed Mar 10",
         "Timed LR section",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=12\">April 2022 LR · timed repeat</a>"
@@ -834,7 +834,7 @@ const weeks = [
         ]
       ],
       [
-        "Tue Feb 16",
+        "Fri Mar 12",
         "Timed RC section",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=20\">April 2022 RC · timed repeat</a>"
@@ -848,7 +848,7 @@ const weeks = [
         ]
       ],
       [
-        "Wed Feb 17",
+        "Mon Mar 15",
         "Second timed essay",
         [
           "<a href=\"#second-essay\">Second essay · library access</a>"
@@ -863,7 +863,7 @@ const weeks = [
         ]
       ],
       [
-        "Thu Feb 18",
+        "Tue Mar 16",
         "Timed LR section",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">April 2025 LR 1 · timed repeat</a>"
@@ -877,7 +877,7 @@ const weeks = [
         ]
       ],
       [
-        "Fri Feb 19",
+        "Thu Mar 18",
         "Timed RC section",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=20\">April 2025 RC · timed repeat</a>"
@@ -896,7 +896,7 @@ const weeks = [
     "Final practice and revision",
     [
       [
-        "Mon Feb 22",
+        "Fri Mar 19",
         "Final test and stamina practice",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202026_accessible.pdf#page=4\">September 2025 test</a>",
@@ -910,7 +910,7 @@ const weeks = [
         ]
       ],
       [
-        "Tue Feb 23",
+        "Mon Mar 22",
         "Compare results",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202026_accessible.pdf#page=4\">September 2025 test</a>",
@@ -928,7 +928,7 @@ const weeks = [
         ]
       ],
       [
-        "Wed Feb 24",
+        "Wed Mar 24",
         "Logical Reasoning revision",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy examples</a>",
@@ -944,7 +944,7 @@ const weeks = [
         ]
       ],
       [
-        "Thu Feb 25",
+        "Fri Mar 26",
         "Reading Comprehension revision",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy examples</a>",
@@ -960,7 +960,7 @@ const weeks = [
         ]
       ],
       [
-        "Fri Feb 26",
+        "Mon Mar 29",
         "Final review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy examples</a>",
@@ -981,7 +981,7 @@ const weeks = [
     "Final check",
     [
       [
-        "Mon Mar 1",
+        "Thu Apr 1",
         "Final check",
         [],
         "<p>Compare April 2022 and September 2025 accuracy by section, then compare the two 2025 scaled scores. List the skills that still need work.</p>",
@@ -993,7 +993,7 @@ const weeks = [
 const refs = {
   "guide": [
     "How to use this plan",
-    "<p><strong>December 21, 2026 through March 1, 2027</strong> · 50 weekdays · Three hours available per day · No account required</p>\n<p>Start with Day 1. Record each answer on paper before looking at a key. Mark guesses with a question mark. The two 2025 tests stay unseen until Days 25 and 46. Skip Logic Games in the older papers. PDF page numbers count the cover.</p>\n<p><strong>Logical Reasoning (LR)</strong> asks you to analyze a short argument. <strong>Reading Comprehension (RC)</strong> asks you to read one passage or a pair. The same question number can appear in both sections. Use the section named in the link.</p>\n<p><strong>Daily time budget</strong> · Each row gives minutes for the whole day. Allow 170 minutes of study and a 10-minute break. On four-section test days the break is already included. The numbers are planning estimates, so stop early if your review is complete.</p>\n<p><strong>How the estimates work</strong> · The 58 Khan articles contain about 59,500 words. The 69 videos run 6 hours 11 minutes 58 seconds. Each link shows the measured word count or normal playback time. For active study I used 105 words per minute plus two minutes per article, and 1.35 times video length plus two minutes per lesson or five per worked example.</p>\n<p><strong>Practice includes checking answers.</strong> Allow roughly 10–12 minutes for a fresh LR question, six for a repeat, four per logic item and six per case. For a fresh RC set, allow 12 minutes to read and map the passage plus six per question. Timed sections and full-section reviews have separate budgets. Blocks are rounded to five minutes.</p>\n<p><strong>Retry time</strong> · Use the final block for earlier errors. Start with questions due for a second attempt, then review guesses and slow answers. For a longer retry block, spend up to 30 minutes on questions from two study days ago, then return to the same weekday last week. If nothing is due, explain your closest two choices on the hardest items. If the assigned material takes longer, use this block to finish it.</p>\n<p><strong>Review rule</strong> · Before checking the key, retry uncertain answers untimed. For each wrong answer or lucky guess, record the question, your reasoning, the decisive evidence and the mistake. Retry it two study days later and again the following week. If you miss it again, revisit the matching lesson and work its example before the next mixed set. When correct answers turn into mistakes under time pressure, prioritize timed practice. When you still miss them untimed, revisit the reasoning first.</p>\n<p><strong>What counts as progress</strong> · Track first attempts separately from repeats. Day 1 gives a baseline by section. Compare the scaled scores from Days 25 and 46 with each other. Use the three fresh sections and the conversion chart in that specific PDF. The fourth section is a repeat for endurance. A repeated test cannot give you an independent score estimate.</p>\n<p><strong>Test timing</strong> · This plan uses the <a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/prepare/types-lsat-questions\">format through June 2027</a>. Use 35 minutes per section and take 10 minutes after the second of four sections. The unscored section on the real test can appear anywhere. The PDFs do not reproduce the test software. <a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat-will-look-little-different-starting-august-2027\">The format changes in August 2027.</a></p>\n<p><strong>When a skill is still weak</strong> · If you cannot justify an answer without the key, mark it for review even if you chose correctly. After the midpoint, give the next review block to the error type that cost you the most first-attempt points. Use the drill index to find the matching questions. If you already remember an answer, explain what would have to change to make one wrong choice correct.</p>\n<p><strong>Sources</strong> · Khan Academy teaches each topic. LSAC papers supply official questions and answer keys. LSAC web samples include explanations. The casebook, logic exercises and writing prompts are original practice with suggested answers. They are excluded from score estimates.</p>\n<p><a href=\"#casebook\">Casebook</a> · <a href=\"#logic-exercises\">Logic exercises</a> · <a href=\"#practice-essay\">Practice essay</a> · <a href=\"#second-essay\">Second essay</a> · <a href=\"#drill-index\">Drill index</a></p>"
+    "<p><strong>December 21, 2026 through April 1, 2027</strong> · 50 study days, three or four a week · Three hours available per day · No account required</p>\n<p>Start with Day 1. On days with a Khan Academy video lesson, read the study sheet for that lesson after the videos, then take its five-question quiz. Record each answer on paper before looking at a key. Mark guesses with a question mark. The two 2025 tests stay unseen until Days 25 and 46. Skip Logic Games in the older papers. PDF page numbers count the cover.</p>\n<p><strong>Logical Reasoning (LR)</strong> asks you to analyze a short argument. <strong>Reading Comprehension (RC)</strong> asks you to read one passage or a pair. The same question number can appear in both sections. Use the section named in the link.</p>\n<p><strong>Daily time budget</strong> · Each row gives minutes for the whole day. Allow 170 minutes of study and a 10-minute break. On four-section test days the break is already included. The numbers are planning estimates, so stop early if your review is complete.</p>\n<p><strong>How the estimates work</strong> · The 58 Khan articles contain about 59,500 words. The 69 videos run 6 hours 11 minutes 58 seconds. Each link shows the measured word count or normal playback time. For active study I used 105 words per minute plus two minutes per article, and 1.35 times video length plus two minutes per lesson or five per worked example.</p>\n<p><strong>Practice includes checking answers.</strong> Allow roughly 10–12 minutes for a fresh LR question, six for a repeat, four per logic item and six per case. For a fresh RC set, allow 12 minutes to read and map the passage plus six per question. Timed sections and full-section reviews have separate budgets. Blocks are rounded to five minutes.</p>\n<p><strong>Retry time</strong> · Use the final block for earlier errors. Start with questions due for a second attempt, then review guesses and slow answers. For a longer retry block, spend up to 30 minutes on questions from two study days ago, then return to the study day one week earlier. If nothing is due, explain your closest two choices on the hardest items. If the assigned material takes longer, use this block to finish it.</p>\n<p><strong>Review rule</strong> · Before checking the key, retry uncertain answers untimed. For each wrong answer or lucky guess, record the question, your reasoning, the decisive evidence and the mistake. Retry it two study days later and again the following week. If you miss it again, revisit the matching lesson and work its example before the next mixed set. When correct answers turn into mistakes under time pressure, prioritize timed practice. When you still miss them untimed, revisit the reasoning first.</p>\n<p><strong>What counts as progress</strong> · Track first attempts separately from repeats. Day 1 gives a baseline by section. Compare the scaled scores from Days 25 and 46 with each other. Use the three fresh sections and the conversion chart in that specific PDF. The fourth section is a repeat for endurance. A repeated test cannot give you an independent score estimate.</p>\n<p><strong>Test timing</strong> · This plan uses the <a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/prepare/types-lsat-questions\">format through June 2027</a>. Use 35 minutes per section and take 10 minutes after the second of four sections. The unscored section on the real test can appear anywhere. The PDFs do not reproduce the test software. <a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat-will-look-little-different-starting-august-2027\">The format changes in August 2027.</a></p>\n<p><strong>When a skill is still weak</strong> · If you cannot justify an answer without the key, mark it for review even if you chose correctly. After the midpoint, give the next review block to the error type that cost you the most first-attempt points. Use the drill index to find the matching questions. If you already remember an answer, explain what would have to change to make one wrong choice correct.</p>\n<p><strong>Sources</strong> · Khan Academy teaches each topic. LSAC papers supply official questions and answer keys. LSAC web samples include explanations. The casebook, logic exercises and writing prompts are original practice with suggested answers. They are excluded from score estimates.</p>\n<p><a href=\"#casebook\">Casebook</a> · <a href=\"#logic-exercises\">Logic exercises</a> · <a href=\"#practice-essay\">Practice essay</a> · <a href=\"#second-essay\">Second essay</a> · <a href=\"#drill-index\">Drill index</a></p>"
   ],
   "official": [
     "Official answer keys",

@@ -339,5 +339,61 @@ var CROSSING_ENGLISH = {
    "For supper I ate with some of those families in one of their houses. We had simple barley bread, and they asked me plenty of questions about Athens. An old man at the table said that some penestai were actually richer than their masters. When I told them about the family in Halos, the sacrifice didn't seem to interest them much. What bothered them was the idea of a man who couldn't go where he wanted in his own town, with guards always watching for him. The town of Halos is only two days' walk east of here, so I've decided to go there and see for myself whether any of this really happens.",
    "Here's what I have so far of the Halos story: Long ago, Athamas tried to kill his son Phrixos, and later Phrixos's son saved Athamas from being sacrificed to Zeus. Zeus got angry at the family, so now the oldest man in that family is not allowed in the town hall of Halos, called the People's House. Guards watch the door. Many men from the family have left the country out of fear, because if they come back and get caught, the town forces them into the People's House. Once a man from that family is inside the People's House, they cover him in wool bands, walk him out in a procession, and sacrifice him to Zeus."
   ]
+ },
+ "43": {
+  "title": "Day 43 · 29 December, 500 BCE · Attica",
+  "paragraphs": [
+   "Note: Arion is now staying at Polyxenos's estate for a week. Here, he's reflecting on his journey so far. You can see the region he's talking about on the highlighted section of the map.",
+   "Athens feels packed, with tight city streets. Now that the old rulers are gone, citizens run things through their own local districts and a big council.",
+   "Once you leave town, it opens up into small villages, olive trees, vineyards, and grain plains around a famous sanctuary to Demeter. Regular farmers live alongside rich households and slaves. Up in the drier hills by the border, things feel tenser, and people are still talking about recent fighting with the Boeotians."
+  ]
+ },
+ "44": {
+  "title": "Day 44 · 30 December, 500 BCE · Boeotia",
+  "paragraphs": [
+   "Note: Arion is now staying at Polyxenos's estate for a week. Here, he's reflecting on his journey so far. You can see the region he's talking about on the highlighted section of the map.",
+   "Boeotia feels much wider and wetter than Attica. It's real farming country full of grain fields, vineyards, and oxen, with soggy low ground around a big lake.",
+   "The towns sit separately across the plain, and they don't all get along. Thebes is the biggest and tries to run things, with most places sharing its silver shield coin. Still, a few towns push back, and Plataea actually sided with Athens. Even the accent sounds a little different here, and nobody's forgotten the recent war with Athens."
+  ]
+ },
+ "45": {
+  "title": "Day 45 · 31 December, 500 BCE · Phocis and Delphi",
+  "paragraphs": [
+   "Note: Arion is now staying at Polyxenos's estate for a week. Here, he's reflecting on his journey so far. You can see the region he's talking about on the highlighted section of the map.",
+   "Phocis is mostly steep hills and narrow valleys, with no big city in charge. People live in smaller scattered towns, grazing flocks on the rough slopes and growing grain where the valleys widen out. They mostly keep to themselves, except when they band together against outsiders like the Thessalians, who they've got an old grudge against.",
+   "Delphi feels like a different world. It's a huge sanctuary to Apollo built on steep terraces, packed with fancy temples, sculptures, and expensive gifts. Visitors travel there from all over Greece, so you hear every kind of accent in the crowds."
+  ]
+ },
+ "46": {
+  "title": "Day 46 · 1 January, 499 BCE · The Locrians of Amphissa and the Dorians",
+  "paragraphs": [
+   "Note: Arion is now staying at Polyxenos's estate for a week. Here, he's reflecting on his journey so far. You can see the region he's talking about on the highlighted section of the map.",
+   "Out in these western hills, flat farmland disappears fast. The main town sits at the edge of a small basin, and right past it you're back on rough slopes full of sheep and goats.",
+   "Over the hills is Doris, just one tight, chilly valley with three tiny towns. There's barely any room to plough before the hillsides take over again, and in winter everyone stays bundled up in thick wool cloaks. It doesn't look like much, which makes it wild to hear how proud they are of their old family ties to Sparta."
+  ]
+ },
+ "47": {
+  "title": "Day 47 · 2 January, 499 BCE · Malis and the Locrians by the gulf",
+  "paragraphs": [
+   "Note: Arion is now staying at Polyxenos's estate for a week. Here, he's reflecting on his journey so far. You can see the region he's talking about on the highlighted section of the map.",
+   "Everything here revolves around one tight pass squeezed right between the mountains and the sea. Past the narrows, the land opens into wet river plains by the gulf, with animals grazing up on the slopes.",
+   "Right by the road, hot springs steam out of the ground near a shrine to Demeter where delegates from different regions meet. Just past the pass, there's a small Locrian town where travellers stop for bread, wine, and directions. Being here means dealing with cold water, wet clothes, and everyone heading north or south funneling straight past your door."
+  ]
+ },
+ "48": {
+  "title": "Day 48 · 3 January, 499 BCE · The Achaeans of Mount Othrys",
+  "paragraphs": [
+   "Note: Arion is now staying at Polyxenos's estate for a week. Here, he's reflecting on his journey so far. You can see the region he's talking about on the highlighted section of the map.",
+   "Crossing these hills means cold, steep climbs through woods and rough grazing land before the plain of Thessaly suddenly opens up below. Down by the coast there are smaller pockets of farmland, and you feel the difference right away between hill life and the rich flatlands to the north.",
+   "The Thessalians hold a lot of sway over the people here, and there's old tension over borders and grazing land. Still, the locals keep their own towns and their own strange traditions. Down at one coastal town, people tell a weird story about an old family curse. Supposedly, the oldest man in that family isn't allowed inside the town hall, or they'll sacrifice him to Zeus. Ask two different people about it, though, and you'll get two different versions."
+  ]
+ },
+ "49": {
+  "title": "Day 49 · 4 January, 499 BCE · Thessaly",
+  "paragraphs": [
+   "Note: Arion is now staying at Polyxenos's estate for a week. Here, he's reflecting on his journey so far. You can see the region he's talking about on the highlighted section of the map.",
+   "Thessaly's a massive flat plain built for horses and cattle. Wealthy families run big estates out here, and their riders are famous all over Greece. Even the round stone tombs under mounds of dirt outside town show off how much money and power they've got.",
+   "A lot of the farm work's done by locals who work the estate fields and hand over part of every harvest. People say that by old custom their masters can't kill them or sell them out of the country, and some of them actually end up richer than the men they work for."
+  ]
  }
 };
