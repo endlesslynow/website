@@ -20,3 +20,22 @@
 - `lsat/app.js`, `index.html` and `style.css` are the old versions plus the sheet, quiz and April changes. Saved ticks from the old plan still work.
 - Checked in headless Edge: all 51 days load, all 14 study sheet blocks appear, and a quiz answered correctly and incorrectly shows the right colours and explanations.
 - Not seen yet: the study sheet pop-up, the final quiz score line, the page on a phone, and anything on the live site.
+
+## 2026-12-20 later still: plan starts with Identify the conclusion, quizzes are LSAT-style
+
+- The old Days 1 and 2 (baseline test with the Khan "About" page, and getting-started articles) are deleted. Day 1 is now "Finding conclusions" on Monday 21 December. 48 study days plus the final check on Thursday 1 April. Weeks alternate 3 and 4 study days.
+- Text that depended on the baseline test or on day numbers was fixed in `lsat/plan.js`: Day 3 now takes the April 2022 passages fresh, "Repeat" labels on April 2022 questions are gone, day references shifted down by two, guide and final check rewritten, Khan article count recounted (52 articles, about 53,300 words).
+- `lsat/app.js` has OFFSET = 2 so saved ticks and the special day rules still line up with the old day numbers.
+- `lsat/quizzes.js` is rewritten: 4 LSAT-style questions per study sheet, each with an original short argument, practising that video's skill. Study sheet block is now 20 minutes; the extra 5 come from that day's practice block.
+- The user chose to keep the LSAT test booklet PDFs for the daily practice and full tests. Real LSAT questions can't be copied onto the site.
+- Checked in headless Edge: 49 days load, 14 study sheet blocks, Day 1 and 1 April dates right, a quiz with two-speaker passages shows and marks answers.
+- Not seen yet: the page on a phone, the study sheet pop-up, the live site. Nothing uploaded.
+
+## 2026-12-20 last: each day is notes and test, everything else is optional
+
+- Each day now shows "Notes and test" first (buttons "Read the notes" and "Take the test"), then one section called "Optional links" with every other link: Khan articles and videos, LSAT booklet questions, casebook. Time blocks, minutes and the break reminder are no longer shown. The unused time-block code was removed from `lsat/app.js`.
+- Pop-up titles say "Notes N" and "Test N". The Resources list has a "Notes" section.
+- `lsat/plan.js` guide: removed the four paragraphs about minutes and time blocks, removed "Three hours available per day", rewrote the opening to explain notes, test and optional links.
+- Only 13 of the 48 study days have notes (Day 9 has two). The other 35 days now show only optional links. The user has not yet said whether those days should stay.
+- Checked in headless Edge: 14 notes-and-test sections, 48 optional-links sections, Day 1 and Day 2 look right.
+- Later: "Optional links" is now a closed section that opens when tapped. The day's instructions are inside it. Checked closed and open in headless Edge.

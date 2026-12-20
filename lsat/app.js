@@ -10,6 +10,8 @@ function save(key,value) {
   try { localStorage.setItem('lsat.'+key,value); }
   catch { $('mode').textContent='Browser storage unavailable. Changes will be lost on reload.'; }
 }
+// Days 1 and 2 of the old plan were removed. OFFSET keeps saved ticks and day rules on their old numbers.
+const OFFSET=2;
 // Previous checkbox positions for tasks moved in the balanced plan.
 const moved = {
   "0-0": "1-0",
@@ -148,51 +150,11 @@ function markToday(){
   $('today').textContent=next<0?'Final check':+days[next].date===+now?'Today':'Next session';
   return next<0?days.length-1:next;
 }
-const activityNames={
-  Khan:'Khan Academy',retry:'Retry earlier questions',score:'Score the test',
-  break:'Break after section 2','score and flag':'Score and flag questions',
-  'per LR section (two sections)':'Review both LR sections',
-  'per RC section (two sections)':'Review both RC sections',
-  'per scored section (three sections)':'Review all 3 scored sections',
-  'LR 1':'Review LR 1','LR 2':'Review LR 2',science:'Science passage',
-  views:'Compare views',flaws:'Identify flaws',check:'Check answers',
-  'baseline review':'Review the baseline test',samples:'Sample questions',
-  'timed':'Timed section',analyze:'Analyze mistakes',evidence:'Find evidence',
-  'compare and prioritize':'Compare scores and choose skills'
-};
-
-// Each entry pairs a time block with the zero-based links it covers.
-// Keep the original link positions for saved checkmarks.
-function activitySequence(day,links,activities){
-  const blocks=activities.map((_,i)=>[i,[]]);
-  const all=links.map((_,i)=>i);
-  if(!blocks.length)return [];
-  if([25,36,46].includes(day))return [[0,all],[1,[]],[2,[]]];
-  if(day===29)return [[1,[0]],[0,[1,2,3,4]],[2,[5,6]],[3,[7]],[4,[]]];
-  const assignments={
-    1:[0,1],27:[0,0,0,0,1,2],30:[0,0,1,2,3,3,3],
-    34:[0,0,0,1,1,2],35:[0,2,3,4],37:[0,0],38:[0,0],
-    39:[0,1,2],40:[0,1,2],47:[0,1,1,1,1,1,1],
-    48:[0,1,2],49:[0,1,2],50:[2,0,1]
-  };
-  if(activities[0].name==='Khan' && !assignments[day]){
-    const runs=[];
-    links.forEach((link,n)=>{
-      const index=link.hostname==='www.khanacademy.org'?0:1;
-      if(runs.at(-1)?.[0]!==index)runs.push([index,[]]);
-      runs.at(-1)[1].push(n);
-    });
-    return [...runs,...blocks.slice(2)];
-  }
-  all.forEach(n=>blocks[assignments[day]?.[n] ?? 0][1].push(n));
-  return blocks;
-}
-
 const quizBoxes={};
 function sheetBlock(sheet){
   const block=document.createElement('div');
-  block.innerHTML=`<h3 class="activity">Study sheet and quiz<span>15 min</span></h3>`;
-  [['read','#sheet-','Read the study sheet'],['quiz','#quiz-','Take the quiz']].forEach(([kind,href,text])=>{
+  block.innerHTML=`<h3 class="activity">Notes and test</h3>`;
+  [['read','#sheet-','Read the notes'],['quiz','#quiz-','Take the test']].forEach(([kind,href,text])=>{
     const task=document.createElement('div');
     task.className='task';
     task.innerHTML='<label><input type="checkbox"></label><a></a>';
@@ -217,7 +179,7 @@ function makeLesson(day,i){
   const lesson=document.createElement('details');
   lesson.innerHTML=`
     <summary>
-      <span class="meta">${i<50?'Day '+(i+1)+' · ':''}<time>${day.label}</time><span class="tag"></span></span>
+      <span class="meta">${i<days.length-1?'Day '+(i+1)+' · ':''}<time>${day.label}</time><span class="tag"></span></span>
       <strong>${day.title}</strong>
     </summary>
     <div class="body">
@@ -233,28 +195,22 @@ function makeLesson(day,i){
     if(info)link.dataset.length=info.slice(1,-1);
     return link;
   });
-  const activities=day.minutes.map(block=>{
-    const [minutes,...words]=block.split(' ');
-    return {minutes,name:words.join(' ')};
-  });
-  const sequence=activitySequence(i+1,links,activities);
-  const seen=new Set();
-  let group='',tasks;
-  for(const [index,positions] of sequence){
-    const {name,minutes}=activities[index];
-    const heading=document.createElement('h3');
-    heading.className='activity';
-    const label=activityNames[name] || name[0].toUpperCase()+name.slice(1);
-    heading.textContent=label;
-    const time=document.createElement('span');
-    time.textContent=seen.has(index)?'Continued':minutes+' min'+
-      (name.startsWith('per ')?' each':sequence.filter(([j])=>j===index).length>1?' total':'');
-    seen.add(index);
-    heading.append(time);
-    container.append(heading);
-    tasks=document.createElement('div');
-    if(positions.length)container.append(tasks);
-    group='';
+  // The notes and test for this day's lesson come first, then every other link.
+  studySheets.filter(sheet=>links.some(link=>link.href===sheet.video))
+    .forEach(sheet=>container.append(sheetBlock(sheet)));
+  // Optional links stay hidden until opened. The day's instructions go inside too.
+  const optional=document.createElement('details');
+  optional.className='optional';
+  optional.innerHTML='<summary>Optional links</summary>';
+  const tasks=document.createElement('div');
+  optional.append(tasks);
+  const instructions=lesson.querySelector('.instructions');
+  if(links.length){
+    container.append(optional);
+    optional.append(instructions);
+  }
+  const positions=links.map((_,n)=>n);
+  let group='';
     positions.forEach((n,j)=>{
       const link=links[n];
       const task=document.createElement('div');
@@ -273,7 +229,6 @@ function makeLesson(day,i){
         link.setAttribute('aria-label',link.textContent);
         link.textContent=link.textContent.slice(group.length);
       }
-      if(i===0 && n===1)link.textContent='Open the April 2022 test';
       if(link.pathname.endsWith('-sample-questions')){
         const text=link.textContent;
         const numbers=text.match(/Q[0-9–]+(?: and Q[0-9–]+)?/)[0];
@@ -291,7 +246,7 @@ function makeLesson(day,i){
       }
       task.append(link);
       const box=task.querySelector('input');
-      const position=i+'-'+n;
+      const position=(i+OFFSET)+'-'+n;
       const oldKey=Object.hasOwn(moved,position)?moved[position]:position;
       const key='balanced.'+position;
       box.checked=(read(key) || (oldKey && read(oldKey)))==='yes';
@@ -299,17 +254,6 @@ function makeLesson(day,i){
       box.onchange=()=>save(key,box.checked?'yes':'no');
       tasks.append(task);
     });
-    positions.forEach(n=>{
-      const sheet=studySheets.find(l=>l.video===links[n].href);
-      if(sheet)container.append(sheetBlock(sheet));
-    });
-  }
-  if(activities.length && !activities.some(a=>a.name==='break')){
-    const note=document.createElement('p');
-    note.className='break';
-    note.textContent='Take a 10-minute break when you need it.';
-    container.append(note);
-  }
   lessons.push(lesson);
   $('schedule').append(lesson);
 }
@@ -339,10 +283,10 @@ function refreshAtMidnight(){
 refreshAtMidnight();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)markToday();});
 refs.resources=['Resources',Object.entries(refs).map(([id,[title]])=>`<a href="#${id}">${title}</a>`).join('')+
-  '<h3>Study sheets</h3>'+studySheets.map(l=>`<a href="#sheet-${l.n}">${l.n}. ${l.title}</a>`).join('')];
+  '<h3>Notes</h3>'+studySheets.map(l=>`<a href="#sheet-${l.n}">${l.n}. ${l.title}</a>`).join('')];
 studySheets.forEach(l=>{
-  refs['sheet-'+l.n]=['Study sheet '+l.n+' · '+l.title,`<p class="sheet-top"><a target="_blank" rel="noopener" href="${l.video}">Watch the video lesson</a> · <a href="#quiz-${l.n}">Take the quiz</a></p><div class="notes">${l.notes}</div>`];
-  refs['quiz-'+l.n]=['Quiz '+l.n+' · '+l.title,''];
+  refs['sheet-'+l.n]=['Notes '+l.n+' · '+l.title,`<p class="sheet-top"><a target="_blank" rel="noopener" href="${l.video}">Watch the video lesson</a> · <a href="#quiz-${l.n}">Take the test</a></p><div class="notes">${l.notes}</div>`];
+  refs['quiz-'+l.n]=['Test '+l.n+' · '+l.title,''];
 });
 function openReference(){
   const id=location.hash.slice(1);
@@ -367,11 +311,13 @@ function buildQuiz(n){
   const questions=quizzes[n];
   const box=$('content');
   let answered=0,right=0;
-  questions.forEach(([question,why,...answers],q)=>{
+  questions.forEach(([passage,question,why,...answers],q)=>{
     const block=document.createElement('div');
     block.className='question';
-    block.innerHTML='<p class="ask"></p><div class="choices"></div><p class="why" hidden></p>';
-    block.querySelector('.ask').textContent=(q+1)+'. '+question;
+    block.innerHTML='<p class="number"></p><div class="passage"></div><p class="ask"></p><div class="choices"></div><p class="why" hidden></p>';
+    block.querySelector('.number').textContent='Question '+(q+1)+' of '+questions.length;
+    passage.split('\n\n').forEach(text=>{const p=document.createElement('p');p.textContent=text;block.querySelector('.passage').append(p);});
+    block.querySelector('.ask').textContent=question;
     // Put the right answer (index 0) in a fixed but varied spot for each question.
     const spot=((Math.imul(n*131+q*17+7,2654435761)>>>0)>>>8)%answers.length;
     const order=answers.slice(1).map((_,i)=>i+1);
@@ -402,7 +348,7 @@ function buildQuiz(n){
     result.innerHTML='You got '+score+' right. ';
     const again=document.createElement('a');
     again.href='#sheet-'+n;
-    again.textContent=right<questions.length?'Read the study sheet again':'Back to the study sheet';
+    again.textContent=right<questions.length?'Read the notes again':'Back to the notes';
     result.append(again);
     save('quiz.'+n+'.score',score);
     save('sheet.'+n+'.quiz','yes');
