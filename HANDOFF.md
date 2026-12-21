@@ -39,3 +39,19 @@
 - Only 13 of the 48 study days have notes (Day 9 has two). The other 35 days now show only optional links. The user has not yet said whether those days should stay.
 - Checked in headless Edge: 14 notes-and-test sections, 48 optional-links sections, Day 1 and Day 2 look right.
 - Later: "Optional links" is now a closed section that opens when tapped. The day's instructions are inside it. Checked closed and open in headless Edge.
+
+## 2026-12-21 LSAT quiz review and official PDF downloads
+
+- Audited `lsat/quizzes.js` (56 original short argument questions across 14 quizzes) against `lsat/lessons.js` and `lsat/plan.js`. Found sound answer keys, but a strong longest answer tell (38 of 56, 68%), a caution word tell (29% right vs 7% wrong), 4 choices instead of 5, and no notes or quizzes yet for Weaken, Helpful to know, Explain, Resolve a conflict, Worked examples, or Reading Comprehension.
+- Downloaded the 5 free official LSAC disclosure booklet PDFs linked in `lsat/plan.js` into `C:\Users\Zachar\Downloads`:
+  - `April-2022-LSAT-Disclosure-Booklet.pdf` (519,457 bytes)
+  - `January-2023-LSAT-Disclosure-Booklet.pdf` (440,421 bytes)
+  - `Disclosure-2024.pdf` (481,802 bytes)
+  - `Disclosure-2025.pdf` (564,926 bytes, from `Disclosure%202025_accessible.pdf`)
+  - `Disclosure-2026.pdf` (669,840 bytes, from `Disclosure%202026_accessible.pdf`)
+- All 5 verified with valid `%PDF-` headers. Did not modify any site code (`lsat/quizzes.js`, `lsat/plan.js`, `lsat/style.css`) and did not copy copyrighted LSAC text onto the site.
+- Later on 2026-12-21:
+  - Rewrote `lsat/quizzes.js` with 70 **original** 5 choice (A to E) LSAT style Logical Reasoning questions (5 per study sheet across all 14 sheets). Zero LSAC PDF or third party text was copied.
+  - Verified with Node audit script: 14 quizzes x 5 questions = 70 total, 5 choices each, strictly longest answer down from 68% to 16% (chance is 20%), average choice words 14.2 right vs 13.4 wrong, answer positions evenly spread (`14, 11, 16, 13, 16`), zero hyphens or dashes in quiz prose, zero draft notes.
+  - Updated `lsat/style.css` for phone readability: 17px passages/questions/notes, open line height (1.7 to 1.72), subtle letter and word spacing, circular A to E choice badges via CSS counter, 48px minimum tap targets, full screen dialog layout at <=600px with `overflow: hidden` to avoid double scrollbars, and `overflow-wrap: break-word` with `min-width: 0`.
+  - Visually verified `lsat/index.html#quiz-1` inside a true 390px x 844px iframe in headless Edge: clean wrapping, readable spacing, close button visible, badges aligned. Added `overflow: hidden` after noticing a second scrollbar on the dialog wrapper; not checked again on a real phone or uploaded yet.
