@@ -153,8 +153,8 @@ function markToday(){
 const quizBoxes={};
 function sheetBlock(sheet){
   const block=document.createElement('div');
-  block.innerHTML=`<h3 class="activity">Notes and test</h3>`;
-  [['read','#sheet-','Read the notes'],['quiz','#quiz-','Take the test']].forEach(([kind,href,text])=>{
+  block.innerHTML=`<h3 class="activity">Notes and tests</h3>`;
+  [['read','#sheet-','Read the notes'],['quiz','#quiz-','Take Practice Test'],['real','#real-','Real Quiz']].forEach(([kind,href,text])=>{
     const task=document.createElement('div');
     task.className='task';
     task.innerHTML='<label><input type="checkbox"></label><a></a>';
@@ -162,14 +162,14 @@ function sheetBlock(sheet){
     link.href=href+sheet.n;
     link.textContent=text;
     const detail=document.createElement('small');
-    detail.textContent=sheet.title+(kind==='quiz'&&read('quiz.'+sheet.n+'.score')?' · last score '+read('quiz.'+sheet.n+'.score'):'');
+    detail.textContent=sheet.title+(kind!=='read'&&read(kind+'.'+sheet.n+'.score')?' · last score '+read(kind+'.'+sheet.n+'.score'):'');
     link.append(detail);
     const box=task.querySelector('input');
     const key='sheet.'+sheet.n+'.'+kind;
     box.checked=read(key)==='yes';
     box.setAttribute('aria-label','Complete '+text+', '+sheet.title);
     box.onchange=()=>save(key,box.checked?'yes':'no');
-    if(kind==='quiz')quizBoxes[sheet.n]={box,detail};
+    if(kind!=='read')quizBoxes[kind+sheet.n]={box,detail};
     block.append(task);
   });
   return block;
@@ -285,8 +285,9 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)markToday(
 refs.resources=['Resources',Object.entries(refs).map(([id,[title]])=>`<a href="#${id}">${title}</a>`).join('')+
   '<h3>Notes</h3>'+studySheets.map(l=>`<a href="#sheet-${l.n}">${l.n}. ${l.title}</a>`).join('')];
 studySheets.forEach(l=>{
-  refs['sheet-'+l.n]=['Notes '+l.n+' · '+l.title,`<p class="sheet-top"><a target="_blank" rel="noopener" href="${l.video}">Watch the video lesson</a> · <a href="#quiz-${l.n}">Take the test</a></p><div class="notes">${l.notes}</div>`];
-  refs['quiz-'+l.n]=['Test '+l.n+' · '+l.title,''];
+  refs['sheet-'+l.n]=['Notes '+l.n+' · '+l.title,`<p class="sheet-top"><a target="_blank" rel="noopener" href="${l.video}">Watch the video lesson</a> · <a href="#quiz-${l.n}">Take Practice Test</a> · <a href="#real-${l.n}">Real Quiz</a></p><div class="notes">${l.notes}</div>`];
+  refs['real-'+l.n]=['Real Quiz '+l.n+' · '+l.title,''];
+  refs['quiz-'+l.n]=['Practice Test '+l.n+' · '+l.title,''];
 });
 function openReference(){
   const id=location.hash.slice(1);
@@ -294,7 +295,7 @@ function openReference(){
   const [title,html]=refs[id];
   $('heading').textContent=title;
   $('content').innerHTML=html;
-  if(id.startsWith('quiz-'))buildQuiz(Number(id.slice(5)));
+  if(id.startsWith('quiz-') || id.startsWith('real-'))buildQuiz(Number(id.slice(5)),id.slice(0,4));
   if(!dialog.open)dialog.showModal();
   $('content').scrollTop=0;
 }
@@ -307,33 +308,39 @@ openReference();
 
 
 
-function buildQuiz(n){
-  const questions=quizzes[n];
+function buildQuiz(n,kind){
+  const real=kind==='real';
+  const questions=real?realQuizzes[n]:quizzes[n];
   const box=$('content');
   let answered=0,right=0;
-  questions.forEach(([passage,question,why,...answers],q)=>{
+  questions.forEach((row,q)=>{
+    const [exam,section,page,number]=row;
+    const [passage,question,why,...answers]=real?[row[4],row[5],row[8],...row[6]]:row;
+    const correct=real?row[7]:0;
     const block=document.createElement('div');
     block.className='question';
     block.innerHTML='<p class="number"></p><div class="passage"></div><p class="ask"></p><div class="choices"></div><p class="why" hidden></p>';
     block.querySelector('.number').textContent='Question '+(q+1)+' of '+questions.length;
+    if(real)block.querySelector('.number').textContent+=' · '+exam+' LSAT · Logical Reasoning '+section+' · Q'+number+' · PDF p. '+page;
     passage.split('\n\n').forEach(text=>{const p=document.createElement('p');p.textContent=text;block.querySelector('.passage').append(p);});
     block.querySelector('.ask').textContent=question;
     // Put the right answer (index 0) in a fixed but varied spot for each question.
     const spot=((Math.imul(n*131+q*17+7,2654435761)>>>0)>>>8)%answers.length;
     const order=answers.slice(1).map((_,i)=>i+1);
-    order.splice(spot,0,0);
+    if(real)order.unshift(0);
+    else order.splice(spot,0,0);
     order.forEach(i=>{
       const button=document.createElement('button');
       button.textContent=answers[i];
       button.onclick=()=>{
         block.querySelectorAll('button').forEach(b=>b.disabled=true);
-        block.querySelectorAll('button')[order.indexOf(0)].classList.add('right');
-        if(i!==0)button.classList.add('wrong');
+        block.querySelectorAll('button')[order.indexOf(correct)].classList.add('right');
+        if(i!==correct)button.classList.add('wrong');
         const note=block.querySelector('.why');
-        note.textContent=(i===0?'Right. ':'Not quite. ')+why;
+        note.textContent=(i===correct?'Right. ':'Not quite. ')+why;
         note.hidden=false;
         answered++;
-        if(i===0)right++;
+        if(i===correct)right++;
         if(answered===questions.length)finish();
       };
       block.querySelector('.choices').append(button);
@@ -350,9 +357,15 @@ function buildQuiz(n){
     again.href='#sheet-'+n;
     again.textContent=right<questions.length?'Read the notes again':'Back to the notes';
     result.append(again);
-    save('quiz.'+n+'.score',score);
-    save('sheet.'+n+'.quiz','yes');
-    const shown=quizBoxes[n];
+    if(!real){
+      const next=document.createElement('a');
+      next.href='#real-'+n;
+      next.textContent='Real Quiz';
+      result.append(' · ',next);
+    }
+    save(kind+'.'+n+'.score',score);
+    save('sheet.'+n+'.'+kind,'yes');
+    const shown=quizBoxes[kind+n];
     if(shown){shown.box.checked=true;shown.detail.textContent=studySheets[n-1].title+' · last score '+score;}
   }
 }
