@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const dialog = document.querySelector('dialog');
-const days = weeks.flatMap(([topic, rows]) => rows.map(([label,title,links,review,minutes]) => ({
-  label,title,links,review,minutes,date:new Date(2026, 11 + ['Dec','Jan','Feb','Mar','Apr'].indexOf(label.slice(4,7)), Number(label.slice(8)))
+const days = weeks.flatMap(([topic, rows]) => rows.map(([label,title,links,review,kind]) => ({
+  label,title,links,review,kind,date:new Date(2026, 11 + ['Dec','Jan','Feb','Mar','Apr'].indexOf(label.slice(4,7)), Number(label.slice(8)))
 })));
 function read(key) {
   try { return localStorage.getItem('lsat.'+key) || ''; } catch { return ''; }
@@ -10,8 +10,7 @@ function save(key,value) {
   try { localStorage.setItem('lsat.'+key,value); }
   catch { $('mode').textContent='Browser storage unavailable. Changes will be lost on reload.'; }
 }
-// Days 1 and 2 of the old plan were removed. OFFSET keeps saved ticks and day rules on their old numbers.
-const OFFSET=2;
+// Ticks saved before 22 December 2026 are found through oldPlaces in plan.js and the list below.
 // Previous checkbox positions for tasks moved in the balanced plan.
 const moved = {
   "0-0": "1-0",
@@ -175,6 +174,14 @@ function sheetBlock(sheet){
   return block;
 }
 
+// Same layout for a lesson that still has to be written. It becomes a normal lesson once lessons.js has it.
+function unwrittenBlock(){
+  const block=document.createElement('div');
+  block.innerHTML='<h3 class="activity">Notes and tests</h3>'+['Read the notes','Take Practice Test','Real Quiz'].map(text=>
+    `<div class="task"><label><input type="checkbox" disabled aria-label="${text}, not written yet"></label><span class="unwritten">${text}<small>Not written yet</small></span></div>`).join('');
+  return block;
+}
+
 function makeLesson(day,i){
   const lesson=document.createElement('details');
   lesson.innerHTML=`
@@ -196,8 +203,9 @@ function makeLesson(day,i){
     return link;
   });
   // The notes and test for this day's lesson come first, then every other link.
-  studySheets.filter(sheet=>links.some(link=>link.href===sheet.video))
-    .forEach(sheet=>container.append(sheetBlock(sheet)));
+  const sheets=studySheets.filter(sheet=>links.some(link=>link.href===sheet.video));
+  sheets.forEach(sheet=>container.append(sheetBlock(sheet)));
+  if(day.kind==='lesson'&&!sheets.length)container.append(unwrittenBlock());
   // Optional links stay hidden until opened. The day's instructions go inside too.
   const optional=document.createElement('details');
   optional.className='optional';
@@ -205,10 +213,12 @@ function makeLesson(day,i){
   const tasks=document.createElement('div');
   optional.append(tasks);
   const instructions=lesson.querySelector('.instructions');
-  if(links.length){
+  if(day.kind==='lesson'){
     container.append(optional);
     optional.append(instructions);
   }
+  // Practice days show their tasks and instructions straight away.
+  else if(links.length)container.append(tasks);
   const positions=links.map((_,n)=>n);
   let group='';
     positions.forEach((n,j)=>{
@@ -246,10 +256,10 @@ function makeLesson(day,i){
       }
       task.append(link);
       const box=task.querySelector('input');
-      const position=(i+OFFSET)+'-'+n;
+      const position=oldPlaces[i][n];
       const oldKey=Object.hasOwn(moved,position)?moved[position]:position;
-      const key='balanced.'+position;
-      box.checked=(read(key) || (oldKey && read(oldKey)))==='yes';
+      const key='spread.'+i+'-'+n;
+      box.checked=(read(key) || read('balanced.'+position) || (oldKey && read(oldKey)))==='yes';
       box.setAttribute('aria-label','Complete '+(link.getAttribute('aria-label')||link.firstChild.textContent));
       box.onchange=()=>save(key,box.checked?'yes':'no');
       tasks.append(task);
@@ -259,15 +269,15 @@ function makeLesson(day,i){
 }
 weeks.forEach(([topic,rows],w)=>{
   const heading=document.createElement('h2');
-  heading.textContent=w===10?'April 2027':`Part ${w+1} · ${topic}`;
+  heading.textContent=w===weeks.length-1?'April 2027':`Part ${w+1} · ${topic}`;
   $('schedule').append(heading);
   rows.forEach(()=>makeLesson(days[lessons.length],lessons.length));
 });
 markToday();
-const saved=read('expanded');
+const saved=read('open');
 lessons.forEach((lesson,i)=>{
   lesson.open=saved?saved.split(',').includes(String(i)):lesson.classList.contains('today');
-  lesson.ontoggle=()=>save('expanded',lessons.map((item,j)=>item.open?j:'').join(','));
+  lesson.ontoggle=()=>save('open',lessons.map((item,j)=>item.open?j:'').join(','));
 });
 $('today').onclick=()=>{
   const lesson=lessons[markToday()];
@@ -293,6 +303,7 @@ function openReference(){
   const id=location.hash.slice(1);
   if(!Object.hasOwn(refs,id)){dialog.close();return;}
   const [title,html]=refs[id];
+  dialog.classList.toggle('quiz',/^(quiz|real)-/.test(id));
   $('heading').textContent=title;
   $('content').innerHTML=html;
   if(id.startsWith('quiz-') || id.startsWith('real-'))buildQuiz(Number(id.slice(5)),id.slice(0,4));
@@ -308,6 +319,11 @@ openReference();
 
 
 
+// Drawn faces, so right and wrong never depend on color alone.
+function face(happy){
+  return `<svg class="face" viewBox="0 0 32 32" role="img" aria-label="${happy?'Correct':'Incorrect'}"><circle cx="16" cy="16" r="14"/><path d="M11 11.5v2M21 11.5v2M9.5 ${happy?'19q6.5 7 13 0':'23q6.5 -7 13 0'}"/></svg>`;
+}
+
 function buildQuiz(n,kind){
   const real=kind==='real';
   const questions=real?realQuizzes[n]:quizzes[n];
@@ -319,9 +335,13 @@ function buildQuiz(n,kind){
     const correct=real?row[7]:0;
     const block=document.createElement('div');
     block.className='question';
-    block.innerHTML='<p class="number"></p><div class="passage"></div><p class="ask"></p><div class="choices"></div><p class="why" hidden></p>';
+    block.innerHTML='<div class="side"><h3 class="number"></h3><p class="source" hidden></p><div class="passage"></div><p class="ask"></p></div><div class="side"><h3 class="number">Answers</h3><div class="choices"></div><div class="letters"></div></div><p class="why" hidden></p>';
     block.querySelector('.number').textContent='Question '+(q+1)+' of '+questions.length;
-    if(real)block.querySelector('.number').textContent+=' · '+exam+' LSAT · Logical Reasoning '+section+' · Q'+number+' · PDF p. '+page;
+    if(real){
+      const source=block.querySelector('.source');
+      source.textContent=exam+' LSAT · Logical Reasoning '+section+' · Q'+number+' · PDF p. '+page;
+      source.hidden=false;
+    }
     passage.split('\n\n').forEach(text=>{const p=document.createElement('p');p.textContent=text;block.querySelector('.passage').append(p);});
     block.querySelector('.ask').textContent=question;
     // Put the right answer (index 0) in a fixed but varied spot for each question.
@@ -329,21 +349,33 @@ function buildQuiz(n,kind){
     const order=answers.slice(1).map((_,i)=>i+1);
     if(real)order.unshift(0);
     else order.splice(spot,0,0);
-    order.forEach(i=>{
+    // The answers are plain text that can be highlighted. The letters below them are the buttons.
+    order.forEach((i,place)=>{
+      const letter='ABCDE'[place];
+      const choice=document.createElement('p');
+      choice.className='choice';
+      choice.innerHTML='<b></b><span></span>';
+      choice.querySelector('b').textContent=letter;
+      choice.querySelector('span').textContent=answers[i];
+      block.querySelector('.choices').append(choice);
       const button=document.createElement('button');
-      button.textContent=answers[i];
+      button.textContent=letter;
+      button.setAttribute('aria-label','Choose '+letter);
       button.onclick=()=>{
-        block.querySelectorAll('button').forEach(b=>b.disabled=true);
-        block.querySelectorAll('button')[order.indexOf(correct)].classList.add('right');
-        if(i!==correct)button.classList.add('wrong');
+        const buttons=block.querySelectorAll('.letters button');
+        const mark=(at,name)=>{buttons[at].classList.add(name);const choice=block.querySelectorAll('.choice')[at];choice.classList.add(name);choice.insertAdjacentHTML('beforeend',face(name==='right'));};
+        buttons.forEach(b=>b.disabled=true);
+        mark(order.indexOf(correct),'right');
+        if(i!==correct)mark(place,'wrong');
         const note=block.querySelector('.why');
         note.textContent=(i===correct?'Right. ':'Not quite. ')+why;
+        note.insertAdjacentHTML('afterbegin',face(i===correct));
         note.hidden=false;
         answered++;
         if(i===correct)right++;
         if(answered===questions.length)finish();
       };
-      block.querySelector('.choices').append(button);
+      block.querySelector('.letters').append(button);
     });
     box.append(block);
   });

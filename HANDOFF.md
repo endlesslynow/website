@@ -55,3 +55,24 @@
   - Verified with Node audit script: 14 quizzes x 5 questions = 70 total, 5 choices each, strictly longest answer down from 68% to 16% (chance is 20%), average choice words 14.2 right vs 13.4 wrong, answer positions evenly spread (`14, 11, 16, 13, 16`), zero hyphens or dashes in quiz prose, zero draft notes.
   - Updated `lsat/style.css` for phone readability: 17px passages/questions/notes, open line height (1.7 to 1.72), subtle letter and word spacing, circular A to E choice badges via CSS counter, 48px minimum tap targets, full screen dialog layout at <=600px with `overflow: hidden` to avoid double scrollbars, and `overflow-wrap: break-word` with `min-width: 0`.
   - Visually verified `lsat/index.html#quiz-1` inside a true 390px x 844px iframe in headless Edge: clean wrapping, readable spacing, close button visible, badges aligned. Added `overflow: hidden` after noticing a second scrollbar on the dialog wrapper; not checked again on a real phone or uploaded yet.
+
+## 2026-12-22 LSAT schedule rebuilt around the Khan Academy videos
+
+- The user wants every lesson day to look exactly like Day 1: Read the notes, Take Practice Test, Real Quiz, then "Optional links" closed at the bottom with the videos inside. Monday (Day 1) is the model and must not change.
+- `lsat/plan.js` has the same 48 dates plus 1 April. 35 are lesson days (18 argument lessons in Khan Academy order, then 17 reading passage lessons that group short videos). 13 are practice days: two practice LSATs on 3 February and 17 March, their reviews, timed sections, two essays and final review. All 121 Khan links are still there, once each.
+- The 14 finished lessons are now Days 1 to 14. The 21 lessons from Day 15 (18 January) on are not written. The user said to make only the schedule for now, so those days show the same three buttons in grey with "Not written yet". Adding an entry to `lessons.js`, `quizzes.js` and `real-quizzes.js` with the day's video address turns them into normal buttons.
+- `lsat/app.js`: each row's fifth value is now "lesson" or "practice". Practice days show their tasks openly. Saved ticks carry over through `oldPlaces` in `plan.js`. `lsat/style.css` has the grey style.
+- The user does not mind that Real Quiz questions also appear in the two practice LSATs. Do not raise it again or swap them. The guide line about keeping those tests unseen was removed.
+- The question list by skill lost its day column, because the numbers were already wrong.
+- Full text of all 37 videos that still need notes is on puzzicle.org, checked to the end of each video. It leaves out anything only drawn on screen.
+- Checked on a copy in headless Edge: all 49 days, the layout, and two old ticks carrying over. Not seen yet: a phone, and the live site. Nothing uploaded.
+
+## 2026-12-22 later: quiz layout
+
+- In the Practice Tests and Real Quizzes, the question is now on the left under a large "Question 1 of 7" heading and the answers are on the right. The explanation appears under the answers. Narrow screens stack the question above the answers. Changed `buildQuiz` in `lsat/app.js` and the end of `lsat/style.css`.
+- All 46 Real Quiz answers were compared with the official LSAC keys in the PDFs and match. The AI-written explanations were not checked.
+- Checked on a copy in headless Edge at computer, small window and phone widths. Not seen on a real phone or the live site. Nothing uploaded.
+- Then the user asked for a whole question to fit on one screen without smaller text. On screens 760px and wider, quizzes now fill the window, spacing is tighter, each question gets its own screen, and the explanation sits under the question on the left. Text sizes did not change. All 116 questions were measured on a copy: every one fits at 1198x646 (about the user's window), before and after answering. In a smaller window a few long ones still scroll (3 at 1198x620, 15 at 1000x646).
+- The user studies with someone on a video call, so on wide windows the quiz now leaves a 360px strip on the right free for the call and chat (`--call` in `lsat/style.css`). The strip shrinks in windows narrower than about 1510px.
+- Quiz answers are now plain text that can be highlighted, with A to E buttons in a row underneath. After choosing, the right answer gets a green background and a wrong pick gets a red one, on both the text and the letter. Changed `buildQuiz` in `lsat/app.js` and the choice styles in `lsat/style.css`. On a copy, all 116 questions marked the correct answer and fit on one screen at 1536 wide. At 1198x646 three long ones run over by up to 13 pixels.
+- The user is color blind, so the right answer now also gets a drawn happy face and a wrong pick a drawn sad face. The same face starts the explanation. They are drawings made by `face()` in `lsat/app.js`, not emojis.

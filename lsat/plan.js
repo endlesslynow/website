@@ -1,6 +1,6 @@
 const weeks = [
   [
-    "Arguments and logic",
+    "Conclusions and inferences",
     [
       [
         "Mon Dec 21",
@@ -17,75 +17,33 @@ const weeks = [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q10</a>"
         ],
         "<p>For each case, write the main claim, evidence and a tempting alternative. Check the case key. April Q5 asks for the stated conclusion. January Q2 and February Q10 require you to supply a missing conclusion.</p>",
-        [
-          "50 Khan",
-          "80 practice",
-          "20 retry"
-        ]
+        "lesson"
       ],
       [
         "Wed Dec 23",
-        "Conditional logic",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--article--conditional-reasoning-logical-equivalence\">Conditional reasoning and logical equivalence</a> (1,500 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--if-and-only-if\">The logic of “if” vs. “only if”</a> (886 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--article--quick-guide-conditional-logic\">A quick guide to conditional logic</a> (786 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--article--if-x-then-y--sufficiency-and-necessity\">If X, then Y – Sufficiency and necessity</a> (1,965 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q18</a>",
-          "<a href=\"#logic-exercises\">Logic exercises · 1–12</a>"
-        ],
-        "<p>Write the condition for safe tapping and its contrapositive. Save the multiple-choice answer for Day 4. For each logic exercise, try to disprove your answer with a counterexample.</p>",
-        [
-          "55 Khan",
-          "60 practice",
-          "55 retry"
-        ]
-      ],
-      [
-        "Fri Dec 25",
-        "Reading basics",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--getting-started\">Getting started with Reading Comprehension</a> (1,272 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--question-type-catalog\">RC question types</a> (2,066 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=20\">Apr 2022 RC Q1–27</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q4–5 with explanations</a>"
-        ],
-        "<p>Take the four April 2022 passages untimed and map each one. Review your errors and cite the supporting lines. Attempt the sample before reading its explanations.</p>",
-        [
-          "35 Khan",
-          "90 practice",
-          "45 retry"
-        ]
-      ]
-    ]
-  ],
-  [
-    "Inferences and disputes",
-    [
-      [
-        "Mon Dec 28",
         "Entailment",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-entailments-implications--quick-guide\">Identify an entailment – Quick guide</a> (458 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-entailments-implications--learn-more\">Identify an entailment – Learn more</a> (1,805 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--identify-an-entailment--lesson\">Identify an entailment – Video lesson</a> (8m 41s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--identify-entailment-implication--worked-example\">Identify an entailment – Worked example</a> (6m 45s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--article--conditional-reasoning-logical-equivalence\">Conditional reasoning and logical equivalence</a> (1,500 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--if-and-only-if\">The logic of “if” vs. “only if”</a> (886 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--article--quick-guide-conditional-logic\">A quick guide to conditional logic</a> (786 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logic-toolbox/a/logic-toolbox--article--if-x-then-y--sufficiency-and-necessity\">If X, then Y – Sufficiency and necessity</a> (1,965 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q7</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q18</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q22</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q3 with explanations</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=17\">Apr 2022 LR Q19</a>",
+          "<a href=\"#logic-exercises\">Logic exercises · 1–12</a>",
           "<a href=\"#logic-exercises\">Logic exercises · 13–14</a>"
         ],
         "<p>Check each option against the facts. Use counterexamples to reject tempting options. Revisit the committee rule and solve both variations.</p>",
-        [
-          "55 Khan",
-          "50 practice",
-          "45 retry"
-        ]
+        "lesson"
       ],
       [
-        "Tue Dec 29",
+        "Fri Dec 25",
         "Strongly supported inferences",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--strongly-supported-inference--quick-guide\">Strongly supported inferences – Quick guide</a> (442 words)",
@@ -101,14 +59,10 @@ const weeks = [
           "<a href=\"#casebook\">Casebook · 3, 4, 6, 10</a>"
         ],
         "<p>Mark the words that limit each claim. Compare what must follow with what is probable. In February Q24 complete the claim about desires and beliefs. Check the cases against the case key.</p>",
-        [
-          "45 Khan",
-          "70 practice",
-          "35 retry"
-        ]
+        "lesson"
       ],
       [
-        "Thu Dec 31",
+        "Mon Dec 28",
         "Disputes",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--disputes--quick-guide\">Disputes – Quick guide</a> (283 words)",
@@ -121,62 +75,32 @@ const weeks = [
           "<a href=\"#casebook\">Casebook · 1, 4, 5, 7, 8, 9</a>"
         ],
         "<p>Write the exact question the speakers dispute. Record yes, no or unknown for each speaker. A disagreement requires opposite answers.</p>",
-        [
-          "40 Khan",
-          "60 practice",
-          "50 retry"
-        ]
-      ],
-      [
-        "Fri Jan 1",
-        "Main point and recognition",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--main-point--quick-guide\">Main point</a> (967 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--recognition--quick-guide\">Recognition</a> (587 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">Feb 2024 RC Q1–6</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q1–3 with explanations</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--inferences-about-views--quick-guide\">Inferences about views</a> (833 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">Recheck Feb 2024 RC Q6</a>"
-        ],
-        "<p>Read the Ormes passage. Separate the main point from details. After the guide on views, reconsider Q6 and identify the supporting sentence. Check the LSAC rationales.</p>",
-        [
-          "30 Khan",
-          "90 practice",
-          "50 retry"
-        ]
-      ],
-      [
-        "Mon Jan 4",
-        "Meaning, purpose and technique",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--clarifying-meaning--quick-guide\">Clarifying meaning</a> (641 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--purpose-of-reference--quick-guide\">Purpose of reference</a> (408 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">Jan 2023 RC Q1–5</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q6–7 with explanations</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-technique--quick-guide\">Identify the technique – Quick guide</a> (210 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-technique--learn-more\">Identify the technique – Learn more</a> (1,589 words)"
-        ],
-        "<p>Focus on January Q2 and Q4. Explain the tulip analogy. Finish with the technique guides and describe how each author supports a claim.</p>",
-        [
-          "35 Khan",
-          "65 practice",
-          "70 retry"
-        ]
+        "lesson"
       ]
     ]
   ],
   [
-    "Argument structure and principles",
+    "How arguments work",
     [
       [
-        "Wed Jan 6",
-        "Technique and role",
+        "Tue Dec 29",
+        "Identify the technique",
         [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-technique--quick-guide\">Identify the technique – Quick guide</a> (210 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-technique--learn-more\">Identify the technique – Learn more</a> (1,589 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--identify-the-technique--lesson\">Identify the technique – Video lesson</a> (6m 45s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--identify-the-technique--worked-example\">Identify the technique – Worked example</a> (4m 19s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">Feb 2024 LR Q2</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q13</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q2 with explanations</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q2 with explanations</a>"
+        ],
+        "<p>Describe how each author supports the claim before you read the choices.</p>",
+        "lesson"
+      ],
+      [
+        "Thu Dec 31",
+        "Identify the role",
+        [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-role--quick-guide\">Identify the role – Quick guide</a> (245 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-role--learn-more\">Identify the role – Learn more</a> (1,448 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/gtp--lsat--subtype--logical-reasoning--worked-example-video--identify-the-role-1\">Identify the role – Video lesson</a> (7m 25s)",
@@ -184,37 +108,12 @@ const weeks = [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q6</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q9</a>"
         ],
-        "<p>Do the technique examples first. Then explain the role of the particular statements in January Q6 and Q9. Compare an author’s overall strategy with the job of one sentence.</p>",
-        [
-          "65 Khan",
-          "40 practice",
-          "25 retry"
-        ]
+        "<p>Explain the job of the particular statement in January Q6 and Q9.</p>",
+        "lesson"
       ],
       [
-        "Fri Jan 8",
-        "Parallel reasoning",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-structure--quick-guide\">Match the structure – Quick guide</a> (456 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-structure--learn-more\">Match the structure – Learn more</a> (1,876 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--match-structure--lesson\">Match the structure – Video lesson</a> (8m 18s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--match-structure--worked-example\">Match the structure – Worked example</a> (7m 26s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q17</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q23</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=14\">Apr 2022 LR Q8</a>",
-          "<a href=\"#logic-exercises\">Logic exercises · 9–12</a>",
-          "<a href=\"#casebook\">Casebook · 2, 3, 4, 6, 8, 10</a>"
-        ],
-        "<p>Represent each argument using letters. Compare direction, strength and structure. Apply the same method to the logic exercises. For the six cases, name the author’s technique from Day 9.</p>",
-        [
-          "55 Khan",
-          "75 practice",
-          "20 retry"
-        ]
-      ],
-      [
-        "Mon Jan 11",
-        "Identifying principles",
+        "Fri Jan 1",
+        "Identify the principle",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-principle--quick-guide\">Identify the principle – Quick guide</a> (285 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-the-principle--learn-more\">Identify the principle – Learn more</a> (2,708 words)",
@@ -229,15 +128,28 @@ const weeks = [
           "<a href=\"#casebook\">Casebook · 3, 6, 8</a>"
         ],
         "<p>State the rule that connects the evidence to the judgment. Compare the two April questions. Outline the claim, evidence and qualification in each case.</p>",
-        [
-          "55 Khan",
-          "65 practice",
-          "30 retry"
-        ]
+        "lesson"
       ],
       [
-        "Tue Jan 12",
-        "Applying principles",
+        "Mon Jan 4",
+        "Match the structure",
+        [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-structure--quick-guide\">Match the structure – Quick guide</a> (456 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-structure--learn-more\">Match the structure – Learn more</a> (1,876 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--match-structure--lesson\">Match the structure – Video lesson</a> (8m 18s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--match-structure--worked-example\">Match the structure – Worked example</a> (7m 26s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q17</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q23</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=14\">Apr 2022 LR Q8</a>",
+          "<a href=\"#logic-exercises\">Logic exercises · 9–12</a>",
+          "<a href=\"#casebook\">Casebook · 2, 3, 4, 6, 8, 10</a>"
+        ],
+        "<p>Represent each argument using letters. Compare direction, strength and structure. Apply the same method to the logic exercises. For the six cases, name the author’s technique.</p>",
+        "lesson"
+      ],
+      [
+        "Wed Jan 6",
+        "Match principles",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-principles--quick-guide\">Match principles – Quick guide</a> (202 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-principles--learn-more\">Match principles – Learn more</a> (1,169 words)",
@@ -251,30 +163,7 @@ const weeks = [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=18\">Apr 2022 LR Q23</a>"
         ],
         "<p>List each condition in the employee policy. Test each candidate. Write an analogous situation for each case. Use the three April repeats to distinguish stating a rule from applying it.</p>",
-        [
-          "40 Khan",
-          "60 practice",
-          "50 retry"
-        ]
-      ],
-      [
-        "Thu Jan 14",
-        "Passage structure and stance",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--organizing-information--quick-guide\">Organizing information</a> (576 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--inferences-about-information--quick-guide\">Inferences about information</a> (461 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q14–21</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q4–5 with explanations</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--types-of-flaws\">Types of flaws</a> (2,150 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--inferences-about-attitudes--quick-guide\">Inferences about attitudes</a> (604 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Recheck Jan 2023 RC Q17</a>"
-        ],
-        "<p>Map the competing accounts of bebop. Focus on the function of Q16’s reference. Read the flaw overview for tomorrow. Then revisit Q17 and cite the author’s attitude.</p>",
-        [
-          "45 Khan",
-          "90 practice",
-          "35 retry"
-        ]
+        "lesson"
       ]
     ]
   ],
@@ -282,31 +171,30 @@ const weeks = [
     "Flaws and assumptions",
     [
       [
-        "Fri Jan 15",
-        "Recognizing flaws",
+        "Fri Jan 8",
+        "Identify a flaw",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-flaw--quick-guide\">Identify a flaw – Quick guide</a> (417 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--identify-flaw--learn-more\">Identify a flaw – Learn more</a> (2,561 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--identify-a-flaw--lesson\">Identify a flaw – Video lesson</a> (7m 37s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--identify-a-flaw--worked-example\">Identify a flaw – Worked example</a> (5m 02s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--types-of-flaws\">Types of flaws</a> (2,150 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">Feb 2024 LR Q1</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q14</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q16</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q21</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q5 with explanations</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=15\">Apr 2022 LR Q9</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=16\">Apr 2022 LR Q12</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=16\">Apr 2022 LR Q12</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=18\">Apr 2022 LR Q20</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=19\">Apr 2022 LR Q25</a>"
         ],
         "<p>Describe the gap before reading the choices. Test whether the conditional in February Q21 can be reversed. Give a counterexample for each error.</p>",
-        [
-          "55 Khan",
-          "55 practice",
-          "40 retry"
-        ]
+        "lesson"
       ],
       [
-        "Mon Jan 18",
-        "Matching flaws",
+        "Mon Jan 11",
+        "Match flaws",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-flaws--quick-guide\">Match flaws – Quick guide</a> (358 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--match-flaws--learn-more\">Match flaws – Learn more</a> (1,806 words)",
@@ -316,20 +204,16 @@ const weeks = [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=19\">Feb 2024 LR Q25</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q10 with explanations</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=17\">Apr 2022 LR Q17</a>",
-          "<a href=\"#logic-exercises\">Logic exercises · 22–24</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--necessary-assumptions--quick-guide\">Necessary assumptions – Quick guide</a> (545 words)"
+          "<a href=\"#logic-exercises\">Logic exercises · 22–24</a>"
         ],
-        "<p>State the invalid inference in abstract terms. Reject choices with the same subject but different reasoning. Finish with the necessary assumptions guide for tomorrow.</p>",
-        [
-          "60 Khan",
-          "50 practice",
-          "40 retry"
-        ]
+        "<p>State the invalid inference in abstract terms. Reject choices with the same subject but different reasoning.</p>",
+        "lesson"
       ],
       [
-        "Wed Jan 20",
+        "Tue Jan 12",
         "Necessary assumptions",
         [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--necessary-assumptions--quick-guide\">Necessary assumptions – Quick guide</a> (545 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--necessary-assumptions--learn-more\">Necessary assumptions – Learn more</a> (2,635 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--necessary-assumptions--lesson\">Necessary assumptions – Video lesson</a> (9m 21s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--necessary-assumptions--worked-example\">Necessary assumptions – Worked example</a> (4m 26s)",
@@ -342,14 +226,10 @@ const weeks = [
           "<a href=\"#casebook\">Casebook · 2, 4, 5, 10</a>"
         ],
         "<p>Negate each proposed assumption and test whether the reasoning survives. For each case, identify the link that would break.</p>",
-        [
-          "55 Khan",
-          "85 practice",
-          "10 retry"
-        ]
+        "lesson"
       ],
       [
-        "Fri Jan 22",
+        "Thu Jan 14",
         "Sufficient assumptions",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--sufficient-assumptions--quick-guide\">Sufficient assumptions – Quick guide</a> (430 words)",
@@ -361,586 +241,474 @@ const weeks = [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q22</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q7 with explanations</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=17\">Apr 2022 LR Q16</a>",
-          "<a href=\"#logic-exercises\">Logic exercises · 15–17</a>"
+          "<a href=\"#logic-exercises\">Logic exercises · 15–17</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=18\">Apr 2022 LR Q22</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=17\">Apr 2022 LR Q18</a>"
         ],
         "<p>Add the proposed premise. Can the premises all be true while the conclusion is false? Try the logic exercises before checking the key.</p>",
-        [
-          "55 Khan",
-          "60 practice",
-          "35 retry"
-        ]
-      ],
-      [
-        "Mon Jan 25",
-        "Analogies and evidence",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--new-contexts--quick-guide\">Applying to new contexts</a> (550 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--principles-analogies--quick-guide\">Principles and analogies</a> (491 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=26\">Jan 2023 RC Q22–27</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q7 with explanations</a>",
-          "<a href=\"#logic-exercises\">Logic exercises · 18–21</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=18\">Apr 2022 LR Q20</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=19\">Apr 2022 LR Q25</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--strengthen-and-weaken--quick-guide\">Strengthen and weaken – Quick guide</a> (441 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--strengthen-and-weaken--learn-more\">Strengthen and weaken – Learn more</a> (2,487 words)"
-        ],
-        "<p>Apply the assessment in Q23 and explain the phrase in Q24. Redo the tulip analogy. Change one fact in each logic rule. Finish with the two guides for tomorrow.</p>",
-        [
-          "45 Khan",
-          "85 practice",
-          "40 retry"
-        ]
+        "lesson"
       ]
     ]
   ],
   [
-    "Evaluating arguments",
+    "Evidence and explanations",
     [
       [
-        "Tue Jan 26",
-        "Strengthen and weaken",
+        "Fri Jan 15",
+        "Strengthen",
         [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--strengthen-and-weaken--quick-guide\">Strengthen and weaken – Quick guide</a> (441 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--strengthen-and-weaken--learn-more\">Strengthen and weaken – Learn more</a> (2,487 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--strengthen--lesson\">Strengthen – Video lesson</a> (7m 05s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--strengthen--worked-example\">Strengthen – Worked example</a> (6m 10s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--weaken--lesson\">Weaken – Video lesson</a> (10m 23s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--weaken--worked-example\">Weaken – Worked example</a> (3m 48s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q15</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q7</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q12</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q5</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q4</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q8</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q4 with explanations</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q4 with explanations</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q8</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q16</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=16\">Apr 2022 LR Q13</a>"
         ],
-        "<p>Work the supporting and weakening questions separately. In January Q4 and Q8, show why four choices help and one fails to help. Check your reasoning against the official sample explanation.</p>",
-        [
-          "50 Khan",
-          "80 practice",
-          "20 retry"
-        ]
+        "<p>Say what the conclusion needs before you read the choices. In January Q4 and Q8, show why four choices help and one fails to help.</p>",
+        "lesson"
       ],
       [
-        "Thu Jan 28",
-        "Useful evidence",
+        "Mon Jan 18",
+        "Weaken",
+        [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--weaken--lesson\">Weaken – Video lesson</a> (10m 23s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--weaken--worked-example\">Weaken – Worked example</a> (3m 48s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q12</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q5</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">Jan 2023 LR Q1</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q11</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=12\">Apr 2022 LR Q2</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=13\">Apr 2022 LR Q4</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=15\">Apr 2022 LR Q10</a>"
+        ],
+        "<p>Find the gap in the argument first. Then look for the fact that makes the gap wider.</p>",
+        "lesson"
+      ],
+      [
+        "Wed Jan 20",
+        "Helpful to know",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--helpful-to-know--quick-guide\">Helpful to know – Quick guide</a> (271 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--helpful-to-know--learn-more\">Helpful to know – Learn more</a> (1,213 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--helpful-to-know--lesson\">Helpful to know – Video lesson</a> (7m 18s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--helpful-to-know--worked-example\">Helpful to know – Worked example</a> (3m 42s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--additional-evidence--quick-guide\">Additional evidence</a> (691 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q5</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q8</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q16</a>",
           "<a href=\"#casebook\">Casebook · 1–10</a>"
         ],
         "<p>For February Q5, ask whether truthful but stressed subjects show the same pattern. Then answer the printed weakening question. Write a useful yes-or-no question for each case and explain both possible effects.</p>",
-        [
-          "50 Khan",
-          "90 practice",
-          "30 retry"
-        ]
+        "lesson"
       ],
       [
-        "Fri Jan 29",
-        "Explaining a conflict",
+        "Fri Jan 22",
+        "Explain",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--explain-or-resolve--quick-guide\">Explain or resolve – Quick guide</a> (294 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-articles/a/logical-reasoning--article--explain-or-resolve--learn-more\">Explain or resolve – Learn more</a> (1,362 words)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--explain--lesson\">Explain – Video lesson</a> (6m 02s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--explain--worked-example\">Explain – Worked example</a> (3m 32s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q10</a>"
+        ],
+        "<p>Write down both facts to explain. In January Q10, find the option that fails to explain them.</p>",
+        "lesson"
+      ],
+      [
+        "Mon Jan 25",
+        "Resolve a conflict",
+        [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-video-lessons/v/logical-reasoning--video--resolve-a-conflict--lesson\">Resolve a conflict – Video lesson</a> (6m 42s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-logical-reasoning-worked-examples/v/logical-reasoning--video--resolve-a-conflict--worked-example\">Resolve a conflict – Worked example</a> (5m 19s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q4</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q9</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q10</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q9 with explanations</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=15\">Apr 2022 LR Q11</a>",
           "<a href=\"#casebook\">Casebook · 5, 8</a>"
         ],
-        "<p>Write down both facts to reconcile. In January Q10, find the option that fails to explain them. Explain how queues could shorten while satisfaction falls, and how an average can fall without a faster trip.</p>",
+        "<p>Write down the two facts that seem to clash. Then find the choice that lets both be true.</p>",
+        "lesson"
+      ]
+    ]
+  ],
+  [
+    "Argument practice",
+    [
+      [
+        "Tue Jan 26",
+        "Timed argument section",
         [
-          "65 Khan",
-          "60 practice",
-          "45 retry"
-        ]
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=12\">April 2022 LR · timed</a>"
+        ],
+        "<p>Take the section in 35 minutes. Check your answers. Then retry the ones you missed or guessed without a timer.</p>",
+        "practice"
+      ],
+      [
+        "Thu Jan 28",
+        "Argument review",
+        [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q18</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q23</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=19\">Jan 2023 LR Q25</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q15</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q19</a>",
+          "<a href=\"#drill-index\">Choose matching questions</a>"
+        ],
+        "<p>Explain the mistake in each of the five questions. Then pick the lesson that gave you the most trouble and use the question list to practice it again.</p>",
+        "practice"
+      ]
+    ]
+  ],
+  [
+    "Reading passage 1 · Copyright",
+    [
+      [
+        "Fri Jan 29",
+        "Copyright · Overview and main point",
+        [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--overview--law-passage-copyright-2\">Copyright – Overview</a> (8m 17s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point--law-passage-copyright\">Copyright – Main point</a> (3m 20s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--getting-started\">Getting started with Reading Comprehension</a> (1,272 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--question-type-catalog\">RC question types</a> (2,066 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--main-point--quick-guide\">Main point</a> (967 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">Feb 2024 RC Q1–6</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q1–3 with explanations</a>"
+        ],
+        "<p>Read the passage and say its main point in one sentence before you look at the choices.</p>",
+        "lesson"
       ],
       [
         "Mon Feb 1",
-        "Purpose and mixed review",
+        "Copyright · Why the author mentions something",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--primary-purpose--quick-guide\">Primary purpose</a> (364 words)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=26\">Jan 2023 RC Q26</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">Jan 2023 LR Q1</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q11</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q1–3 with explanations</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q4–5 with explanations</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=18\">Apr 2022 LR Q22</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=12\">Apr 2022 LR Q2</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=13\">Apr 2022 LR Q4</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=15\">Apr 2022 LR Q10</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=16\">Apr 2022 LR Q13</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=17\">Apr 2022 LR Q18</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/purpose-reference--law-passage-copyright-2\">Copyright – Purpose of reference</a> (5m 21s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/applying-new-contexts--law-passage-copyright\">Copyright – Applying new contexts</a> (3m 49s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--purpose-of-reference--quick-guide\">Purpose of reference</a> (408 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--clarifying-meaning--quick-guide\">Clarifying meaning</a> (641 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--new-contexts--quick-guide\">Applying to new contexts</a> (550 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">Jan 2023 RC Q1–5</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q6–7 with explanations</a>"
         ],
-        "<p>State the purpose of each passage. Compare the counterarguments in January Q1 and February Q11. The April questions mix sufficient assumptions with strengthening and weakening. Keep tomorrow’s paper closed.</p>",
-        [
-          "5 Khan",
-          "100 practice",
-          "65 retry"
-        ]
-      ],
+        "<p>For each reference, say what it does for the author’s argument.</p>",
+        "lesson"
+      ]
+    ]
+  ],
+  [
+    "First practice LSAT",
+    [
       [
         "Wed Feb 3",
-        "Midpoint test",
+        "Practice LSAT 1",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">April 2025 test</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=20\">Repeat · April 2022 RC for stamina</a>"
         ],
-        "<p>Take LR 1 and LR 2, pause 10 minutes, then take RC and the repeated RC section. Score the three April 2025 sections only. Flag guesses for Days 26–29.</p>",
+        "<p>Take LR 1 and LR 2, pause 10 minutes, then take RC and the repeated RC section. Score the three April 2025 sections only. Mark the answers you guessed.</p>",
+        "practice"
+      ],
+      [
+        "Fri Feb 5",
+        "Practice LSAT 1 review",
         [
-          "140 test",
-          "10 break",
-          "30 score and flag"
-        ]
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">Review · April 2025 LR section 1</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=12\">Review · April 2025 LR section 2</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=20\">Review · April 2025 RC</a>"
+        ],
+        "<p>Go over every question you missed or guessed. Try each one again before you check the key, then write down why the right answer is right.</p>",
+        "practice"
       ]
     ]
   ],
   [
-    "Single passages",
+    "Reading passage 2 · The Sun",
     [
       [
-        "Fri Feb 5",
-        "Midpoint review and Copyright",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">Review · April 2025 LR section 1</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--overview--law-passage-copyright-2\">Copyright – Overview</a> (8m 17s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point--law-passage-copyright\">Copyright – Main point</a> (3m 20s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/purpose-reference--law-passage-copyright-2\">Copyright – Purpose of reference</a> (5m 21s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/applying-new-contexts--law-passage-copyright\">Copyright – Applying new contexts</a> (3m 49s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">Jan 2023 RC Q4</a>"
-        ],
-        "<p>Review the first LR section. Redo misses and guesses before checking the key. Then work through Copyright and compare the function of its reference with January Q4.</p>",
-        [
-          "50 Khan",
-          "95 practice",
-          "25 retry"
-        ]
-      ],
-      [
         "Mon Feb 8",
-        "Science and LR review",
+        "The Sun · Overview and organization",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--science-passage\">The Sun – Overview</a> (7m 23s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--science-passage\">The Sun – Recognition</a> (2m 32s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--science-passage-2\">The Sun – Recognition 2</a> (3m 02s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/organizing-information--science-passage\">The Sun – Organizing information</a> (4m 25s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=24\">Feb 2024 RC Q15–21</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=12\">April 2025 LR 2 · review Q1–12</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--organizing-information--quick-guide\">Organizing information</a> (576 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=24\">Feb 2024 RC Q15–21</a>"
         ],
-        "<p>Map the science passage. Compare the role of each paragraph with the questions on details and evidence. Review April LR 2 questions 1–12. Save 13–25 for Day 27.</p>",
-        [
-          "45 Khan",
-          "55 science",
-          "45 LR review",
-          "25 retry"
-        ]
+        "<p>Map the science passage. Write a few words on what each paragraph does.</p>",
+        "lesson"
       ],
       [
         "Tue Feb 9",
-        "Inferences and RC review",
+        "The Sun · Finding details",
+        [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--science-passage\">The Sun – Recognition</a> (2m 32s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--science-passage-2\">The Sun – Recognition 2</a> (3m 02s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--recognition--quick-guide\">Recognition</a> (587 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q4–5 with explanations</a>"
+        ],
+        "<p>Go back to the passage and point to the line that proves each answer.</p>",
+        "lesson"
+      ],
+      [
+        "Thu Feb 11",
+        "The Sun · What people in the passage believe",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-views--science-passage\">The Sun – Inferences about views</a> (4m 34s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-views--science-passage-2\">The Sun – Inferences about views 2</a> (3m 10s)",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-views--science-passage-3\">The Sun – Inferences about views 3</a> (3m 49s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-info--science-passage\">The Sun – Inferences about information</a> (4m 07s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=24\">Feb 2024 RC Q20–21</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=20\">Review · April 2025 RC</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--inferences-about-views--quick-guide\">Inferences about views</a> (833 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">Recheck Feb 2024 RC Q6</a>"
         ],
-        "<p>Separate what the author believes from evidence for a theory. Review April’s four RC passages. Cite the line that settles each miss or guess.</p>",
-        [
-          "40 Khan",
-          "105 practice",
-          "25 retry"
-        ]
-      ],
-      [
-        "Thu Feb 11",
-        "Wool and LR review",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=15\">April 2025 LR 2 · review Q13–25</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--social-science-passage\">Wool – Overview</a> (8m 05s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point--social-science-passage\">Wool – Main point</a> (2m 40s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--social-science-passage-1\">Wool – Recognition 1</a> (2m 26s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--social-science-passage-2\">Wool – Recognition 2</a> (3m 53s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q18</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q23</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">Review · April 2025 LR section 1</a>"
-        ],
-        "<p>Finish April LR 2 questions 13–25. Work through Wool and identify the flaws in the January questions. Retry the five slowest or least certain items from April LR 1.</p>",
-        [
-          "45 Khan",
-          "50 LR 2",
-          "20 flaws",
-          "30 LR 1",
-          "25 retry"
-        ]
+        "<p>Separate what the author believes from what other people in the passage believe.</p>",
+        "lesson"
       ],
       [
         "Fri Feb 12",
-        "Attitudes and mixed review",
+        "The Sun · What the passage suggests",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-info--social-science-passage\">Wool – Inferences about information</a> (3m 37s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-attitudes--social-science-passage\">Wool – Inferences about attitudes</a> (3m 20s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q17–20</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=20\">Review · April 2025 RC</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=19\">Jan 2023 LR Q25</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q15</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q19</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-info--science-passage\">The Sun – Inferences about information</a> (4m 07s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--inferences-about-information--quick-guide\">Inferences about information</a> (461 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=24\">Feb 2024 RC Q20–21</a>"
         ],
-        "<p>Compare the author’s position with those attributed to others. Redo April’s two hardest RC passages in 18 minutes. Then explain the three mixed LR flaws and compare them.</p>",
-        [
-          "20 Khan",
-          "20 views",
-          "75 RC",
-          "35 flaws",
-          "20 retry"
-        ]
+        "<p>Pick the answer the passage supports, even when it is never stated directly.</p>",
+        "lesson"
       ]
     ]
   ],
   [
-    "Paired passages and writing",
+    "Reading passage 3 · Wool",
     [
       [
         "Mon Feb 15",
-        "Comparing viewpoints",
+        "Wool · Overview and main point",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--law-passage-sowell\">Cosmic Justice – Overview</a> (11m 43s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--main-point--law-passage-sowell\">Cosmic Justice – Main point</a> (2m 36s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--recognition--law-passage-sowell\">Cosmic Justice – Recognition</a> (3m 45s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--inferences-about-views--law-passage-sowell\">Cosmic Justice – Inferences about views</a> (3m 22s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q6–13</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--social-science-passage\">Wool – Overview</a> (8m 05s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point--social-science-passage\">Wool – Main point</a> (2m 40s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=26\">Jan 2023 RC Q22–27</a>"
         ],
-        "<p>Read the January pair. State the common question, distinguish the two views and compare purposes. For each passage write a claim that only that author accepts.</p>",
-        [
-          "50 Khan",
-          "60 practice",
-          "60 retry"
-        ]
+        "<p>Read the passage and say its main point in one sentence before you look at the choices.</p>",
+        "lesson"
       ],
       [
         "Wed Feb 17",
-        "Paired passage practice",
+        "Wool · Finding details",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q8–14 · first attempt</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--inferences-about-info--law-passage-sowell\">Cosmic Justice – Inferences about information</a> (3m 51s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--principles-analogies--law-passage-sowell-2\">Cosmic Justice – Principles</a> (5m 01s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--principles-analogies--law-passage-sowell-1\">Cosmic Justice – Analogies</a> (3m 50s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q9</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q12</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample · recheck Q10–12 and Q14</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--social-science-passage-1\">Wool – Recognition 1</a> (2m 26s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--social-science-passage-2\">Wool – Recognition 2</a> (3m 53s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q14–21</a>"
         ],
-        "<p>Attempt all seven LSAC questions before reading explanations. Apply the principles in Cosmic Justice. Compare the January pair, then recheck LSAC Q10–12 and Q14 with evidence from both passages.</p>",
-        [
-          "30 Khan",
-          "75 practice",
-          "65 retry"
-        ]
+        "<p>Go back to the passage and point to the line that proves each answer.</p>",
+        "lesson"
       ],
       [
         "Fri Feb 19",
-        "Music and microfinance",
+        "Wool · Suggestions and attitude",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--humanities-passage\">Music – Overview</a> (9m 04s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point-1--humanities-passage\">Music – Main point 1</a> (3m 44s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point-2--humanities-passage\">Music – Main point 2</a> (2m 11s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--humanities-passage\">Music – Recognition</a> (2m 53s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-views--humanities-passage\">Music – Inferences about views</a> (4m 14s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q7–14</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-info--social-science-passage\">Wool – Inferences about information</a> (3m 37s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-attitudes--social-science-passage\">Wool – Inferences about attitudes</a> (3m 20s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--inferences-about-attitudes--quick-guide\">Inferences about attitudes</a> (604 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q17–20</a>"
         ],
-        "<p>Read the microfinance pair. Compare shared ground in Q7, agreement in Q12, the main point in Q13 and the analogy in Q14. Explain why the closest rejected answer fails.</p>",
-        [
-          "55 Khan",
-          "60 practice",
-          "55 retry"
-        ]
+        "<p>Find the words that show how the author feels about the subject.</p>",
+        "lesson"
       ],
       [
         "Mon Feb 22",
-        "Analogies and timed LR",
+        "Timed reading section",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/principles-analogies--humanities-passage\">Music – Principles and analogies</a> (2m 48s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/additional-evidence--humanities-passage\">Music – Additional evidence</a> (4m 03s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/primary-purpose--humanities-passage\">Music – Primary purpose</a> (1m 40s)",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q10</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q14</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=12\">Review · April 2025 LR section 2</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=20\">April 2022 RC · timed</a>"
         ],
-        "<p>Explain what would challenge the account and why the analogy works. Repeat April LR 2 in 35 minutes. Review pace and any mistakes you repeated.</p>",
-        [
-          "25 Khan",
-          "20 passage",
-          "35 timed LR",
-          "45 check",
-          "45 retry"
-        ]
-      ],
-      [
-        "Tue Feb 23",
-        "Timed RC and writing",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=20\">April 2025 RC · timed repeat</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/getting-ready-lsat-argumentative-writing\">Preparing for Argumentative Writing</a>",
-          "<a href=\"#practice-essay\">Practice essay</a>",
-          "<a href=\"#second-essay\">Second essay · library access</a>"
-        ],
-        "<p>Repeat April RC in 35 minutes and check the missed answers. Read the writing guide. Plan for 15 minutes and write for 35. Review the first essay, then outline both sides of the second prompt.</p>",
-        [
-          "35 RC",
-          "30 check",
-          "15 guide",
-          "50 essay",
-          "40 critique and outline"
-        ]
+        "<p>Take the four passages in 35 minutes. Check your answers. Then find the line that settles each question you missed.</p>",
+        "practice"
       ]
     ]
   ],
   [
-    "Practice test and review",
+    "Paired passages 1 · Cosmic Justice",
     [
       [
-        "Thu Feb 25",
-        "Timed stamina practice",
+        "Tue Feb 23",
+        "Cosmic Justice · Overview and main point",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">January 2023 LR</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">February 2024 LR</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">January 2023 RC</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">February 2024 RC</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--law-passage-sowell\">Cosmic Justice – Overview</a> (11m 43s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--main-point--law-passage-sowell\">Cosmic Justice – Main point</a> (2m 36s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q6–13</a>"
         ],
-        "<p>Take LR, LR, a 10-minute break, RC and RC. February RC Q22–27 are fresh. This is a stamina rehearsal. Flag uncertain answers and record pacing.</p>",
+        "<p>Say what question both passages answer. Then say how their answers differ.</p>",
+        "lesson"
+      ],
+      [
+        "Thu Feb 25",
+        "Cosmic Justice · Details and views",
         [
-          "140 test",
-          "10 break",
-          "30 score and flag"
-        ]
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--recognition--law-passage-sowell\">Cosmic Justice – Recognition</a> (3m 45s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--inferences-about-views--law-passage-sowell\">Cosmic Justice – Inferences about views</a> (3m 22s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q8–14 · first attempt</a>"
+        ],
+        "<p>Keep track of which passage each fact and opinion comes from.</p>",
+        "lesson"
       ],
       [
         "Fri Feb 26",
-        "Logical Reasoning review",
+        "Cosmic Justice · What the passages suggest",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">January 2023 LR</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">February 2024 LR</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--inferences-about-info--law-passage-sowell\">Cosmic Justice – Inferences about information</a> (3m 51s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q12</a>"
         ],
-        "<p>Review both LR sections. Retry missed or uncertain items without the key. Compare the two papers and rank recurring errors by skill.</p>",
-        [
-          "65 per LR section (two sections)",
-          "40 compare and retry"
-        ]
+        "<p>Check each answer against both passages.</p>",
+        "lesson"
       ],
       [
         "Mon Mar 1",
-        "Reading Comprehension review",
+        "Cosmic Justice · Principles and analogies",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">January 2023 RC</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">February 2024 RC</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--principles-analogies--law-passage-sowell-2\">Cosmic Justice – Principles</a> (5m 01s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/lsat--principles-analogies--law-passage-sowell-1\">Cosmic Justice – Analogies</a> (3m 50s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--principles-analogies--quick-guide\">Principles and analogies</a> (491 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q9</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample · recheck Q10–12 and Q14</a>"
         ],
-        "<p>Review both RC sections. For each missed or guessed question, find the deciding words and explain how the closest alternative changes the meaning.</p>",
-        [
-          "65 per RC section (two sections)",
-          "40 compare and retry"
-        ]
-      ],
+        "<p>State the rule in your own words. Then look for the new situation that fits it.</p>",
+        "lesson"
+      ]
+    ]
+  ],
+  [
+    "Paired passages 2 · Music",
+    [
       [
         "Wed Mar 3",
-        "First problem area",
+        "Music · Overview",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy lessons</a>",
-          "<a href=\"#drill-index\">Choose matching questions</a>",
-          "<a href=\"#casebook\">Casebook · 1–10</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/overview--humanities-passage\">Music – Overview</a> (9m 04s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q7–14</a>"
         ],
-        "<p>Choose the skill behind the most first-attempt errors. Revisit its lesson, redo the indexed questions and apply the skill to three relevant cases. Check the case key.</p>",
-        [
-          "35 lesson",
-          "65 drills",
-          "30 cases",
-          "40 review"
-        ]
+        "<p>Read both passages. Write down what they share and where they part.</p>",
+        "lesson"
       ],
       [
         "Fri Mar 5",
-        "Second problem area",
+        "Music · Main point and purpose",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy lessons</a>",
-          "<a href=\"#drill-index\">Choose matching questions</a>",
-          "<a href=\"#logic-exercises\">Logic exercises · 1–24</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point-1--humanities-passage\">Music – Main point 1</a> (3m 44s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/main-point-2--humanities-passage\">Music – Main point 2</a> (2m 11s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/primary-purpose--humanities-passage\">Music – Primary purpose</a> (1m 40s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--primary-purpose--quick-guide\">Primary purpose</a> (364 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=26\">Jan 2023 RC Q26</a>"
         ],
-        "<p>Repeat for the second weakest skill. Solve the eight logic exercises that caused the most difficulty. Explain each remaining error in one sentence.</p>",
-        [
-          "35 lesson",
-          "60 drills",
-          "35 logic",
-          "40 review"
-        ]
-      ]
-    ]
-  ],
-  [
-    "Timed sections and writing",
-    [
+        "<p>Say what each passage claims and why the author wrote it.</p>",
+        "lesson"
+      ],
       [
         "Mon Mar 8",
-        "Timed LR section",
+        "Music · Details and views",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=12\">April 2022 LR · timed</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/recognition--humanities-passage\">Music – Recognition</a> (2m 53s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/inferences-about-views--humanities-passage\">Music – Inferences about views</a> (4m 14s)"
         ],
-        "<p>Take April 2022 LR in 35 minutes. You have already seen some of its questions. Retry uncertain questions untimed.</p>",
-        [
-          "35 timed",
-          "45 retry",
-          "60 analyze",
-          "30 error log"
-        ]
+        "<p>Find the line that proves each answer, and check which passage it comes from.</p>",
+        "lesson"
       ],
       [
         "Tue Mar 9",
-        "Timed RC section",
+        "Music · Analogies and new evidence",
         [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=20\">April 2022 RC · timed repeat</a>"
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/principles-analogies--humanities-passage\">Music – Principles and analogies</a> (2m 48s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-worked-examples/v/additional-evidence--humanities-passage\">Music – Additional evidence</a> (4m 03s)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a:lsat-prep-lessons/xdf35b2883be7178a:lsat-prep-reading-comprehension-articles/a/reading-comprehension--article--additional-evidence--quick-guide\">Additional evidence</a> (691 words)",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q10</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q14</a>"
         ],
-        "<p>Repeat April 2022 RC in 35 minutes. Locate evidence for each miss. Reconstruct the main purpose of all four passages.</p>",
-        [
-          "35 timed",
-          "45 retry",
-          "60 evidence",
-          "30 passage maps"
-        ]
-      ],
-      [
-        "Thu Mar 11",
-        "Second timed essay",
-        [
-          "<a href=\"#second-essay\">Second essay · library access</a>"
-        ],
-        "<p>Use 15 minutes to plan and 35 to write. Address the strongest objection. Compare both essays with the rubric and rewrite the weakest paragraph.</p>",
-        [
-          "15 plan",
-          "35 write",
-          "45 critique",
-          "45 revise",
-          "30 compare"
-        ]
-      ],
-      [
-        "Fri Mar 12",
-        "Timed LR section",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">April 2025 LR 1 · timed repeat</a>"
-        ],
-        "<p>Repeat April 2025 LR 1 in 35 minutes. Compare the mistakes with Day 39. Flag any answer recalled from memory.</p>",
-        [
-          "35 timed",
-          "45 retry",
-          "60 analyze",
-          "30 compare"
-        ]
-      ],
-      [
-        "Mon Mar 15",
-        "Timed RC section",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=20\">April 2025 RC · timed repeat</a>"
-        ],
-        "<p>Repeat April 2025 RC in 35 minutes. Compare pacing with Day 40. Finish with a short checklist for tomorrow.</p>",
-        [
-          "35 timed",
-          "45 retry",
-          "60 evidence",
-          "30 test prep"
-        ]
+        "<p>Explain what new fact would hurt the author’s account and why the analogy works.</p>",
+        "lesson"
       ]
     ]
   ],
   [
-    "Final practice and revision",
+    "Timed practice, essays and review",
     [
       [
+        "Thu Mar 11",
+        "First essay",
+        [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/getting-ready-lsat-argumentative-writing\">Preparing for Argumentative Writing</a>",
+          "<a href=\"#practice-essay\">Practice essay</a>"
+        ],
+        "<p>Read the writing guide. Plan for 15 minutes and write for 35. Then reread the essay and fix the weakest paragraph.</p>",
+        "practice"
+      ],
+      [
+        "Fri Mar 12",
+        "Timed argument sections",
+        [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">January 2023 LR · timed</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">February 2024 LR · timed</a>"
+        ],
+        "<p>Take each section in 35 minutes, with a short break between them. Go over the questions you missed or guessed.</p>",
+        "practice"
+      ],
+      [
+        "Mon Mar 15",
+        "Timed reading sections",
+        [
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">January 2023 RC · timed</a>",
+          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">February 2024 RC · timed</a>"
+        ],
+        "<p>Take each section in 35 minutes, with a short break between them. Go over the questions you missed or guessed.</p>",
+        "practice"
+      ],
+      [
         "Wed Mar 17",
-        "Final test and stamina practice",
+        "Practice LSAT 2",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202026_accessible.pdf#page=4\">September 2025 test</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=12\">April 2022 LR repeat</a>"
         ],
-        "<p>Take LR 1 and LR 2, pause 10 minutes, then take RC and the extra LR section. Score only the September sections. Mark uncertain answers.</p>",
-        [
-          "140 test",
-          "10 break",
-          "30 score and flag"
-        ]
+        "<p>Take LR 1 and LR 2, pause 10 minutes, then take RC and the extra LR section. Score only the September sections. Mark the answers you guessed.</p>",
+        "practice"
       ],
       [
         "Fri Mar 19",
-        "Compare results",
+        "Practice LSAT 2 review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202026_accessible.pdf#page=4\">September 2025 test</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=12\">April 2022 LR and RC</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">April 2025 test</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">January 2023 LR</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">February 2024 LR</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">January 2023 RC</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">February 2024 RC</a>"
+          "<a href=\"#drill-index\">Choose matching questions</a>"
         ],
-        "<p>Review the September paper first. Use the older papers only to trace recurring mistakes. Compare the two fresh 2025 scores. Pick one LR and one RC skill for targeted revision.</p>",
-        [
-          "45 per scored section (three sections)",
-          "35 compare and prioritize"
-        ]
+        "<p>Go over every question you missed or guessed. Compare your score with Practice LSAT 1. Pick one argument skill and one reading skill to work on next week.</p>",
+        "practice"
       ],
       [
         "Mon Mar 22",
-        "Logical Reasoning revision",
+        "Second essay",
+        [
+          "<a href=\"#second-essay\">Second essay · library access</a>"
+        ],
+        "<p>Plan for 15 minutes and write for 35. Answer the strongest objection. Compare it with your first essay.</p>",
+        "practice"
+      ],
+      [
+        "Wed Mar 24",
+        "Final argument review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy examples</a>",
           "<a href=\"#drill-index\">Choose matching questions</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions\">LSAC LR sample Q1–10 with explanations</a>"
         ],
         "<p>Rewatch examples for your weakest LR skill. Redo the matching questions, then attempt the ten public samples in mixed order. Check the explanations.</p>",
-        [
-          "30 lessons",
-          "55 drills",
-          "25 samples",
-          "60 review"
-        ]
+        "practice"
       ],
       [
-        "Wed Mar 24",
-        "Reading Comprehension revision",
+        "Fri Mar 26",
+        "Final reading review",
         [
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy examples</a>",
           "<a href=\"#drill-index\">Choose matching questions</a>",
           "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions\">LSAC RC sample Q1–14 with explanations</a>"
         ],
         "<p>Rewatch examples for your weakest RC skill. Return to the indexed passage, then redo the four sample sets and check the supporting evidence.</p>",
-        [
-          "30 lessons",
-          "40 drills",
-          "40 samples",
-          "60 review"
-        ]
-      ],
-      [
-        "Fri Mar 26",
-        "Final review",
-        [
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.khanacademy.org/test-prep/lsat-prep\">Khan Academy examples</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=4\">Review · April 2025 LR section 1</a>",
-          "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure%202025_accessible.pdf#page=20\">Review · April 2025 RC</a>"
-        ],
-        "<p>Retry five flagged LR questions and one difficult passage. Check the corresponding lessons and write a pacing plan for test day.</p>",
-        [
-          "45 LR",
-          "35 RC",
-          "50 check and repair",
-          "40 pacing plan"
-        ]
+        "practice"
       ]
     ]
   ],
@@ -951,16 +719,18 @@ const weeks = [
         "Thu Apr 1",
         "Final check",
         [],
-        "<p>Compare your accuracy by section on the Day 23 and Day 44 tests, then compare the two 2025 scaled scores. List the skills that still need work.</p>",
-        []
+        "<p>Compare your two practice LSAT scores. List the skills that still need work and write a short pacing plan for test day.</p>",
+        "practice"
       ]
     ]
   ]
 ];
+// Where each optional link sat before 22 December 2026, so saved ticks carry over.
+const oldPlaces = [["2-0","2-1","2-2","2-3","2-4","2-5","2-6","2-7","2-8"],["5-0","5-1","5-2","5-3","3-0","3-1","3-2","3-3","5-4","5-5","5-6","5-7","5-8","3-5","5-9"],["6-0","6-1","6-2","6-3","6-4","6-5","6-6","6-7","6-8","6-9","6-10"],["7-0","7-1","7-2","7-3","7-4","7-5","7-6","7-7"],["9-4","9-5","10-0","10-1","10-2","10-3","10-4"],["10-5","10-6","10-7","10-8","10-9","10-10"],["12-0","12-1","12-2","12-3","12-4","12-5","12-6","12-7","12-8","12-9","12-10"],["11-0","11-1","11-2","11-3","11-4","11-5","11-6","11-7","11-8"],["13-0","13-1","13-2","13-3","13-4","13-5","13-6","13-7","13-8","13-9"],["15-0","15-1","15-2","15-3","14-4","15-4","15-5","15-6","15-7","15-8","15-9","15-10","19-5","19-6"],["16-0","16-1","16-2","16-3","16-4","16-5","16-6","16-7","16-8"],["16-9","17-0","17-1","17-2","17-3","17-4","17-5","17-6","17-7","17-8","17-9"],["18-0","18-1","18-2","18-3","18-4","18-5","18-6","18-7","18-8","18-9","23-6","23-11"],["19-7","19-8","20-0","20-1","20-4","20-5","20-8","20-9","20-10","21-6","21-7","23-10"],["20-2","20-3","20-6","20-7","23-2","23-3","23-7","23-8","23-9"],["21-0","21-1","21-2","21-3","21-5","21-8"],["22-0","22-1","22-2","22-3","22-8"],["22-4","22-5","22-6","22-7","22-9","22-10","22-11"],["40-0"],["28-5","28-6","29-4","29-5","29-6","38-1"],["25-1","25-2","4-0","4-1","8-0","8-2","8-3"],["25-3","25-4","9-1","9-0","19-0","9-2","9-3"],["24-0","24-1"],["25-0","33-5","27-5"],["26-0","26-3","14-0","26-4"],["26-1","26-2","8-1","14-3"],["27-0","27-1","27-2","8-4","8-5"],["27-3","14-1","27-4"],["28-1","28-2","19-2"],["28-3","28-4","14-2"],["29-0","29-1","14-5","29-2"],["41-0"],["30-0","30-1","30-4"],["30-2","30-3","31-0"],["31-1","31-5"],["31-2","31-3","19-1","31-4","31-6"],["32-0","32-5"],["32-1","32-2","33-2","23-0","23-1"],["32-3","32-4"],["33-0","33-1","21-4","33-3","33-4"],["34-1","34-2"],["35-0","35-1"],["35-2","35-3"],["45-0","45-1"],["46-0","46-2","38-1"],["34-3"],["47-0","47-1","47-2"],["48-0","48-1","48-2"],[]];
 const refs = {
   "guide": [
     "How to use this plan",
-    "<p><strong>December 21, 2026 through April 1, 2027</strong> · 48 study days, three or four a week · No account required</p>\n<p>Start with Day 1. Each lesson day has notes and a short test. Read the notes, then take the test. Everything else is under Optional links. For the optional practice questions, record each answer on paper before looking at a key. Mark guesses with a question mark. The two 2025 tests stay unseen until Days 23 and 44. Skip Logic Games in the older papers. PDF page numbers count the cover.</p>\n<p><strong>Logical Reasoning (LR)</strong> asks you to analyze a short argument. <strong>Reading Comprehension (RC)</strong> asks you to read one passage or a pair. The same question number can appear in both sections. Use the section named in the link.</p>\n<p><strong>Review rule</strong> · Before checking the key, retry uncertain answers untimed. For each wrong answer or lucky guess, record the question, your reasoning, the decisive evidence and the mistake. Retry it two study days later and again the following week. If you miss it again, revisit the matching lesson and work its example before the next mixed set. When correct answers turn into mistakes under time pressure, prioritize timed practice. When you still miss them untimed, revisit the reasoning first.</p>\n<p><strong>What counts as progress</strong> · Track first attempts separately from repeats. Compare the scaled scores from Days 23 and 44 with each other. Use the three fresh sections and the conversion chart in that specific PDF. The fourth section is a repeat for endurance. A repeated test cannot give you an independent score estimate.</p>\n<p><strong>Test timing</strong> · This plan uses the <a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/prepare/types-lsat-questions\">format through June 2027</a>. Use 35 minutes per section and take 10 minutes after the second of four sections. The unscored section on the real test can appear anywhere. The PDFs do not reproduce the test software. <a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat-will-look-little-different-starting-august-2027\">The format changes in August 2027.</a></p>\n<p><strong>When a skill is still weak</strong> · If you cannot justify an answer without the key, mark it for review even if you chose correctly. After the midpoint, give the next review block to the error type that cost you the most first-attempt points. Use the drill index to find the matching questions. If you already remember an answer, explain what would have to change to make one wrong choice correct.</p>\n<p><strong>Sources</strong> · Khan Academy teaches each topic. LSAC papers supply official questions and answer keys. LSAC web samples include explanations. The casebook, logic exercises and writing prompts are original practice with suggested answers. They are excluded from score estimates.</p>\n<p><a href=\"#casebook\">Casebook</a> · <a href=\"#logic-exercises\">Logic exercises</a> · <a href=\"#practice-essay\">Practice essay</a> · <a href=\"#second-essay\">Second essay</a> · <a href=\"#drill-index\">Drill index</a></p>"
+    "<p><strong>December 21, 2026 through April 1, 2027</strong> · 48 study days, three or four a week · No account required</p>\n<p>Start with Day 1. Each lesson day has notes, a practice test and a real quiz, in that order. The videos and everything else are under Optional links. Practice days show what to do right on the page. For the optional practice questions, record each answer on paper before looking at a key. Mark guesses with a question mark. Skip Logic Games in the older papers. PDF page numbers count the cover.</p>\n<p><strong>Logical Reasoning (LR)</strong> asks you to analyze a short argument. <strong>Reading Comprehension (RC)</strong> asks you to read one passage or a pair. The same question number can appear in both sections. Use the section named in the link.</p>\n<p><strong>Review rule</strong> · Before checking the key, retry uncertain answers untimed. For each wrong answer or lucky guess, record the question, your reasoning, the decisive evidence and the mistake. Retry it two study days later and again the following week. If you miss it again, revisit the matching lesson and work its example before the next mixed set. When correct answers turn into mistakes under time pressure, prioritize timed practice. When you still miss them untimed, revisit the reasoning first.</p>\n<p><strong>What counts as progress</strong> · Track first attempts separately from repeats. Compare the scaled scores from Days 23 and 44 with each other. Use the three scored sections and the conversion chart in that specific PDF. The fourth section is a repeat for endurance. A repeated test cannot give you an independent score estimate.</p>\n<p><strong>Test timing</strong> · This plan uses the <a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat/prepare/types-lsat-questions\">format through June 2027</a>. Use 35 minutes per section and take 10 minutes after the second of four sections. The unscored section on the real test can appear anywhere. The PDFs do not reproduce the test software. <a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/lsat-will-look-little-different-starting-august-2027\">The format changes in August 2027.</a></p>\n<p><strong>When a skill is still weak</strong> · If you cannot justify an answer without the key, mark it for review even if you chose correctly. After the midpoint, give the next review block to the error type that cost you the most first-attempt points. Use the drill index to find the matching questions. If you already remember an answer, explain what would have to change to make one wrong choice correct.</p>\n<p><strong>Sources</strong> · Khan Academy teaches each topic. LSAC papers supply official questions and answer keys. LSAC web samples include explanations. The casebook, logic exercises and writing prompts are original practice with suggested answers. They are excluded from score estimates.</p>\n<p><a href=\"#casebook\">Casebook</a> · <a href=\"#logic-exercises\">Logic exercises</a> · <a href=\"#practice-essay\">Practice essay</a> · <a href=\"#second-essay\">Second essay</a> · <a href=\"#drill-index\">Drill index</a></p>"
   ],
   "official": [
     "Official answer keys",
@@ -976,7 +746,7 @@ const refs = {
   ],
   "practice-essay": [
     "Practice essay",
-    "<p>Original practice prompt for days 35 and 43. Spend 15 minutes planning and 35 minutes writing. Take a position, support it with examples and address at least one opposing perspective.</p>\n<p><strong>Should a public university require all students to complete unpaid community service before graduating?</strong></p>\n<ol>\n<li>A university supported by taxpayers owes its community a tangible return. Service gives students a way to contribute while applying their knowledge.</li>\n<li>Students who work or care for relatives already contribute to society. A fixed service requirement would impose unequal costs.</li>\n<li>Community organizations need reliable help. Short compulsory placements may consume more staff time than they save.</li>\n</ol>"
+    "<p>Original practice prompt. Spend 15 minutes planning and 35 minutes writing. Take a position, support it with examples and address at least one opposing perspective.</p>\n<p><strong>Should a public university require all students to complete unpaid community service before graduating?</strong></p>\n<ol>\n<li>A university supported by taxpayers owes its community a tangible return. Service gives students a way to contribute while applying their knowledge.</li>\n<li>Students who work or care for relatives already contribute to society. A fixed service requirement would impose unequal costs.</li>\n<li>Community organizations need reliable help. Short compulsory placements may consume more staff time than they save.</li>\n</ol>"
   ],
   "second-essay": [
     "Second essay",
@@ -992,6 +762,6 @@ const refs = {
   ],
   "drill-index": [
     "Drill index",
-    "<p>Use these links to revisit official questions by skill. The day numbers match the daily tables.</p>\n<table>\n<thead>\n<tr>\n<th>Day</th>\n<th>Skill or exercise</th>\n<th>Questions</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>Repeat · locate evidence</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=13\">Apr 2022 LR Q5</a></td>\n</tr>\n<tr>\n<td>3</td>\n<td>Repeat · identify the stated conclusion</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=13\">Apr 2022 LR Q5</a></td>\n</tr>\n<tr>\n<td>3</td>\n<td>Related · supply the missing conclusion</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">Jan 2023 LR Q2</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q10</a></td>\n</tr>\n<tr>\n<td>4</td>\n<td>Conditional reasoning exercise</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q18</a></td>\n</tr>\n<tr>\n<td>5</td>\n<td>Repeat · passage map</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=20\">Apr 2022 RC Q1–27</a></td>\n</tr>\n<tr>\n<td>6</td>\n<td>Must be true</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q7</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q18</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q22</a></td>\n</tr>\n<tr>\n<td>7</td>\n<td>Most strongly supported</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q5</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q12</a></td>\n</tr>\n<tr>\n<td>7</td>\n<td>Related · complete the conclusion</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=19\">Feb 2024 LR Q24</a></td>\n</tr>\n<tr>\n<td>8</td>\n<td>Point of disagreement</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">Jan 2023 LR Q3</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">Feb 2024 LR Q3</a></td>\n</tr>\n<tr>\n<td>9</td>\n<td>Main concern, details and inference</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">Feb 2024 RC Q1–6</a></td>\n</tr>\n<tr>\n<td>9</td>\n<td>Repeat · author’s view</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">Feb 2024 RC Q6</a></td>\n</tr>\n<tr>\n<td>10</td>\n<td>Meaning and purpose in context</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">Jan 2023 RC Q1–5</a></td>\n</tr>\n<tr>\n<td>11</td>\n<td>Argument technique</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">Feb 2024 LR Q2</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q13</a></td>\n</tr>\n<tr>\n<td>11</td>\n<td>Role of a statement</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q6</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q9</a></td>\n</tr>\n<tr>\n<td>12</td>\n<td>Parallel reasoning</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q17</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q23</a></td>\n</tr>\n<tr>\n<td>13</td>\n<td>Principle that justifies an argument</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=19\">Jan 2023 LR Q26</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q14</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q20</a></td>\n</tr>\n<tr>\n<td>14</td>\n<td>Apply a stated rule</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=17\">Jan 2023 LR Q21</a></td>\n</tr>\n<tr>\n<td>15</td>\n<td>Passage organization and inference</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q14–21</a></td>\n</tr>\n<tr>\n<td>15</td>\n<td>Repeat · author’s stance</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q17</a></td>\n</tr>\n<tr>\n<td>16</td>\n<td>Identify the flaw</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">Feb 2024 LR Q1</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q14</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q16</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q21</a></td>\n</tr>\n<tr>\n<td>17</td>\n<td>Parallel flaws</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q24</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=19\">Feb 2024 LR Q25</a></td>\n</tr>\n<tr>\n<td>18</td>\n<td>Necessary assumptions</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q11</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=17\">Jan 2023 LR Q20</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q6</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q17</a></td>\n</tr>\n<tr>\n<td>19</td>\n<td>Sufficient assumptions</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q13</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=17\">Jan 2023 LR Q19</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q22</a></td>\n</tr>\n<tr>\n<td>20</td>\n<td>Apply and interpret an argument</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=26\">Jan 2023 RC Q22–27</a></td>\n</tr>\n<tr>\n<td>21</td>\n<td>Strengthen and weaken</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q15</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q7</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q12</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q5</a></td>\n</tr>\n<tr>\n<td>21</td>\n<td>Strengthen except</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q4</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q8</a></td>\n</tr>\n<tr>\n<td>22</td>\n<td>Custom evaluation exercise · repeat</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q5</a></td>\n</tr>\n<tr>\n<td>22</td>\n<td>Additional support</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q8</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q16</a></td>\n</tr>\n<tr>\n<td>23</td>\n<td>Resolve an apparent conflict</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q4</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q9</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q10</a></td>\n</tr>\n<tr>\n<td>24</td>\n<td>Repeat · primary purpose</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=26\">Jan 2023 RC Q26</a></td>\n</tr>\n<tr>\n<td>24</td>\n<td>Related · strongest counterargument</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">Jan 2023 LR Q1</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q11</a></td>\n</tr>\n<tr>\n<td>26</td>\n<td>Repeat · purpose of a reference</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">Jan 2023 RC Q4</a></td>\n</tr>\n<tr>\n<td>27</td>\n<td>Science passage · structure and details</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=24\">Feb 2024 RC Q15–21</a></td>\n</tr>\n<tr>\n<td>28</td>\n<td>Repeat · inference and evidence</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=24\">Feb 2024 RC Q20–21</a></td>\n</tr>\n<tr>\n<td>29</td>\n<td>Mixed LR review · flaws</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q18</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q23</a></td>\n</tr>\n<tr>\n<td>30</td>\n<td>Repeat · author’s views</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q17–20</a></td>\n</tr>\n<tr>\n<td>30</td>\n<td>Mixed LR review · flaws</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=19\">Jan 2023 LR Q25</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q15</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q19</a></td>\n</tr>\n<tr>\n<td>31</td>\n<td>Paired passages · common question and views</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q6–13</a></td>\n</tr>\n<tr>\n<td>32</td>\n<td>Repeat · principle and relationship</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q9</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q12</a></td>\n</tr>\n<tr>\n<td>33</td>\n<td>Paired passages · comparison</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q7–14</a></td>\n</tr>\n<tr>\n<td>34</td>\n<td>Repeat · new evidence and analogy</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q10</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q14</a></td>\n</tr>\n</tbody>\n</table>"
+    "<p>Use these links to revisit official questions by skill.</p>\n<table>\n<thead>\n<tr>\n<th>Skill or exercise</th>\n<th>Questions</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Repeat · locate evidence</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=13\">Apr 2022 LR Q5</a></td>\n</tr>\n<tr>\n<td>Repeat · identify the stated conclusion</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=13\">Apr 2022 LR Q5</a></td>\n</tr>\n<tr>\n<td>Related · supply the missing conclusion</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">Jan 2023 LR Q2</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q10</a></td>\n</tr>\n<tr>\n<td>Conditional reasoning exercise</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q18</a></td>\n</tr>\n<tr>\n<td>Repeat · passage map</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/April-2022-LSAT-Disclosure-Booklet.pdf#page=20\">Apr 2022 RC Q1–27</a></td>\n</tr>\n<tr>\n<td>Must be true</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q7</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q18</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q22</a></td>\n</tr>\n<tr>\n<td>Most strongly supported</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q5</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q12</a></td>\n</tr>\n<tr>\n<td>Related · complete the conclusion</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=19\">Feb 2024 LR Q24</a></td>\n</tr>\n<tr>\n<td>Point of disagreement</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">Jan 2023 LR Q3</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">Feb 2024 LR Q3</a></td>\n</tr>\n<tr>\n<td>Main concern, details and inference</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">Feb 2024 RC Q1–6</a></td>\n</tr>\n<tr>\n<td>Repeat · author’s view</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=20\">Feb 2024 RC Q6</a></td>\n</tr>\n<tr>\n<td>Meaning and purpose in context</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">Jan 2023 RC Q1–5</a></td>\n</tr>\n<tr>\n<td>Argument technique</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">Feb 2024 LR Q2</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q13</a></td>\n</tr>\n<tr>\n<td>Role of a statement</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q6</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q9</a></td>\n</tr>\n<tr>\n<td>Parallel reasoning</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q17</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q23</a></td>\n</tr>\n<tr>\n<td>Principle that justifies an argument</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=19\">Jan 2023 LR Q26</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q14</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q20</a></td>\n</tr>\n<tr>\n<td>Apply a stated rule</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=17\">Jan 2023 LR Q21</a></td>\n</tr>\n<tr>\n<td>Passage organization and inference</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q14–21</a></td>\n</tr>\n<tr>\n<td>Repeat · author’s stance</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q17</a></td>\n</tr>\n<tr>\n<td>Identify the flaw</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=12\">Feb 2024 LR Q1</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q14</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q16</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=18\">Feb 2024 LR Q21</a></td>\n</tr>\n<tr>\n<td>Parallel flaws</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q24</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=19\">Feb 2024 LR Q25</a></td>\n</tr>\n<tr>\n<td>Necessary assumptions</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q11</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=17\">Jan 2023 LR Q20</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q6</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q17</a></td>\n</tr>\n<tr>\n<td>Sufficient assumptions</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q13</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=17\">Jan 2023 LR Q19</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q22</a></td>\n</tr>\n<tr>\n<td>Apply and interpret an argument</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=26\">Jan 2023 RC Q22–27</a></td>\n</tr>\n<tr>\n<td>Strengthen and weaken</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q15</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q7</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=15\">Jan 2023 LR Q12</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q5</a></td>\n</tr>\n<tr>\n<td>Strengthen except</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=13\">Jan 2023 LR Q4</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q8</a></td>\n</tr>\n<tr>\n<td>Custom evaluation exercise · repeat</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q5</a></td>\n</tr>\n<tr>\n<td>Additional support</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q8</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q16</a></td>\n</tr>\n<tr>\n<td>Resolve an apparent conflict</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=13\">Feb 2024 LR Q4</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=14\">Feb 2024 LR Q9</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=14\">Jan 2023 LR Q10</a></td>\n</tr>\n<tr>\n<td>Repeat · primary purpose</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=26\">Jan 2023 RC Q26</a></td>\n</tr>\n<tr>\n<td>Related · strongest counterargument</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=12\">Jan 2023 LR Q1</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=15\">Feb 2024 LR Q11</a></td>\n</tr>\n<tr>\n<td>Repeat · purpose of a reference</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=20\">Jan 2023 RC Q4</a></td>\n</tr>\n<tr>\n<td>Science passage · structure and details</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=24\">Feb 2024 RC Q15–21</a></td>\n</tr>\n<tr>\n<td>Repeat · inference and evidence</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=24\">Feb 2024 RC Q20–21</a></td>\n</tr>\n<tr>\n<td>Mixed LR review · flaws</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=16\">Jan 2023 LR Q18</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=18\">Jan 2023 LR Q23</a></td>\n</tr>\n<tr>\n<td>Repeat · author’s views</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=24\">Jan 2023 RC Q17–20</a></td>\n</tr>\n<tr>\n<td>Mixed LR review · flaws</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=19\">Jan 2023 LR Q25</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=16\">Feb 2024 LR Q15</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=17\">Feb 2024 LR Q19</a></td>\n</tr>\n<tr>\n<td>Paired passages · common question and views</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q6–13</a></td>\n</tr>\n<tr>\n<td>Repeat · principle and relationship</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q9</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/January-2023-LSAT-Disclosure-Booklet.pdf#page=22\">Jan 2023 RC Q12</a></td>\n</tr>\n<tr>\n<td>Paired passages · comparison</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q7–14</a></td>\n</tr>\n<tr>\n<td>Repeat · new evidence and analogy</td>\n<td><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q10</a><br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.lsac.org/sites/default/files/media/Disclosure-2024.pdf#page=22\">Feb 2024 RC Q14</a></td>\n</tr>\n</tbody>\n</table>"
   ]
 };
