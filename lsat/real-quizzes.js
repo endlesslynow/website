@@ -812,3 +812,1228 @@ const realQuizzes = {
     ]
   ]
 };
+
+// Day 1, second set. Section numbers follow the printed booklets.
+const conclusionQuiz2 = [
+  [
+    "PrepTest 52",
+    1,
+    4,
+    1,
+    "Certain companies require their managers to rank workers in the groups they supervise from best to worst, giving each worker a unique ranking based on job performance. The top 10 percent of the workers in each group are rewarded and the bottom 10 percent are penalized or fired. But this system is unfair to workers. Good workers could receive low rankings merely because they belong to groups of exceptionally good workers. Furthermore, managers often give the highest rankings to workers who share the manager’s interests outside of work.",
+    "Which one of the following most accurately expresses the conclusion drawn in the argument?",
+    [
+      "Some companies require their managers to give unique rankings to the workers they supervise.",
+      "Under the ranking system, the top 10 percent of the workers in each group are rewarded and the bottom 10 percent are penalized or fired.",
+      "The ranking system is not a fair way to determine penalties or rewards for workers.",
+      "Workers in exceptionally strong work groups are unfairly penalized under the ranking system.",
+      "Managers often give the highest rankings to workers who share the manager’s outside interests."
+    ],
+    2,
+    "Both examples explain why the ranking system is unfair. C covers both. D only addresses what happens in a strong group and leaves out favoritism."
+  ],
+  [
+    "PrepTest 52",
+    3,
+    16,
+    2,
+    "Dietitian: Many diet-conscious consumers are excited about new “fake fat” products designed to give food the flavor and consistency of fatty foods, yet without fat’s harmful effects. Consumers who expect the new fat substitute to help them lose weight arc likely to be disappointed, however. Research has shown that when people knowingly or unknowingly eat foods containing “fake fat,” they tend to take in at least as many additional calories as are saved by eating “fake fat.”",
+    "Which one of the following most accurately expresses the conclusion of the dietitian’s argument?",
+    [
+      "People tend to take in a certain number of daily calories, no matter what types of food they eat",
+      "Most consumers who think that foods with “fake fat” are more nutritious than fatty foods are destined to be disappointed.",
+      "“Fake fat” products are likely to contribute to obesity more than do other foods.",
+      "“Fake fat” in foods is probably not going to help consumers meet weight loss goals.",
+      "“Fake fat” in foods is indistinguishable from genuine fat by most consumers on the basis of taste alone."
+    ],
+    3,
+    "People tend to eat back the calories they save. That explains why the dietitian expects people hoping to lose weight to be disappointed. D captures that prediction. B changes the question from losing weight to nutritional value."
+  ],
+  [
+    "PrepTest 53",
+    1,
+    4,
+    4,
+    "This region must find new ways to help business grow. After all, shoe manufacturing used to be a major local industry, but recently has experienced severe setbacks due to overseas competition, so there is a need for expansion into new manufacturing areas. Moreover, our outdated public policy generally inhibits business growth.",
+    "Which one of the following most accurately expresses the main conclusion drawn in the argument?",
+    [
+      "The region needs to find new ways to enhance business growth.",
+      "Shoe manufacturing is no longer a major source of income in the region.",
+      "Shoe manufacturing in the region has dramatically declined due to overseas competition.",
+      "Business in the region must expand into new areas of manufacturing.",
+      "Outdated public policy inhibits business growth in the region."
+    ],
+    0,
+    "The first sentence gives the recommendation. The trouble in shoe manufacturing and the outdated policy both explain why the region needs new ways to grow. D follows from the shoe example alone, so it is an intermediate conclusion."
+  ],
+  [
+    "PrepTest 53",
+    3,
+    17,
+    3,
+    "Although it is unwise to take a developmental view of an art like music—as if Beethoven were an advance over Josquin, or Miles Davis an advance over Louis Armstrong—there are ways in which it makes sense to talk about musical knowledge growing over time. We certainly know more about certain sounds than was known five centuries ago; that is, we understand how sounds that earlier composers avoided can be used effectively in musical compositions. For example, we now know how the interval of the third, which is considered dissonant, can be used in compositions to create consonant musical phrases.",
+    "Which one of the following most accurately expresses the main conclusion of the argument?",
+    [
+      "Sounds that were never used in past musical compositions are used today.",
+      "Sounds that were once considered dissonant are more pleasing to modern listeners.",
+      "It is inappropriate to take a developmental view of music.",
+      "It is unwise to say that one composer is better than another.",
+      "Our understanding of music can improve over the course of time."
+    ],
+    4,
+    "The example shows that composers can learn new ways to use familiar sounds. That supports E. C repeats the opening concession about comparing eras, which the author sets aside before making the main point."
+  ],
+  [
+    "PrepTest 53",
+    3,
+    17,
+    5,
+    "Brain-scanning technology provides information about processes occurring in the brain. For this information to help researchers understand how the brain enables us to think, however, researchers must be able to rely on the accuracy of the verbal reports given by subjects while their brains are being scanned. Otherwise brain-scan data gathered at a given moment might not contain information about what the subject reports thinking about at that moment, but instead about some different set of thoughts.",
+    "Which one of the following most accurately expresses the main conclusion of the argument?",
+    [
+      "It is unlikely that brain-scanning technology will ever enable researchers to understand how the brain enables us to think.",
+      "There is no way that researchers can know for certain that subjects whose brains are being scanned are accurately reporting what they are thinking.",
+      "Because subjects whose brains are being scanned may not accurately report what they are thinking, the results of brain-scanning research should be regarded with great skepticism.",
+      "Brain scans can provide information about the accuracy of the verbal reports of subjects whose brains are being scanned.",
+      "Information from brain scans can help researchers understand how the brain enables us to think only if the verbal reports of those whose brains are being scanned are accurate."
+    ],
+    4,
+    "If a subject reports the wrong thought, researchers could match the scan to the wrong mental activity. That explains why accurate reports are necessary, as E says. C goes further by recommending skepticism about the research as a whole."
+  ]
+];
+
+// PrepTest, printed section, PDF page, question, passage, prompt, choices, key, explanation.
+const secondRealQuizzes = {
+  1: conclusionQuiz2,
+  "2": [
+    [
+      "PrepTest 56",
+      2,
+      13,
+      19,
+      "None of the students taking literature are taking physics, but several of the students taking physics are taking art. In addition, none of the students taking rhetoric are taking physics.",
+      "Which one of the following statements follows logically from the statements above?",
+      [
+        "There are students who are taking art but not literature.",
+        "None of the students taking literature are taking art.",
+        "There are students who are taking rhetoric but not literature.",
+        "None of the students taking rhetoric are taking literature.",
+        "There are students who are taking both art and literature."
+      ],
+      0,
+      "Start with a student taking both physics and art. None of the physics students take literature, so that student takes art without literature. Nothing forces the same result for every art student."
+    ],
+    [
+      "PrepTest 55",
+      1,
+      8,
+      15,
+      "Zack’s Coffeehouse schedules free poetry readings almost every Wednesday. Zack’s offers half-priced coffee all day on every day that a poetry reading is scheduled.",
+      "Which one of the following can be properly inferred from the information above?",
+      [
+        "Wednesday is the most common day on which Zack’s offers half-priced coffee all day.",
+        "Most free poetry readings given at Zack’s are scheduled for Wednesdays.",
+        "Free poetry readings are scheduled on almost every day that Zack’s offers half-priced coffee all day.",
+        "Zack’s offers half-priced coffee all day on most if not all Wednesdays.",
+        "On some Wednesdays Zack’s does not offer half-priced coffee all day."
+      ],
+      3,
+      "Almost every Wednesday has a reading scheduled, and scheduling one triggers the discount for the entire day. Other days could also qualify, so the discount alone cannot tell you a reading was scheduled."
+    ],
+    [
+      "PrepTest 53",
+      3,
+      21,
+      19,
+      "An editor is compiling a textbook containing essays by several different authors. The book will contain essays by Lind, Knight, or Jones, but it will not contain essays by all three. If the textbook contains an essay by Knight, then it will also contain an essay by Jones.",
+      "If the statements above are true, which one of the following must be true?",
+      [
+        "If the textbook contains an essay by Lind, then it will not contain an essay by Knight.",
+        "The textbook will contain an essay by only one of Lind, Knight, and Jones.",
+        "The textbook will not contain an essay by Knight.",
+        "If the textbook contains an essay by Lind, then it will also contain an essay by Jones.",
+        "The textbook will contain an essay by Lind."
+      ],
+      0,
+      "Suppose the editor includes both Lind and Knight. Knight brings Jones along, putting all three in the book. Since that is forbidden, including Lind rules out Knight. Jones alone does not force Knight."
+    ],
+    [
+      "PrepTest 52",
+      1,
+      5,
+      5,
+      "Everyone in Biba’s neighborhood is permitted to swim at Barton Pool at some time during each day that it is open. No children under the age of 6 are permitted to swim at Barton Pool between noon and 5 P.M. From 5 P.M. until closing, Barton Pool is reserved for adults only.",
+      "If all the sentences above are true, then which one of the following must be true?",
+      [
+        "Few children under the age of 6 live in Biba’s neighborhood.",
+        "If Biba’s next-door neighbor has a child under the age of 6, then Barton Pool is open before noon.",
+        "If most children who swim in Barton Pool swim in the afternoon, then the pool is generally less crowded after 5 P.M.",
+        "On days when Barton Pool is open, at least some children swim there in the afternoon.",
+        "Any child swimming in Barton Pool before 5 P.M. must be breaking Barton Pool rules."
+      ],
+      1,
+      "A child under six must have some time to swim. Noon to five is ruled out, and only adults can swim after five. The only possible time left is before noon, even if the child never actually swims."
+    ],
+    [
+      "PrepTest 58",
+      1,
+      8,
+      15,
+      "Almost all advances in genetic research give rise to ethical dilemmas. Government is the exclusive source of funding for most genetic research; those projects not funded by government are funded solely by corporations. One or the other of these sources of funding is necessary for any genetic research.",
+      "If all the statements above are true, then which one of the following must be true?",
+      [
+        "Most advances in genetic research occur in projects funded by government rather than by corporations.",
+        "Most genetic research funded by government results in advances that give rise to ethical dilemmas.",
+        "At least some advances in genetic research occur in projects funded by corporations.",
+        "No ethical dilemmas resulting from advances in genetic research arise without government or corporate funding.",
+        "As long as government continues to fund genetic research, that research will give rise to ethical dilemmas."
+      ],
+      3,
+      "Every research project needs one of the two funding sources. That includes any project whose advances create a dilemma. The percentages do not tell us which funder accounts for more dilemmas."
+    ]
+  ],
+  "3": [
+    [
+      "PrepTest 54",
+      4,
+      27,
+      12,
+      "Linguist: The Sapir-Whorf hypothesis states that a society’s world view is influenced by the language or languages its members speak. But this hypothesis does not have the verifiability of hypotheses of physical science, since it is not clear that the hypothesis could be tested.",
+      "If the linguist’s statements are accurate, which one of the following is most supported by them?",
+      [
+        "The Sapir-Whorf hypothesis is probably false.",
+        "Only the hypotheses of physical science are verifiable.",
+        "Only verifiable hypotheses should be seriously considered.",
+        "We do not know whether the Sapir-Whorf hypothesis is true or false.",
+        "Only the hypotheses of physical science should be taken seriously."
+      ],
+      3,
+      "The linguist questions whether anyone can test the hypothesis. That supports uncertainty about its truth. Difficulty testing a claim gives us no reason on its own to declare it false."
+    ],
+    [
+      "PrepTest 52",
+      1,
+      6,
+      7,
+      "Inertia affects the flow of water pumped through a closed system of pipes. When the pump is first switched on, the water, which has mass, takes time to reach full speed. When the pump is switched off, inertia causes the decrease in the water flow to be gradual. The effects of inductance in electrical circuits are similar to the effects of inertia in water pipes.",
+      "The information above provides the most support for which one of the following?",
+      [
+        "The rate at which electrical current flows is affected by inductance.",
+        "The flow of electrical current in a circuit requires inertia.",
+        "Inertia in the flow of water pumped by an electrically powered pump is caused by inductance in the pump’s circuits.",
+        "Electrical engineers try to minimize the effects of inductance in electrical circuits.",
+        "When a water pump is switched off it continues to pump water for a second or two."
+      ],
+      0,
+      "Inertia affects how fast water flows when a pump starts or stops. The comparison suggests that inductance affects the rate of current flow. It gives no precise time for the effect."
+    ],
+    [
+      "PrepTest 52",
+      3,
+      21,
+      18,
+      "Historian: In rebuttal of my claim that West influenced Stuart, some people point out that West’s work is mentioned only once in Stuart’s diaries. But Stuart’s diaries mention several meetings with West, and Stuart’s close friend, Abella, studied under West. Furthermore, Stuart’s work often uses West’s terminology which, though now commonplace, none of Stuart’s contemporaries used.",
+      "Which one of the following propositions is most supported by the historian’s statements, if those statements are true?",
+      [
+        "Stuart’s discussions with Abella were one of the means by which West influenced Stuart.",
+        "It is more likely that Stuart influenced West than that West influenced Stuart.",
+        "Stuart’s contemporaries were not influenced by West.",
+        "Stuart’s work was not entirely free from West’s influence",
+        "Because of Stuart’s influence on other people, West’s terminology is now commonplace."
+      ],
+      3,
+      "Stuart met West and used vocabulary that set Stuart apart from contemporaries. Even with only one diary reference to the work, some influence is plausible. We cannot tell how much came through Abella."
+    ],
+    [
+      "PrepTest 52",
+      3,
+      19,
+      14,
+      "Early urban societies could not have been maintained without large-scale farming nearby. This is because other methods of food acquisition, such as foraging, cannot support populations as dense as urban ones. Large-scale farming requires irrigation, which remained unfeasible in areas far from rivers or lakes until more recent times.",
+      "Which one of the following is most strongly supported by the information above?",
+      [
+        "Most peoples who lived in early times lived in areas near rivers or lakes.",
+        "Only if farming is possible in the absence of irrigation can societies be maintained in areas far from rivers or lakes.",
+        "In early times it was not possible to maintain urban societies in areas far from rivers or lakes.",
+        "Urban societies with farms near rivers or lakes do not have to rely upon irrigation to meet their farming needs.",
+        "Early rural societies relied more on foraging than on agriculture for food."
+      ],
+      2,
+      "Work backward from the city. It needed nearby large farms, which needed irrigation. Early irrigation depended on being near a river or lake. A water source alone would still be no guarantee of a city."
+    ],
+    [
+      "PrepTest 54",
+      4,
+      25,
+      5,
+      "Journalists agree universally that lying is absolutely taboo. Yet, while many reporters claim that spoken words ought to be quoted verbatim, many others believe that tightening a quote from a person who is interviewed is legitimate on grounds that the speaker’s remarks would have been more concise if the speaker had written them instead. Also, many reporters believe that, to expose wrongdoing, failing to identify oneself as a reporter is permissible, while others condemn such behavior as a type of lying.",
+      "Which one of the following is most supported by the information above?",
+      [
+        "Reporters make little effort to behave ethically.",
+        "There is no correct answer to the question of whether lying in a given situation is right or wrong.",
+        "Omission of the truth is the same thing as lying.",
+        "Since lying is permissible in some situations, reporters are mistaken to think that it is absolutely taboo.",
+        "Reporters disagree on what sort of behavior qualifies as lying."
+      ],
+      4,
+      "Everyone accepts the ban on lying. Reporters split over whether hiding their identity counts as lying. That leaves room for disagreement even while everyone accepts the same rule."
+    ]
+  ],
+  "4": [
+    [
+      "PrepTest 57",
+      2,
+      11,
+      11,
+      "Pat: E-mail fosters anonymity, which removes barriers to self-revelation. This promotes a degree of intimacy with strangers that would otherwise take years of direct personal contact to attain.\n\nAmar: Frankness is not intimacy. Intimacy requires a real social bond, and social bonds cannot be formed without direct personal contact.",
+      "The dialogue most strongly supports the claim that Pat and Amar disagree with each other about whether",
+      [
+        "barriers to self-revelation hinder the initial growth of intimacy",
+        "E-mail can increase intimacy between friends",
+        "intimacy between those who communicate with each other solely by e-mail is possible",
+        "real social bonds always lead to intimacy",
+        "the use of e-mail removes barriers to self-revelation"
+      ],
+      2,
+      "Pat thinks e-mail alone can create intimacy. Amar says intimacy needs a bond that requires direct contact. Amar can accept that people share secrets online and still reject Pat’s conclusion."
+    ],
+    [
+      "PrepTest 56",
+      2,
+      14,
+      21,
+      "Tania: A good art critic is not fair in the ordinary sense; it is only about things that do not interest one that one can give a truly unbiased opinion. Since art is a passion, good criticism of art cannot be separated from emotion.\n\nMonique: Art is not simply a passion. The best art critics passionately engage with the artwork, but render their criticism only after shedding all of their biases and consulting general principles of aesthetics.",
+      "The dialogue most strongly supports the claim that Tania and Monique disagree about whether",
+      [
+        "art is not simply a passion",
+        "good art criticism is sometimes unbiased",
+        "art critics should not feel emotion toward artworks",
+        "fairness generally requires minimizing the influence of bias",
+        "the passionate engagement of the art critic with the artwork is the most important aspect of art criticism"
+      ],
+      1,
+      "Tania thinks a critic who cares about art cannot be unbiased. Monique thinks the best critics can set biases aside before judging. Both allow passion, so passion alone does not divide them."
+    ],
+    [
+      "PrepTest 53",
+      1,
+      4,
+      2,
+      "Elaine: The purpose of art museums is to preserve artworks and make them available to the public. Museums, therefore, should seek to acquire and display the best examples of artworks from each artistic period and genre, even if some of these works are not recognized by experts as masterpieces.\n\nFrederick: Art museums ought to devote their limited resources to acquiring the works of recognized masters in order to ensure the preservation of the greatest artworks.",
+      "Elaine’s and Frederick’s statements provide the most support for the claim that they would disagree about whether",
+      [
+        "many artistic masterpieces are not recognized as such by art experts",
+        "museums should seek to represent all genres of art in their collections",
+        "art museums should seek to preserve works of art",
+        "an art museum ought to acquire an unusual example of a period or genre if more characteristic examples are prohibitively expensive",
+        "all of the artworks that experts identify as masterpieces are actually masterpieces"
+      ],
+      1,
+      "Elaine wants examples from every genre, even when experts overlook them. Frederick would spend the limited budget on recognized masters. Both value preservation, but their priorities differ when a genre lacks a recognized master."
+    ],
+    [
+      "PrepTest 56",
+      2,
+      12,
+      17,
+      "Glen: An emphasis on law’s purely procedural side produces a concern with personal rights that leads to the individual’s indifference to society’s welfare. Law’s primary role should be to create virtuous citizens.\n\nSara: But such a role would encourage government to decide which modes of life are truly virtuous; that would be more dangerous than government’s being overprotective of individuals’ rights.",
+      "The dialogue provides the most support for the claim that Glen and Sara disagree about whether",
+      [
+        "citizens can be assumed to be capable of making good choices without governmental interference",
+        "virtuousness on the part of citizens is more important than the protection of citizens’ rights",
+        "there is an inherent danger in allowing government to decide what constitutes virtuous behavior among citizens",
+        "an emphasis on law’s purely procedural side results in government’s being overprotective of citizens’ rights",
+        "the cultivation of virtue among citizens should be the primary role of law"
+      ],
+      4,
+      "Glen puts developing virtue first. Sara considers the power that would give the government more dangerous than excessive protection of rights. Her objection concerns the priority Glen proposes."
+    ],
+    [
+      "PrepTest 59",
+      2,
+      8,
+      2,
+      "Price: A corporation’s primary responsibility is to its shareholders. They are its most important constituency because they take the greatest risks. If the corporation goes bankrupt, they lose their investment.\n\nAlbrecht: Shareholders typically have diversified investment portfolios. For employees, however, the well-being of the corporation for which they have chosen to work represents their very livelihood. The corporation’s primary responsibility should be to them.",
+      "On the basis of their statements, Price and Albrecht are committed to disagreeing about whether",
+      [
+        "corporations have a responsibility to their shareholders",
+        "corporations are responsible for the welfare of their employees",
+        "means should be provided for a corporation’s investors to recoup their losses if the corporation goes bankrupt",
+        "a corporation’s shareholders have more at stake than anyone else does in the corporation’s success or failure",
+        "the livelihood of some of the shareholders depends on the corporation’s success"
+      ],
+      3,
+      "Price puts shareholders at the greatest risk. Albrecht points out that shareholders can spread risk while employees depend on a job for their livelihood. Both can agree that shareholders stand to lose money."
+    ]
+  ],
+  "5": [
+    [
+      "PrepTest 57",
+      3,
+      17,
+      5,
+      "Hernandez: I recommend that staff cars be replaced every four years instead of every three years. Three-year-old cars are still in good condition and this would result in big savings.\n\nGreen: I disagree. Some of our salespeople with big territories wear out their cars in three years.\n\nHernandez: I meant three-year-old cars subjected to normal use.",
+      "In the conversation, Hernandez responds to Green’s objection in which one of the following ways?",
+      [
+        "by explicitly qualifying a premise used earlier",
+        "by criticizing salespeople who wear out their cars in three years",
+        "by disputing the accuracy of Green’s evidence",
+        "by changing the subject to the size of sales territories",
+        "by indicating that Green used a phrase ambiguously"
+      ],
+      0,
+      "Hernandez narrows the claim about the condition of three-year-old cars to cars in normal use. This leaves room for Green’s heavy-use example without giving up the proposed schedule for normal use."
+    ],
+    [
+      "PrepTest 53",
+      3,
+      23,
+      24,
+      "Professor: A person who can select a beverage from among 50 varieties of cola is less free than one who has only these 5 choices: wine, coffee, apple juice, milk, and water. It is clear, then, that meaningful freedom cannot be measured simply by the number of alternatives available; the extent of the differences among the alternatives is also a relevant factor.",
+      "The professor’s argument proceeds by",
+      [
+        "supporting a general principle by means of an example",
+        "drawing a conclusion about a particular case on the basis of a general principle",
+        "supporting its conclusion by means of an analogy",
+        "claiming that whatever holds for each member of a group must hold for the whole group",
+        "inferring one general principle from another, more general, principle"
+      ],
+      0,
+      "The professor starts with two menus and draws a broader lesson about freedom. The menus illustrate why variety matters. No general rule is introduced first and then applied to the drinks."
+    ],
+    [
+      "PrepTest 59",
+      3,
+      20,
+      14,
+      "Economist: A country’s trade deficit may indicate weakness in its economy, but it does not in itself weaken that economy. So restricting imports to reduce a trade deficit would be like sticking a thermometer into a glass of cold water in the hope of bringing down a patient’s feverish temperature.",
+      "The economist’s argument employs which one of the following techniques?",
+      [
+        "claiming that a crucial assumption entails a falsehood",
+        "demonstrating that an analogy explicitly used to establish a certain conclusion is faulty",
+        "appealing to an analogy in order to indicate the futility of a course of action",
+        "calling into question the authority on the basis of which a claim is made",
+        "showing that a recommended course of action would have disastrous consequences"
+      ],
+      2,
+      "Cooling the thermometer changes the reading while leaving the fever untouched. The economist uses that comparison to suggest that lowering the deficit would likewise leave the underlying weakness untouched."
+    ],
+    [
+      "PrepTest 58",
+      1,
+      11,
+      26,
+      "Philosopher: Wolves do not tolerate an attack by one wolf on another if the latter wolf demonstrates submission by baring its throat. The same is true of foxes and domesticated dogs. So it would be erroneous to deny that animals have rights on the grounds that only human beings are capable of obeying moral rules.",
+      "The philosopher’s argument proceeds by attempting to",
+      [
+        "provide counterexamples to refute a premise on which a particular conclusion is based",
+        "establish inductively that all animals possess some form of morality",
+        "cast doubt on the principle that being capable of obeying moral rules is a necessary condition for having rights",
+        "establish a claim by showing that the denial of that claim entails a logical contradiction",
+        "provide evidence suggesting that the concept of morality is often applied too broadly"
+      ],
+      0,
+      "The animals appear to follow a rule about submission. Even one such case challenges the premise that only humans can follow moral rules. The examples need not establish a complete theory of animal rights."
+    ],
+    [
+      "PrepTest 54",
+      2,
+      14,
+      10,
+      "Helen: Reading a book is the intellectual equivalent of investing money: you’re investing time, thereby foregoing other ways of spending that time, in the hope that what you learn will later afford you more opportunities than you’d get by spending the time doing something other than reading that book.\n\nRandi: But that applies only to vocational books. Reading fiction is like watching a sitcom: it’s just wasted time.",
+      "Which one of the following most accurately describes the technique Randi uses in responding to Helen’s claims?",
+      [
+        "questioning how the evidence Helen uses for a claim was gathered",
+        "disputing the scope of Helen’s analogy by presenting another analogy",
+        "arguing that Helen’s reasoning ultimately leads to an absurd conclusion",
+        "drawing an analogy to an example presented by Helen",
+        "denying the relevance of an example presented by Helen"
+      ],
+      1,
+      "Randi grants the investment comparison for vocational books but compares fiction to a sitcom. That second analogy challenges how widely Helen’s analogy applies."
+    ]
+  ],
+  "6": [
+    [
+      "PrepTest 52",
+      3,
+      20,
+      17,
+      "Philosopher: Graham argues that since a person is truly happy only when doing something, the best life is a life that is full of activity. But we should not be persuaded by Graham’s argument. People sleep, and at least sometimes when sleeping, they are truly happy, even though they are not doing anything.",
+      "Which one of the following most accurately describes the role played in the philosopher’s argument by the claim that at least sometimes when sleeping, people are truly happy, even though they are not doing anything?",
+      [
+        "It is a premise of Graham’s argument.",
+        "It is an example intended to show that a premise of Graham’s argument is false.",
+        "It is an analogy appealed to by Graham but that the philosopher rejects.",
+        "It is an example intended to disprove the conclusion of Graham’s argument.",
+        "It is the main conclusion of the philosopher’s argument."
+      ],
+      1,
+      "A sleeping person who is happy while doing nothing contradicts Graham’s claim that activity is required for happiness. The example attacks that premise, leaving the philosopher’s broader verdict to follow."
+    ],
+    [
+      "PrepTest 53",
+      3,
+      19,
+      10,
+      "Artist: Avant-garde artists intend their work to challenge a society’s mainstream beliefs and initiate change. And some art collectors claim that an avant-garde work that becomes popular in its own time is successful. However, a society’s mainstream beliefs do not generally show any significant changes over a short period of time. Therefore, when an avant-garde work becomes popular it is a sign that the work is not successful, since it does not fulfil the intentions of its creator.",
+      "The reference to the claim of certain art collectors plays which one of the following roles in the artist’s argument?",
+      [
+        "It serves to bolster the argument’s main conclusion.",
+        "It identifies a view that is ultimately disputed by the argument.",
+        "It identifies a position supported by the initial premise in the argument.",
+        "It provides support for the initial premise in the argument.",
+        "It provides support for a counterargument to the initial premise."
+      ],
+      1,
+      "The collectors treat immediate popularity as success. The artist ends by treating it as evidence of failure. The reference introduces the position the artist will challenge."
+    ],
+    [
+      "PrepTest 59",
+      2,
+      10,
+      7,
+      "Columnist: It has been noted that attending a live musical performance is a richer experience than is listening to recorded music. Some say that this is merely because we do not see the performers when we listen to recorded music. However, there must be some other reason, for there is relatively little difference between listening to someone read a story over the radio and listening to someone in the same room read a story.",
+      "Which one of the following most accurately expresses the role played in the argument by the observation that attending a live musical performance is a richer experience than is listening to recorded music?",
+      [
+        "It is what the columnist’s argument purports to show.",
+        "It is the reason given for the claim that the columnist’s argument is attempting to undermine.",
+        "It is what the columnist’s argument purports to explain.",
+        "It is what the columnist’s argument purports to refute.",
+        "It is what the position that the columnist tries to undermine is purported to explain."
+      ],
+      4,
+      "The richer experience is the fact to be explained. The columnist accepts it and uses the story-reading comparison to challenge the proposed explanation about seeing performers."
+    ],
+    [
+      "PrepTest 54",
+      4,
+      28,
+      15,
+      "Singletary: We of Citizens for Cycling Freedom object to the city’s new ordinance requiring bicyclists to wear helmets. If the city wanted to become a safer place for cyclists, it would not require helmets. Instead, it would construct more bicycle lanes and educate drivers about bicycle safety. Thus, passage of the ordinance reveals that the city is more concerned with the appearance of safety than with bicyclists’ actual safety.",
+      "Which one of the following most accurately describes the role played in Singletary’s argument by the statement that mentions driver education?",
+      [
+        "It is cited as evidence for the claim that the city misunderstands the steps necessary for ensuring bicyclists’ safety.",
+        "It is used as partial support for a claim about the motivation of the city.",
+        "It is offered as evidence of the total ineffectiveness of the helmet ordinance.",
+        "It is offered as an example of further measures the city will take to ensure bicyclists’ safety.",
+        "It is presented as an illustration of the city’s overriding interest in its public image."
+      ],
+      1,
+      "Driver education is an example of what a city committed to safety would do. It helps support the later claim about the city’s motives. The speaker never says the city actually educated drivers."
+    ],
+    [
+      "PrepTest 59",
+      2,
+      12,
+      18,
+      "Contrary to Malthus’s arguments, human food-producing capacity has increased more rapidly than human population. Yet, agricultural advances often compromise biological diversity. Therefore, Malthus’s prediction that insufficient food will doom humanity to war, pestilence, and famine will likely be proven correct in the future, because a lack of biodiversity will eventually erode our capacity to produce food.",
+      "The statement that human food-producing capacity has increased more rapidly than human population plays which one of the following roles in the argument?",
+      [
+        "It is a hypothesis the argument provides reasons for believing to be presently false.",
+        "It is a part of the evidence used in the argument to support the conclusion that a well-known view is misguided.",
+        "It is an observation that the argument suggests actually supports Malthus’s position.",
+        "It is a general fact that the argument offers reason to believe will eventually change.",
+        "It is a hypothesis that, according to the argument, is accepted on the basis of inadequate evidence."
+      ],
+      3,
+      "Food production has outpaced population so far. The threat to biodiversity explains why that trend could reverse. The author accepts the historical observation while challenging its continuation."
+    ]
+  ],
+  "7": [
+    [
+      "PrepTest 52",
+      3,
+      16,
+      1,
+      "Any museum that owns the rare stamp that features an airplane printed upside down should not display it. Ultraviolet light causes red ink to fade, and a substantial portion of the stamp is red. If the stamp is displayed, it will be damaged. It should be kept safely locked away, even though this will deny the public the chance to see it.",
+      "The reasoning above most closely conforms to which one of the following principles?",
+      [
+        "The public should judge the quality of a museum by the rarity of the objects in its collection.",
+        "Museum display cases should protect their contents from damage caused by ultraviolet light.",
+        "Red ink should not be used on items that will not be exposed to ultraviolet light.",
+        "A museum piece that would be damaged by display should not be displayed.",
+        "The primary purpose of a museum is to educate the public."
+      ],
+      3,
+      "Display would damage the stamp. The rule connecting that damage to a decision against display explains the recommendation even when the public loses access. A rule about protecting cases alone would leave display open."
+    ],
+    [
+      "PrepTest 55",
+      1,
+      9,
+      21,
+      "Advertiser: Most TV shows depend on funding from advertisers and would be canceled without such funding. However, advertisers will not pay to have their commercials aired during a TV show unless many people watching the show buy the advertised products as a result. So if people generally fail to buy the products advertised during their favorite shows, these shows will soon be canceled. Thus, anyone who feels that a TV show is worth preserving ought to buy the products advertised during that show.",
+      "The advertiser’s reasoning most closely conforms to which one of the following principles?",
+      [
+        "If a TV show that one feels to be worth preserving would be canceled unless one took certain actions, then one ought to take those actions.",
+        "If a TV show would be canceled unless many people took certain actions, then everyone who feels that the show is worth preserving ought to take those actions.",
+        "If a TV show is worth preserving, then everyone should take whatever actions are necessary to prevent that show from being canceled.",
+        "If one feels that a TV show is worth preserving, then one should take at least some actions to reduce the likelihood that the show will be canceled.",
+        "If a TV show would be canceled unless many people took certain actions, then those who feel most strongly that it is worth preserving should take those actions."
+      ],
+      1,
+      "Many viewers must buy the products to keep a show on air. The advertiser assigns a duty to each viewer who values the show. A rule requiring one viewer to be individually indispensable would miss that collective requirement."
+    ],
+    [
+      "PrepTest 52",
+      3,
+      19,
+      11,
+      "Spreading iron particles over the surface of the earth’s oceans would lead to an increase in phytoplankton, decreasing the amount of carbon dioxide in the atmosphere and thereby counteracting the greenhouse effect. But while counteracting the greenhouse effect is important, the side effects of an iron-seeding strategy have yet to be studied. Since the oceans represent such an important resource, this response to the greenhouse effect should not be implemented immediately.",
+      "The reasoning above most closely conforms to which one of the following principles?",
+      [
+        "A problem-solving strategy should be implemented if the side effects of the strategy are known.",
+        "Implementing a problem-solving strategy that alters an important resource is impermissible if the consequences are not adequately understood.",
+        "We should not implement a problem-solving strategy if the consequences of doing so are more serious than the problem itself.",
+        "We should not implement a problem-solving strategy if that strategy requires altering an important resource.",
+        "As long as there is a possibility that a strategy for solving a problem may instead exacerbate that problem, such a solution should not be adopted."
+      ],
+      1,
+      "The ocean is valuable and the side effects are unknown. Together those facts support waiting for more information. A permanent ban would go beyond the recommendation to delay."
+    ],
+    [
+      "PrepTest 54",
+      2,
+      16,
+      18,
+      "Columnist: Taking a strong position on an issue makes one likely to misinterpret or ignore additional evidence that conflicts with one’s stand. But in order to understand an issue fully, it is essential to consider such evidence impartially. Thus, it is best not to take a strong position on an issue unless one has already considered all important evidence conflicting with that position.",
+      "The columnist’s reasoning most closely conforms to which one of the following principles?",
+      [
+        "It is reasonable to take a strong position on an issue if one fully understands the issue and has considered the evidence regarding that issue impartially.",
+        "To ensure that one has impartially considered the evidence regarding an issue on which one has taken a strong position, one should avoid misinterpreting or ignoring evidence regarding that issue.",
+        "Anyone who does not understand an issue fully should avoid taking a strong position on it.",
+        "One should try to understand an issue fully if doing so will help one to avoid misinterpreting or ignoring evidence regarding that issue.",
+        "It is reasonable to take a strong position on an issue only if there is important evidence conflicting with that position."
+      ],
+      2,
+      "A firm stand can block impartial review of opposing evidence. That review is necessary for full understanding. Requiring understanding before taking a stand connects those two points to the advice."
+    ],
+    [
+      "PrepTest 59",
+      3,
+      21,
+      18,
+      "Those who claim that governments should not continue to devote resources to space exploration are wrong. Although most people’s lives are relatively unaffected by the direct consequences of space exploration, many modern technologies that have a tremendous impact on daily life—e.g., fiber optics, computers, and lasers—are unexpected consequences of it. Society might have missed the benefits of these technologies if governments had not devoted resources to space exploration.",
+      "Which one of the following most accurately expresses the principle underlying the argument above?",
+      [
+        "Governments should not be prevented from allocating resources to projects whose intended consequences do not directly benefit most people.",
+        "One can never underestimate the beneficial consequences of government support of ambitious technological undertakings.",
+        "The less practical the goal of a government-supported project, the more unexpected the consequences of that project.",
+        "Governments should continue to support those projects that have, in the past, produced unintended benefits.",
+        "In attempting to advance the welfare of society, governments should continue to dedicate resources to ambitious technological undertakings."
+      ],
+      3,
+      "The technologies are examples of benefits nobody planned. The rule must connect past unexpected benefits to continued funding. Requiring direct everyday benefits would leave the author’s examples unexplained."
+    ]
+  ],
+  "8": [
+    [
+      "PrepTest 54",
+      2,
+      18,
+      23,
+      "At Southgate Mall, mattresses are sold only at Mattress Madness. Every mattress at Mattress Madness is on sale at a 20 percent discount. So every mattress for sale at Southgate Mall is on sale at a 20 percent discount.",
+      "Which one of the following arguments is most similar in its reasoning to the argument above?",
+      [
+        "The only food in Diane’s apartment is in her refrigerator. All the food she purchased within the past week is in her refrigerator. Therefore, she purchased all the food in her apartment within the past week.",
+        "Diane’s refrigerator, and all the food in it, is in her apartment. Diane purchased all the food in her refrigerator within the past week. Therefore, she purchased all the food in her apartment within the past week.",
+        "All the food in Diane’s apartment is in her refrigerator. Diane purchased all the food in her refrigerator within the past week. Therefore, she purchased all the food in her apartment within the past week.",
+        "The only food in Diane’s apartment is in her refrigerator. Diane purchased all the food in her refrigerator within the past week. Therefore, all the food she purchased within the past week is in her apartment.",
+        "The only food that Diane has purchased within the past week is in her refrigerator. All the food that she has purchased within the past week is in her apartment. Therefore, all the food in her apartment is in her refrigerator."
+      ],
+      2,
+      "Every mall mattress is at one store, and every mattress there is discounted. Likewise, every item of food is in one refrigerator, and everything there was bought recently. Each conclusion transfers the property to the entire original group."
+    ],
+    [
+      "PrepTest 53",
+      3,
+      22,
+      23,
+      "Naturalist: A species can survive a change in environment, as long as the change is not too rapid. Therefore, the threats we are creating to woodland species arise not from the fact that we are cutting down trees, but rather from the rate at which we are doing so.",
+      "The reasoning in which one of the following is most similar to that in the naturalist’s argument?",
+      [
+        "The problem with burning fossil fuels is that the supply is limited; so, the faster we expend these resources, the sooner we will be left without an energy source.",
+        "Many people gain more satisfaction from performing a job well—regardless of whether they like the job—than from doing merely adequately a job they like; thus, people who want to be happy should choose jobs they can do well.",
+        "Some students who study thoroughly do well in school. Thus, what is most important for success in school is not how much time a student puts into studying, but rather how thoroughly the student studies.",
+        "People do not fear change if they know what the change will bring; so, our employees’ fear stems not from our company’s undergoing change, but from our failing to inform them of what the changes entail.",
+        "Until ten years ago, we had good soil and our agriculture flourished. Therefore, the recent decline of our agriculture is a result of our soil rapidly eroding and there being nothing that can replace the good soil we lost."
+      ],
+      3,
+      "The naturalist singles out the speed of change as the threat. The company example likewise singles out a condition surrounding change, lack of information, as the source of fear. Both separate a change from the circumstances that make it harmful."
+    ],
+    [
+      "PrepTest 52",
+      1,
+      5,
+      3,
+      "Whenever Joe’s car is vacuumed, the employees of K & L Auto vacuum it; they are the only people who ever vacuum Joe’s car. If the employees of K & L Auto vacuumed Joe’s car, then Joe took his car to K & L Auto to be fixed. Joe’s car was recently vacuumed. Therefore, Joe took his car to K & L Auto to be fixed.",
+      "The pattern of reasoning exhibited by the argument above is most similar to that exhibited by which one of the following?",
+      [
+        "Emily’s water glass is wet and it would be wet only if she drank water from it this morning. Since the only time she drinks water in the morning is when she takes her medication, Emily took her medication this morning.",
+        "Lisa went to the hair salon today since either she went to the hair salon today or she went to the bank this morning, but Lisa did not go to the bank this morning.",
+        "There are no bills on John’s kitchen table. Since John gets at least one bill per day and he always puts his bills on his kitchen table, someone else must have checked John’s mail today.",
+        "Linda is grumpy only if she does not have her coffee in the morning, and Linda does not have her coffee in the morning only if she runs out of coffee. Therefore, Linda runs out of coffee only on days that she is grumpy.",
+        "Jeff had to choose either a grapefruit or cereal for breakfast this morning. Given that Jeff is allergic to grapefruit, Jeff must have had cereal for breakfast this morning."
+      ],
+      0,
+      "A vacuumed car implies the shop did it, which implies a repair visit. A wet glass implies a drink, which implies medication. Both start from an observed result and follow two necessary links."
+    ],
+    [
+      "PrepTest 59",
+      2,
+      12,
+      16,
+      "All poets, aside from those who write only epigrams, have wit. All lyrical composers are poets. Azriel does not write epigrams, though he is a lyrical composer. So Azriel has wit.",
+      "The pattern of reasoning in which one of the following is most similar to that in the argument above?",
+      [
+        "All squeeze toys, except those designed for cats, are safe for infants. All squeeze toys are sold prewrapped. This item is not designed for cats, and it is sold prewrapped. So it must be safe for infants.",
+        "Aside from the dogcatcher and the police chief, all of the politicians in town are lawyers. All of the politicians in town have websites. Sal is a politician in town, but is neither the dogcatcher nor the police chief. Since Sal is a politician in town he must have a website.",
+        "All visas are assigned by this office, except for those that are issued through diplomatic channels. All visit permits are visas. Thus, the visit permit in Will’s passport was assigned through diplomatic channels.",
+        "All of this store’s winter garments are on sale, except for the designer clothes. None of the shirts in this store are designer clothes. This shirt, therefore, since it is on sale, is a winter garment.",
+        "All residential buildings are subject to the original fire code, except for those built last year. All townhouses are residential buildings. Bloom House was not built last year, and it is a townhouse, so it is subject to the original fire code."
+      ],
+      4,
+      "Azriel belongs to a smaller group inside a larger group and falls outside the exception. Bloom House likewise belongs to a subgroup of residential buildings and misses the exception for last year’s construction."
+    ],
+    [
+      "PrepTest 54",
+      4,
+      31,
+      25,
+      "To get the free dessert, one must order an entree and a salad. But anyone who orders either an entree or a salad can receive a free soft drink. Thus, anyone who is not eligible for a free soft drink is not eligible for a free dessert.",
+      "The reasoning in the argument above is most similar to the reasoning in which one of the following arguments?",
+      [
+        "To get an executive position at Teltech, one needs a university diploma and sales experience. But anyone who has worked at Teltech for more than six months who does not have sales experience has a university diploma. Thus, one cannot get an executive position at Teltech unless one has worked there for six months.",
+        "To be elected class president, one must be well liked and well known. Anyone who is well liked or well known has something better to do than run for class president. Therefore, no one who has something better to do will be elected class president.",
+        "To grow good azaleas, one needs soil that is both rich in humus and low in acidity. Anyone who has soil that is rich in humus or low in acidity can grow blueberries. So, anyone who cannot grow blueberries cannot grow good azaleas.",
+        "To drive to Weller, one must take the highway or take Old Mill Road. Anyone who drives to Weller on the highway will miss the beautiful scenery. Thus, one cannot see the beautiful scenery without taking Old Mill Road to Weller.",
+        "To get a discount on ice cream, one must buy frozen raspberries and ice cream together. Anyone who buys ice cream or raspberries will get a coupon for a later purchase. So, anyone who does not get the discount on ice cream will not get a coupon for a later purchase."
+      ],
+      2,
+      "Dessert requires both items. Either would qualify someone for a drink, so no drink eligibility rules out dessert. The soil example uses the same combination of both conditions for azaleas and either for blueberries."
+    ]
+  ],
+  "9": [
+    [
+      "PrepTest 58",
+      4,
+      25,
+      4,
+      "Linguist: Most people can tell whether a sequence of words in their own dialect is grammatical. Yet few people who can do so are able to specify the relevant grammatical rules.",
+      "Which one of the following best illustrates the principle underlying the linguist’s statements?",
+      [
+        "Some people are able to write cogent and accurate narrative descriptions of events. But these people are not necessarily also capable of composing emotionally moving and satisfying poems.",
+        "Engineers who apply the principles of physics to design buildings and bridges must know a great deal more than do the physicists who discover these principles.",
+        "Some people are able to tell whether any given piece of music is a waltz. But the majority of these people cannot state the defining characteristics of a waltz.",
+        "Those travelers who most enjoy their journeys are not always those most capable of vividly describing the details of those journeys to others.",
+        "Quite a few people know the rules of chess, but only a small number of them can play chess very well."
+      ],
+      2,
+      "The speakers can recognize grammatical sentences without stating the rules. Waltz listeners likewise recognize examples without being able to name the defining features. The contrast is between recognition and explanation."
+    ],
+    [
+      "PrepTest 58",
+      1,
+      10,
+      21,
+      "Columnist: Although there is and should be complete freedom of thought and expression, that does not mean that there is nothing wrong with exploiting depraved popular tastes for the sake of financial gain.",
+      "Which one of the following judgments conforms most closely to the principle cited by the columnist?",
+      [
+        "The government should grant artists the right to create whatever works of art they want to create so long as no one considers those works to be depraved.",
+        "People who produce depraved movies have the freedom to do so, but that means that they also have the freedom to refrain from doing so.",
+        "There should be no laws restricting what books are published, but publishing books that pander to people with depraved tastes is not thereby morally acceptable.",
+        "The public has the freedom to purchase whatever recordings are produced, but that does not mean that the government may not limit the production of recordings deemed to be depraved.",
+        "One who advocates complete freedom of speech should not criticize others for saying things that he or she believes to exhibit depraved tastes."
+      ],
+      2,
+      "Freedom to publish leaves open whether a publisher acts wrongly. The book example preserves both the legal freedom and the possibility of moral criticism. A ban would lose the first half."
+    ],
+    [
+      "PrepTest 55",
+      1,
+      8,
+      16,
+      "Philosopher: An event is intentional if it is a human action performed on the basis of a specific motivation. An event is random if it is not performed on the basis of a specific motivation and it is not explainable by normal physical processes.",
+      "Which one of the following inferences conforms most closely to the philosopher’s position?",
+      [
+        "Tarik left the keys untouched on the kitchen counter, but he did not do so on the basis of a specific motivation. Therefore, the keys’ remaining on the kitchen counter was a random event.",
+        "Ellis tore the envelope open in order to read its contents, but the envelope was empty. Nevertheless, because Ellis acted on the basis of a specific motivation, tearing the envelope open was an intentional event.",
+        "Judith’s hailing a cab distracted a driver in the left lane. She performed the action of hailing the cab on the basis of a specific motivation, so the driver’s becoming distracted was an intentional event.",
+        "Yasuko continued to breathe regularly throughout the time that she was asleep. This was a human action, but it was not performed on the basis of a specific motivation. Therefore, her breathing was a random event.",
+        "Henry lost his hold on the wrench and dropped it because the handle was slippery. This was a human action and is explainable by normal physical processes, so it was an intentional event."
+      ],
+      1,
+      "Ellis opened the envelope for a specific purpose. That is enough under the rule for an intentional act. Finding nothing inside changes the outcome, not the motivation."
+    ],
+    [
+      "PrepTest 55",
+      1,
+      7,
+      11,
+      "In comparing different methods by which a teacher’s performance can be evaluated and educational outcomes improved, researchers found that a critique of teacher performance leads to enhanced educational outcomes if the critique is accompanied by the information that teacher performance is merely one of several factors that, in concert with other factors, determines the educational outcomes.",
+      "Which one of the following best illustrates the principle illustrated by the finding of the researchers?",
+      [
+        "Children can usually be taught to master subject matter in which they have no interest if they believe that successfully mastering it will earn the respect of their peers.",
+        "People are generally more willing to accept a negative characterization of a small group of people if they do not see themselves as members of the group being so characterized.",
+        "An actor can more effectively evaluate the merits of her own performance if she can successfully convince herself that she is really evaluating the performance of another actor.",
+        "The opinions reached by a social scientist in the study of a society can be considered as more reliable and objective if that social scientist is not a member of that society.",
+        "It is easier to correct the mistakes of an athlete if it is made clear to him that the criticism is part of an overarching effort to rectify the shortcomings of the entire team on which he plays."
+      ],
+      4,
+      "The teacher receives criticism in the context of several causes of the outcome. The athlete likewise hears that the whole team is working on its shortcomings. The shared point is the context in which criticism is given."
+    ],
+    [
+      "PrepTest 52",
+      3,
+      23,
+      25,
+      "Some people mistakenly believe that since we do not have direct access to the distant past we cannot learn much about it. Contemporary historians and archaeologists find current geography, geology, and climate to be rich in clues about a given region’s distant history. However, the more distant the period we are studying is, the less useful the study of the present becomes.",
+      "Of the following, which one most closely conforms to the principle that the passage illustrates?",
+      [
+        "Astronomers often draw inferences about the earlier years of our solar system on the basis of recently collected data. Unfortunately, they have been able to infer comparatively little about the origin of our solar system.",
+        "Much can be learned about the perpetrator of a crime by applying scientific methods of investigation to the crime scene. But the more the crime scene has been studied the less likely anything will be learned from further study.",
+        "To understand a literary text one needs to understand the author’s world view. However, the farther that world view gets from one’s own the less one will be able to appreciate the text.",
+        "We often extrapolate from ordinary sensory experience to things beyond such experience and form a rash judgment, such as the claim that the earth is the center of the universe because it appears that way to us.",
+        "One crucial clue to the extent of the ancient Egyptians’ mathematical knowledge came from studying the pyramids. The more we studied such structures, the more impressed we were by how much the Egyptians knew."
+      ],
+      0,
+      "Present clues can reveal earlier events, but their usefulness fades farther back in time. Astronomers learn about the early solar system yet learn less about its origin. Both parts of the pattern matter."
+    ]
+  ],
+  "10": [
+    [
+      "PrepTest 56",
+      3,
+      20,
+      17,
+      "Of all the Arabic epic poems that have been popular at various times, only Sirat Bani Hilal is still publicly performed. Furthermore, while most other epics were only recited, Sirat Bani Hilal has usually been sung. The musical character of the performance, therefore, is the main reason for its longevity.",
+      "The argument is most vulnerable to criticism on the grounds that it",
+      [
+        "relies on evidence that is in principle impossible to corroborate",
+        "relies on a source of evidence that may be biased",
+        "takes for granted that a particular correlation is causal",
+        "takes what may be mere popular opinion to be an established fact",
+        "takes a sufficient condition to be a necessary condition"
+      ],
+      2,
+      "The one epic that survived also had a distinctive musical performance. That coincidence cannot tell us whether singing caused its survival. Another feature of the poem might explain both."
+    ],
+    [
+      "PrepTest 54",
+      2,
+      12,
+      1,
+      "Executive: Our company is proud of its long history of good relations with its employees. In fact, a recent survey of our retirees proves that we treat our employees fairly, since 95 percent of the respondents reported that they had always been treated fairly during the course of their careers with us.",
+      "The executive’s argument is flawed in that it",
+      [
+        "presents as its sole premise a claim that one would accept as true only if one already accepted the truth of the conclusion",
+        "relies on evidence that cannot be verified",
+        "equivocates on the word “fairly”",
+        "bases a generalization on a sample that may not be representative",
+        "presumes, without providing justification, that older methods of managing employees are superior to newer ones"
+      ],
+      3,
+      "The survey tells us about retirees who replied. People who left early after unfair treatment may be missing. Even a very high percentage among respondents cannot settle how everyone was treated."
+    ],
+    [
+      "PrepTest 52",
+      1,
+      5,
+      6,
+      "Beck: Our computer program estimates municipal automotive use based on weekly data. Some staff question the accuracy of the program’s estimates. But because the figures it provides are remarkably consistent from week to week, we can be confident of its accuracy.",
+      "The reasoning in Beck’s argument is flawed in that it",
+      [
+        "fails to establish that consistency is a more important consideration than accuracy",
+        "fails to consider the program’s accuracy in other tasks that it may perform",
+        "takes for granted that the program’s output would be consistent even if its estimates were inaccurate",
+        "regards accuracy as the sole criterion for judging the program’s value",
+        "fails to consider that the program could produce consistent but inaccurate output"
+      ],
+      4,
+      "A program that always overcounts by the same amount could give very steady estimates. Repeating the same error would explain the consistency while leaving the accuracy in doubt."
+    ],
+    [
+      "PrepTest 56",
+      3,
+      18,
+      10,
+      "Concert promoter: Some critics claim that our concert series lacks popular appeal. But our income from the sales of t-shirts and other memorabilia at the concerts is equal to or greater than that for similar sales at comparable series. So those critics are mistaken.",
+      "The concert promoter’s argument is flawed in that it",
+      [
+        "attacks the critics on the basis of emotional considerations rather than factual ones",
+        "takes for granted that income from sales of memorabilia is the sole indicator of popular appeal",
+        "takes for granted that the comparable series possess popular appeal",
+        "draws a conclusion about the popularity of a series based on a comparison with other, dissimilar events",
+        "fails to adequately distinguish the series as a whole from individual concerts in it"
+      ],
+      2,
+      "Matching the sales of another series is reassuring only if the comparison gives a meaningful standard for popularity. If the other series also lack appeal, matching them leaves the criticism unanswered."
+    ],
+    [
+      "PrepTest 53",
+      1,
+      10,
+      22,
+      "Doctor: Being overweight has long been linked with a variety of health problems, such as high blood pressure and heart disease. But recent research conclusively shows that people who are slightly overweight are healthier than those who are considerably underweight. Therefore, to be healthy, it suffices to be slightly overweight.",
+      "The argument’s reasoning is flawed because the argument",
+      [
+        "ignores medical opinions that tend to lead to a conclusion contrary to the one drawn",
+        "never adequately defines what is meant by “healthy”",
+        "does not take into account the fact that appropriate weight varies greatly from person to person",
+        "holds that if a person lacks a property that would suffice to make the person unhealthy, then that person must be healthy",
+        "mistakes a merely relative property for one that is absolute"
+      ],
+      4,
+      "Both groups could be unhealthy while one is healthier than the other. The doctor turns a comparison with an especially vulnerable group into a guarantee of good health."
+    ]
+  ],
+  "11": [
+    [
+      "PrepTest 55",
+      1,
+      4,
+      1,
+      "The editor of a magazine has pointed out several errors of spelling and grammar committed on a recent TV program. But she can hardly be trusted to pass judgment on such matters: similar errors have been found in her own magazine.",
+      "The flawed reasoning in the argument above is most similar to that in which one of the following?",
+      [
+        "Your newspaper cannot be trusted with the prerogative to criticize the ethics of our company: you misspelled our president’s name.",
+        "Your news program cannot be trusted to judge our hiring practices as unfair: you yourselves unfairly discriminate in hiring and promotion decisions.",
+        "Your regulatory agency cannot condemn our product as unsafe: selling it is allowed under an existing-product clause.",
+        "Your coach cannot be trusted to judge our swimming practices: he accepted a lucrative promotional deal from a soft-drink company.",
+        "Your teen magazine should not run this feature on problems afflicting modern high schools: your revenue depends on not alienating the high school audience."
+      ],
+      1,
+      "The editor’s own errors do nothing to clear the TV program. Likewise, a news program could discriminate in hiring and still correctly identify unfair hiring elsewhere. Both dismiss a critic by pointing to similar conduct."
+    ],
+    [
+      "PrepTest 52",
+      1,
+      8,
+      16,
+      "Anyone who believes in extraterrestrials believes in UFOs. But the existence of UFOs has been conclusively refuted. Therefore a belief in extraterrestrials is false as well.",
+      "Which one of the following arguments contains flawed reasoning most similar to that in the argument above?",
+      [
+        "Anyone who believes in unicorns believes in centaurs. But it has been demonstrated that there are no centaurs, so there are no unicorns either.",
+        "Anyone who believes in unicorns believes in centaurs. But you do not believe in centaurs, so you do not believe in unicorns either.",
+        "Anyone who believes in unicorns believes in centaurs. But you do not believe in unicorns, so you do not believe in centaurs either.",
+        "Anyone who believes in unicorns believes in centaurs. But there is no good reason to believe in centaurs, so a belief in unicorns is unjustified as well.",
+        "Anyone who believes in unicorns believes in centaurs. But it has been conclusively proven that there is no such thing as a unicorn, so a belief in centaurs is mistaken as well."
+      ],
+      0,
+      "The premise links two beliefs in people’s minds. It gives no link between the actual existence of the two things. The unicorn example repeats that jump from a shared false belief to a conclusion about reality."
+    ],
+    [
+      "PrepTest 54",
+      2,
+      18,
+      21,
+      "Most people who become migraine sufferers as adults were prone to bouts of depression as children. Hence it stands to reason that a child who is prone to bouts of depression is likely to suffer migraines during adulthood.",
+      "The flawed pattern of reasoning in the argument above is most parallel to that in which one of the following?",
+      [
+        "Most good-tempered dogs were vaccinated against rabies as puppies. Therefore, a puppy that is vaccinated against rabies is likely to become a good-tempered dog.",
+        "Most vicious dogs were ill-treated when young. Hence it can be concluded that a pet owner whose dog is vicious is likely to have treated the dog badly when it was young.",
+        "Most well-behaved dogs have undergone obedience training. Thus, if a dog has not undergone obedience training, it will not be well behaved.",
+        "Most of the pets taken to veterinarians are dogs. Therefore, it stands to reason that dogs are more prone to illness or accident than are other pets.",
+        "Most puppies are taken from their mothers at the age of eight weeks. Thus, a puppy that is older than eight weeks is likely to have been taken from its mother."
+      ],
+      0,
+      "The argument starts with migraine sufferers and looks backward. It then starts with children prone to depression and predicts migraines. The dog argument reverses its groups in exactly the same way, ignoring how common vaccination might be."
+    ],
+    [
+      "PrepTest 54",
+      4,
+      26,
+      8,
+      "The university’s purchasing department is highly efficient overall. We must conclude that each of its twelve staff members is highly efficient.",
+      "Which one of the following arguments exhibits flawed reasoning most similar to that exhibited by the argument above?",
+      [
+        "The employees at this fast-food restaurant are the youngest and most inexperienced of any fast-food workers in the city. Given this, it seems obvious that customers will have to wait longer for their food at this restaurant than at others.",
+        "The outside audit of our public relations department has exposed serious deficiencies in the competence of each member of that department. We must conclude that the department is inadequate for our needs.",
+        "This supercomputer is the most sophisticated—and the most expensive—ever built. It must be that each of its components is the most sophisticated and expensive available.",
+        "Literature critics have lavished praise on every chapter of this book. In light of their reviews, one must conclude that the book is excellent.",
+        "Passing a driving test is a condition of employment at the city’s transportation department. It follows that each of the department’s employees has passed the test."
+      ],
+      2,
+      "An efficient department could include an inefficient employee. Likewise, the best computer can use ordinary parts. Both transfer a property of the whole to every part."
+    ],
+    [
+      "PrepTest 58",
+      1,
+      6,
+      7,
+      "Although many political candidates object to being made the target of advertising designed to cast them in an adverse light, such advertising actually benefits its targets because most elections have been won by candidates who were the targets of that kind of advertising.",
+      "The pattern of flawed reasoning in the argument most closely parallels that in which one of the following?",
+      [
+        "Although many people dislike physical exercise, they should exercise because it is a good way to improve their overall health.",
+        "Although many actors dislike harsh reviews of their work, such reviews actually help their careers because most of the really prestigious acting awards have gone to actors who have had performances of theirs reviewed harshly.",
+        "Although many students dislike studying, it must be a good way to achieve academic success because most students who study pass their courses.",
+        "Although many film critics dislike horror films, such films are bound to be successful because a large number of people are eager to attend them.",
+        "Although many people dislike feeling sleepy as a result of staying up late the previous night, such sleepiness must be acceptable to those who experience it because most people who stay up late enjoy doing so."
+      ],
+      1,
+      "Looking only at winners tells us nothing about how often losers faced attacks. Looking only at award recipients has the same problem. Harsh reviews could be common among unsuccessful actors too."
+    ]
+  ],
+  "12": [
+    [
+      "PrepTest 55",
+      1,
+      4,
+      2,
+      "Soaking dried beans overnight before cooking them reduces cooking time. However, cooking without presoaking yields plumper beans. Therefore, when a bean dish’s quality is more important than the need to cook that dish quickly, beans should not be presoaked.",
+      "Which one of the following is an assumption required by the argument?",
+      [
+        "Plumper beans enhance the quality of a dish.",
+        "There are no dishes whose quality improves with faster cooking.",
+        "A dish’s appearance is as important as its taste.",
+        "None of the other ingredients in the dish need to be presoaked.",
+        "The plumper the bean, the better it tastes."
+      ],
+      0,
+      "Suppose plumper beans added nothing to quality. The only stated reason to skip soaking would disappear. The author needs a benefit from plumpness, even if other things affect quality too."
+    ],
+    [
+      "PrepTest 54",
+      2,
+      12,
+      2,
+      "Many of those who are most opposed to cruelty to animals in the laboratory, in the slaughterhouse, or on the farm are people who truly love animals and who keep pets. The vast majority of domestic pets, however, are dogs and cats, and both of these species are usually fed meat. Therefore, many of those who are most opposed to cruelty to animals do, in fact, contribute to such cruelty.",
+      "Which one of the following is an assumption made by the argument?",
+      [
+        "Loving pets requires loving all forms of animal life.",
+        "Many of those who are opposed to keeping dogs and cats as pets are also opposed to cruelty to animals.",
+        "Some people who work in laboratories, in slaughterhouses, or on farms are opposed to cruelty to animals.",
+        "Many popular pets are not usually fed meat.",
+        "Feeding meat to pets contributes to cruelty to animals."
+      ],
+      4,
+      "If feeding meat to pets contributed nothing to cruelty, the facts about pet ownership and diet would give no reason to accuse these owners of contributing to cruelty."
+    ],
+    [
+      "PrepTest 54",
+      4,
+      29,
+      18,
+      "Teresa: If their goal is to maximize profits, film studios should concentrate on producing big-budget films rather than small-budget ones. For, unlike big-budget films, small-budget films never attract mass audiences. While small-budget films are less expensive to produce and, hence, involve less risk of unprofitability than big-budget films, low production costs do not guarantee the highest possible profits.",
+      "Which one of the following is an assumption required by Teresa’s argument?",
+      [
+        "Each big-budget film is guaranteed to attract a mass audience.",
+        "A film studio cannot make both big-budget films and small-budget films.",
+        "A film studio will not maximize its profits unless at least some of its films attract mass audiences.",
+        "It is impossible to produce a big-budget film in a financially efficient manner.",
+        "A film studio’s primary goal should be to maximize profits."
+      ],
+      2,
+      "Suppose a studio could maximize profits without any mass audience. Small films would still be in the running despite their limited audiences. Teresa needs mass appeal to be necessary for maximum profit."
+    ],
+    [
+      "PrepTest 54",
+      2,
+      14,
+      9,
+      "Museum visitor: The national government has mandated a 5 percent increase in the minimum wage paid to all workers. This mandate will adversely affect the museum-going public. The museum’s revenue does not currently exceed its expenses, and since the mandate will significantly increase the museum’s operating expenses, the museum will be forced either to raise admission fees or to decrease services.",
+      "Which one of the following is an assumption required by the museum visitor’s argument?",
+      [
+        "Some of the museum’s employees are not paid significantly more than the minimum wage.",
+        "The museum’s revenue from admission fees has remained constant over the past five years.",
+        "Some of the museum’s employees are paid more than the current minimum wage.",
+        "The annual number of visitors to the museum has increased steadily.",
+        "Not all visitors to the museum are required to pay an admission fee."
+      ],
+      0,
+      "If everyone already earned well above the new minimum, the mandate would give no direct reason for payroll to rise. Some wages must be close enough to the minimum to be affected."
+    ],
+    [
+      "PrepTest 52",
+      3,
+      18,
+      9,
+      "Reducing stress lessens a person’s sensitivity to pain. This is the conclusion reached by researchers who played extended audiotapes to patients before they underwent surgery and afterward while they were recovering. One tape consisted of conversation; the other consisted of music. Those who listened only to the latter tape required less anesthesia during surgery and fewer painkillers afterward than those who listened only to the former tape.",
+      "Which one of the following is an assumption on which the researchers’ reasoning depends?",
+      [
+        "All of the patients in the study listened to the same tape before surgery as they listened to after surgery.",
+        "Anticipating surgery is no less stressful than recovering from surgery.",
+        "Listening to music reduces stress.",
+        "The psychological effects of music are not changed by anesthesia or painkillers.",
+        "Both anesthesia and painkillers tend to reduce stress."
+      ],
+      2,
+      "The study compared listening to music with listening to conversation. If music did nothing to reduce stress, the lower medication use would leave the proposed link between reduced stress and pain unsupported."
+    ]
+  ],
+  "13": [
+    [
+      "PrepTest 52",
+      1,
+      8,
+      17,
+      "People want to be instantly and intuitively liked. Those persons who are perceived as forming opinions of others only after cautiously gathering and weighing the evidence are generally resented. Thus, it is imprudent to appear prudent.",
+      "Which one of the following, if assumed, enables the argument’s conclusion to be properly drawn?",
+      [
+        "People who act spontaneously are well liked.",
+        "Imprudent people act instantly and intuitively.",
+        "People resent those less prudent than themselves.",
+        "People who are intuitive know instantly when they like someone.",
+        "It is imprudent to cause people to resent you."
+      ],
+      4,
+      "Appearing cautious about people tends to cause resentment. The added rule treats causing resentment as imprudent. That supplies the judgment needed to reach the conclusion about appearing prudent."
+    ],
+    [
+      "PrepTest 54",
+      2,
+      15,
+      13,
+      "Consumers seek to purchase the highest quality at the lowest prices. Companies that do not offer products that attract consumers eventually go bankrupt. Therefore, companies that offer neither the best quality nor the lowest price will eventually go bankrupt.",
+      "The conclusion above follows logically if which one of the following is assumed?",
+      [
+        "No company succeeds in producing a product that is both highest in quality and lowest in price.",
+        "Products that are neither highest in quality nor lowest in price do not attract consumers.",
+        "Any company that offers either the highest quality or the lowest price will avoid bankruptcy.",
+        "Some consumers will not continue to patronize a company purely out of brand loyalty.",
+        "No company is driven from the market for reasons other than failing to meet consumer demands."
+      ],
+      1,
+      "The missing step is from offering neither advantage to attracting no consumers. Once that is in place, the existing bankruptcy rule supplies the rest. Knowing what buyers prefer alone leaves open what they will settle for."
+    ],
+    [
+      "PrepTest 54",
+      4,
+      30,
+      22,
+      "The short-term and long-term interests of a business often conflict; when they do, the morally preferable act is usually the one that serves the long-term interest. Because of this, businesses often have compelling reasons to execute the morally preferable act.",
+      "Which one of the following, if assumed, enables the conclusion of the argument to be properly drawn?",
+      [
+        "A business’s moral interests do not always provide compelling reasons for executing an act.",
+        "A business’s long-term interests often provide compelling reasons for executing an act.",
+        "The morally preferable act for a business to execute and the long-term interests of the business seldom conflict.",
+        "The morally preferable act for a business to execute and the short-term interests of the business usually conflict.",
+        "When a business’s short-term and long-term interests conflict, morality alone is rarely the overriding consideration."
+      ],
+      1,
+      "The argument already connects the morally preferable action to long-term interests in common conflicts. Giving those interests weight as compelling reasons supplies the missing connection to action. The conclusion only claims this happens often."
+    ],
+    [
+      "PrepTest 52",
+      1,
+      10,
+      20,
+      "Neural connections carrying signals from the cortex (the brain region responsible for thought) down to the amygdala (a brain region crucial for emotions) are less well developed than connections carrying signals from the amygdala up to the cortex. Thus, the amygdala exerts a greater influence on the cortex than vice versa.",
+      "The argument’s conclusion follows logically if which one of the following is assumed?",
+      [
+        "The influence that the amygdala exerts on the rest of the brain is dependent on the influence that the cortex exerts on the rest of the brain.",
+        "No other brain region exerts more influence on the cortex than does the amygdala.",
+        "The region of the brain that has the most influence on the cortex is the one that has the most highly developed neural connections to the cortex.",
+        "The amygdala is not itself controlled by one or more other regions of the brain.",
+        "The degree of development of a set of neural connections is directly proportional to the influence transmitted across those connections."
+      ],
+      4,
+      "The connections from the amygdala are more developed. Direct proportionality makes the more developed direction carry greater influence. Simply saying that both regions interact would leave the comparison open."
+    ],
+    [
+      "PrepTest 55",
+      1,
+      5,
+      4,
+      "Among the various models of Delta vacuum cleaners, one cannot accurately predict how effectively a particular model cleans simply by determining how powerful its motor is. The efficiency of dust filtration systems varies significantly, even between models of Delta vacuum cleaners equipped with identically powerful motors.",
+      "The argument’s conclusion is properly drawn if which one of the following is assumed?",
+      [
+        "For each Delta vacuum cleaner, the efficiency of its dust filtration system has a significant impact on how effectively it cleans.",
+        "One can accurately infer how powerful a Delta vacuum cleaner’s motor is from the efficiency of the vacuum cleaner’s dust filtration system.",
+        "All Delta vacuum cleaners that clean equally effectively have identically powerful motors.",
+        "For any two Delta vacuum cleaners with equally efficient dust filtration systems, the one with the more powerful motor cleans more effectively.",
+        "One cannot accurately assess how effectively any Delta vacuum cleaner cleans without knowing how powerful that vacuum cleaner’s motor is."
+      ],
+      0,
+      "Two motors of equal power can have filters of different efficiency. If filtration significantly affects cleaning, knowing the motor power leaves out an important variable, just as the conclusion requires."
+    ]
+  ],
+  "14": [
+    [
+      "PrepTest 52",
+      3,
+      16,
+      3,
+      "Banking analyst: Banks often offer various services to new customers at no charge. But this is not an ideal business practice, since regular, long-term customers, who make up the bulk of the business for most banks, are excluded from these special offers.",
+      "Which one of the following, if true, most strengthens the banking analyst’s argument’?",
+      [
+        "Most banks have similar charges for most services and pay similar interest rates on deposits.",
+        "Banks do best when offering special privileges only to their most loyal customers.",
+        "Offering services at no charge to all of its current customers would be prohibitively expensive for a bank.",
+        "Once they have chosen a bank, people tend to remain loyal to that bank.",
+        "Some banks that offer services at no charge to new customers are very successful."
+      ],
+      1,
+      "The criticized offers favor newcomers and exclude loyal customers. Evidence that banks do best reserving privileges for loyal customers directly supports the criticism. The mere fact that competitors make similar offers would tell us little."
+    ],
+    [
+      "PrepTest 52",
+      1,
+      5,
+      4,
+      "Editorialist: In a large corporation, one of the functions of the corporation’s president is to promote the key interests of the shareholders. Therefore, the president has a duty to keep the corporation’s profits high.",
+      "Which one of the following, if true, would most strengthen the editorialist’s argument?",
+      [
+        "Shareholders sometimes will be satisfied even if dividends paid to them from company profits are not high.",
+        "The president and the board of directors of a corporation are jointly responsible for advancing the key interests of the shareholders.",
+        "Keeping a corporation’s profits high is likely to advance the important interests of the corporation’s shareholders.",
+        "In considering where to invest, most potential shareholders are interested in more than just the profitability of a corporation.",
+        "The president of a corporation has many functions besides advancing the important interests of the corporation’s shareholders."
+      ],
+      2,
+      "The duty concerns shareholders’ interests. Showing that high profits tend to advance those interests connects the president’s stated responsibility to the particular duty the editorialist proposes."
+    ],
+    [
+      "PrepTest 57",
+      2,
+      14,
+      22,
+      "Archaeologist: After the last ice age, groups of paleohumans left Siberia and crossed the Bering land bridge, which no longer exists, into North America. Archaeologists have discovered in Siberia a cache of Clovis points—the distinctive stone spear points made by paleohumans. This shows that, contrary to previous belief, the Clovis point was not invented in North America.",
+      "Which one of the following, if true, would most strengthen the archaeologist’s argument?",
+      [
+        "The Clovis points found in Siberia are older than any of those that have been found in North America.",
+        "The Bering land bridge disappeared before any of the Clovis points found to date were made.",
+        "Clovis points were more effective hunting weapons than earlier spear points had been.",
+        "Archaeologists have discovered in Siberia artifacts that date from after the time paleohumans left Siberia.",
+        "Some paleohuman groups that migrated from Siberia to North America via the Bering land bridge eventually returned to Siberia."
+      ],
+      0,
+      "Finding points in Siberia leaves open the possibility that someone brought them back from North America. Earlier dates for the Siberian finds make invention outside North America more plausible."
+    ],
+    [
+      "PrepTest 54",
+      4,
+      29,
+      20,
+      "TV meteorologist: Our station’s weather forecasts are more useful and reliable than those of the most popular news station in the area. After all, the most important question for viewers in this area is whether it will rain, and on most of the occasions when we have forecast rain for the next day, we have been right. The same cannot be said for either of our competitors.",
+      "Which one of the following, if true, most strengthens the meteorologist’s argument?",
+      [
+        "The meteorologist’s station forecast rain more often than did the most popular news station in the area.",
+        "The less popular of the competing stations does not employ any full-time meteorologists.",
+        "The most popular news station in the area is popular because of its investigative news reports.",
+        "The meteorologist’s station has a policy of not making weather forecasts more than three days in advance.",
+        "On most of the occasions when the meteorologist’s station forecast that it would not rain, at least one of its competitors also forecast that it would not rain."
+      ],
+      0,
+      "A station could boast about accurate rain predictions by forecasting rain only on obvious days. Making more rain predictions than its rival while getting a higher fraction right makes that explanation less plausible."
+    ],
+    [
+      "PrepTest 55",
+      3,
+      23,
+      14,
+      "Archaeologist: An ancient stone building at our excavation site was composed of three kinds of stone—quartz, granite, and limestone. Of these, only limestone occurs naturally in the area. Most of the buildings at the site from the same time period had limestone as their only stone component, and most were human dwellings. Therefore, the building we are studying probably was not a dwelling.",
+      "Which one of the following, if true, would most strengthen the archaeologist’s reasoning?",
+      [
+        "Most of the buildings that were used as dwellings at the site were made, at least in part, of limestone.",
+        "Most of the buildings at the site that were not dwellings were made, at least in part, from types of stone that do not occur naturally in the area.",
+        "Most of the buildings that were built from stones not naturally occurring in the area were not built with both quartz and granite.",
+        "Most of the buildings at the site were used as dwellings.",
+        "No quartz has been discovered on the site other than that found in the building being studied."
+      ],
+      1,
+      "The unusual building includes imported stone. Learning that imported stone was common in buildings used for other purposes gives a reason to group it with them. Local availability alone cannot tell us how a building was used."
+    ]
+  ]
+};
